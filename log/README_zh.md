@@ -27,5 +27,6 @@
 | 2026-12-04 | Claude | [工程预实验](../pilots/2026-12-04_TNK_engineering_pilot_zh.md)：12 种方法 × 4 个肿瘤样本的 T/NK 细胞，154/154 个任务完成。 |
 | 2026-12-04 | Claude | **NMF 环境与新方法接入基本完成**：nmf_py 合并进 R 镜像；GeneNMF（0.9.2，另有 0.4.0 供 CanSig 对照）、scHPF、Spectra 安装并接入 `nmfbench`；全部测试（含真实 R）141/141 通过。下一步处理其他环境问题。 |
 | 2026-12-04 | Claude | 探索性实验方案：在 CanSig 数据（恶性细胞）上运行全部方法。已核实 CanSig 的预处理；真值签名文件不在其仓库中；数据下载与存放待确认。 |
+| 2026-12-05 | Claude | [CanSig 数据上的 NMF 探索性实验：结果](2026-12-05_cansig_nmf_pilot/README_zh.md)（10 个数据集，3,038 次运行；[主要发现](2026-12-05_cansig_nmf_pilot/reports/summary/FINDINGS.md)）；同时发布 [项目总计划 v2](2026-12-03_project_plan_v2_zh.md) 与 [探索性实验方案](2026-12-04_cansig_exploratory_run_zh.md)。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。
