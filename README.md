@@ -5,6 +5,8 @@
 > Progress report · Updated 2026-12-04 · Xin Xiong
 >
 > **Current stage**: defining the research question and benchmark design. The benchmark has not been run yet, so nothing below is a performance result.
+>
+> **New (2026-12-04)**: [Engineering pilot: 12 NMF methods on tumour-infiltrating T/NK cells](pilots/2026-12-04_TNK_engineering_pilot.md). All methods now run end to end on real data; this checks the pipeline and compute cost, not method performance.
 
 ---
 
@@ -223,6 +225,7 @@ The simulations vary the number of patients (5 / 10 / 20 / 40), cells per sample
 - Reviewed how major studies define a "reliable program": 3CA, cNMF, TCAT, Barkley et al., EcoTyper, GeneNMF. Shared principles: discover within an analysis unit, accept programs based on replication across units, and explicitly filter technical and doublet programs
 - Reviewed CanSig and defined how this project differs from it
 - The TME pilot already includes a simulator prototype with known ground truth and a per-source discovery pipeline; it passed synthetic validation (which only shows the code works as designed)
+- **Engineering pilot on real data (2026-12-04)**: 12 NMF methods (scikit-learn ×3, cNMF, RcppML ×2, fastTopics, log1pNMF, CoGAPS, NMF brunet/nsNMF, LIGER iNMF) on T/NK cells from 4 tumour samples, run through one common interface. 154/154 runs finished, none failed, each under 1 GB of memory. Programs look sensible, and three issues to fix before the full run were found → [details](pilots/2026-12-04_TNK_engineering_pilot.md)
 
 **Next (in order)**
 1. Extend the simulator: overlapping and rare programs; parameters for number of patients and batch strength
