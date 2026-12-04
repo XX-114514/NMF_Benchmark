@@ -10,7 +10,7 @@
 
 ---
 
-## 1. Scope: gene programs and cell states, not multicellular modules
+## 1. Background and scope
 
 ### 1.1 What NMF does
 
@@ -22,18 +22,37 @@ $$X_{g \times n} \approx W_{g \times K}\, H_{K \times n}, \qquad W \ge 0,\; H \g
 - **$H$ (usage / activity)**: how much each cell uses each of the K programs, on a continuous scale.
 - Because the factors can only **add, never cancel**, NMF gives a parts-based decomposition: one cell can use several programs at once (e.g. a cell-type identity program + a cell-cycle program + an interferon-response program).
 
-### 1.2 Two levels of NMF in tumour single-cell studies
+### 1.2 NMF is already widely used to discover cell states across samples and sources, including in the TME
 
-| | Level 1: gene programs / cell states (**this project**) | Level 2: multicellular modules (**out of scope for now**) |
+Program discovery with NMF is **not** a new problem, and it is not limited to malignant cells. Studies relevant to this project:
+
+| Study | What was done | How it is used here |
 |---|---|---|
-| Input matrix | genes × cells expression | samples × cell-type/state abundance, or spatial neighbourhood composition |
+| Gavish et al., *Nature* 2023 (3CA) | NMF within each tumour, programs clustered into meta-programs across >1,000 tumours; the analysis was also extended to **six common non-malignant cell types**, and these programs were used to map cell–cell relationships in the TME | Reference for lineage-specific programs, and the S2 (per-sample + consensus) strategy |
+| Chapple et al., *Genome Biol* 2024 (acNMF) | cNMF run on matrices containing **malignant, immune, stromal and endothelial cells together**; split-half replication and a reproducibility-based choice of K; 41 programs in the discovery dataset (32 cell types/states, 7 activity programs); compared with iNMF, scVI and SignatureAnalyzer on simulated data | **Closest prior work**: whole-TME factorization, rank selection, consensus, and a small method comparison |
+| Kotliar et al. (TCAT/starCAT) | cNMF per dataset across several T-cell datasets, programs clustered across datasets | Reference T-cell programs; the S3 (per-source + consensus) strategy |
+| Zheng et al., *Science* 2021 | Pan-cancer T-cell atlas: 316 donors, 21 cancer types; T-cell composition patterns and multiple exhaustion paths (not NMF-based) | External reference for T-cell states, independent of NMF |
+| Cheng et al., *Cell* 2021 | Pan-cancer atlas of tumour-infiltrating myeloid cells, including TAM and DC states (not NMF-based) | External reference for myeloid states |
+| Barkley et al., *Nat Genet* 2022 | Recurrent cancer-cell gene modules across 15 cancer types, linked to TME cell types | Reference for malignant modules |
+
+NMF is used far less often for the second level, **multicellular modules**, and there it takes a different input matrix: EcoTyper (*Cell* 2021) first defines cell states within each lineage, then finds co-occurring state combinations across ~6,000 tumours ("ecotypes"); CoVarNet (*Nature* 2025) discovers cellular modules in scRNA-seq data and recovers them in spatial transcriptomics.
+
+| | Level 1: gene programs / cell states (**this project**) | Level 2: multicellular modules (**later work**) |
+|---|---|---|
+| Input matrix | genes × cells expression | samples × cell-state abundance, or spatial neighbourhood composition |
 | What NMF yields | gene programs (W) and their activity in cells (H) | combinations of cell states that co-occur across samples or in space |
-| Examples | cNMF, 3CA meta-programs, TCAT; the cell-state step of EcoTyper | CoVarNet cellular modules; EcoTyper ecotypes |
-| Question answered | Which state is a cell in? | Which cell states together form a microenvironment ecosystem? |
+| Examples | 3CA, cNMF/acNMF, TCAT, Barkley et al.; the cell-state step of EcoTyper | EcoTyper ecotypes, CoVarNet cellular modules |
+| How common | Widely used, in malignant cells and across TME lineages | Fewer studies |
 
-Level 2 takes Level 1 output as its input: if cell states are not reproducible across sources and samples, multicellular modules built on them will not be reliable either. This project therefore **focuses on Level 1 for now**: benchmarking NMF methods for identifying gene programs and cell states in data that span multiple sources and samples. Multicellular modules are left for later work.
+Level 2 takes Level 1 output as input, so if cell states are not reproducible across sources and samples, modules built on them will not be reliable either. This project focuses on **Level 1**.
 
-### 1.3 Known issues of NMF that motivate a benchmark
+### 1.3 What is still open
+
+Each study above chose **one** pipeline and its own rules: whether to factorize per tumour, per dataset or on pooled cells; how to choose K; how to build a consensus; how to filter technical and source-specific programs. These choices are rarely compared head to head on the same data. acNMF comes closest, but its comparison uses simulated data and scores programs by hard cell labels; CanSig (Section 3) compares integration strategies but includes only one NMF method and only malignant cells.
+
+So the contribution of this project is **not** to discover TME programs for the first time, but to **evaluate the methodological choices behind them** across sources and samples. The published programs and atlases above (3CA non-malignant meta-programs, TCAT, Zheng et al., Cheng et al.) serve as external references (Tier 1), so evaluation does not rely only on NMF-derived signatures.
+
+### 1.4 Known issues of NMF that make these choices matter
 
 1. **Non-unique solutions, sensitive to initialization**: different random seeds give different W, so a consensus is needed (cNMF builds one across seeds).
 2. **K must be chosen**: programs split or merge as K changes.
@@ -190,7 +209,7 @@ flowchart LR
 | Tier | Data | Ground truth | Question |
 |---|---|---|---|
 | **Tier 0: simulation** | Synthetic data with known truth: identity programs, continuous state programs, overlapping programs, rare programs, source-specific programs, technical (mitochondrial) programs | Fully known | Are programs recovered correctly? Are spurious shared programs produced? When does each combination fail? |
-| **Tier 1: reference** | Malignant cells: Neftel glioblastoma and the CanSig datasets; T cells: TCAT's 46 cGEPs as a reference | Established programs | Do conclusions carry over to real data? How do they compare with CanSig? |
+| **Tier 1: reference** | Malignant cells: Neftel glioblastoma and the CanSig datasets; TME lineages: 3CA non-malignant meta-programs, TCAT's 46 T-cell cGEPs, and the Zheng et al. (T cell) and Cheng et al. (myeloid) atlases | Established programs | Do conclusions carry over to real data? How do they compare with CanSig? |
 | **Tier 2: application** | Pan-cancer TME data (T/NK first, then myeloid), with a held-out lockbox source | None | Do programs replicate across sources? Are they usable at the patient level? |
 
 Because fully simulated scRNA-seq data can be unrealistic (one reason CanSig left simulations out), Tier 0 also includes semi-synthetic data: known programs spiked into real expression matrices.
@@ -222,7 +241,7 @@ The simulations vary the number of patients (5 / 10 / 20 / 40), cells per sample
 
 **Done**
 - Scope fixed: gene programs and cell states only
-- Reviewed how major studies define a "reliable program": 3CA, cNMF, TCAT, Barkley et al., EcoTyper, GeneNMF. Shared principles: discover within an analysis unit, accept programs based on replication across units, and explicitly filter technical and doublet programs
+- Reviewed prior NMF program discovery in malignant cells and across the TME (3CA, acNMF, cNMF, TCAT, Barkley et al., EcoTyper, GeneNMF) and lineage atlases (Zheng et al., Cheng et al.), and how each defines a "reliable program". Shared principles: discover within an analysis unit, accept programs based on replication across units, and explicitly filter technical and doublet programs
 - Reviewed CanSig and defined how this project differs from it
 - The TME pilot already includes a simulator prototype with known ground truth and a per-source discovery pipeline; it passed synthetic validation (which only shows the code works as designed)
 - **Engineering pilot on real data (2026-12-04)**: 12 NMF methods (scikit-learn ×3, cNMF, RcppML ×2, fastTopics, log1pNMF, CoGAPS, NMF brunet/nsNMF, LIGER iNMF) on T/NK cells from 4 tumour samples, run through one common interface. 154/154 runs finished, none failed, each under 1 GB of memory. Programs look sensible, and three issues to fix before the full run were found → [details](pilots/2026-12-04_TNK_engineering_pilot.md)
@@ -250,6 +269,10 @@ The simulations vary the number of patients (5 / 10 / 20 / 40), cells per sample
 - Barkley D, et al. Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment. *Nat Genet* 2022.
 - Luca BA, et al. Atlas of clinically distinct cell states and ecosystems across human solid tumors (EcoTyper). *Cell* 2021.
 - Neftel C, et al. An integrative model of cellular states, plasticity, and genetics for glioblastoma. *Cell* 2019.
+- Chapple RH, et al. An integrated single-cell RNA-seq map of human neuroblastoma tumors and preclinical models uncovers divergent mesenchymal-like gene expression programs (acNMF). *Genome Biol* 2024; 25: 161.
+- Zheng L, et al. Pan-cancer single-cell landscape of tumor-infiltrating T cells. *Science* 2021; 374: abe6474.
+- Cheng S, et al. A pan-cancer single-cell transcriptional atlas of tumor infiltrating myeloid cells. *Cell* 2021.
+- CoVarNet: Nature 2025, https://www.nature.com/articles/s41586-025-09053-4 ; code https://github.com/QiangShiPKU/CoVarNet
 - Welch JD, et al. Single-cell multi-omic integration compares and contrasts features of brain cell identity (LIGER). *Cell* 2019.
 - Stein-O'Brien GL, et al. Decomposing cell identity for transfer learning across cellular measurements, platforms, tissues, and species (CoGAPS). *Cell Syst* 2019.
 - DeBruine ZJ, et al. Fast and robust non-negative matrix factorization for single-cell experiments (RcppML). *bioRxiv* 2021.

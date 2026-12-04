@@ -10,7 +10,7 @@
 
 ---
 
-## 1. 研究范围：聚焦基因程序与细胞状态识别，暂不涉及多细胞模块
+## 1. 背景与研究范围
 
 ### 1.1 NMF 在做什么
 
@@ -22,18 +22,37 @@ $$X_{g \times n} \approx W_{g \times K}\, H_{K \times n}, \qquad W \ge 0,\; H \g
 - **$H$（usage / 活性）**：每个细胞对 K 个程序的连续使用量。
 - 因为只能**相加、不能相消**，NMF 得到的是“部件式”的分解：一个细胞可以同时使用多个程序（例如“细胞类型身份程序 + 细胞周期程序 + 干扰素应答程序”）。
 
-### 1.2 NMF 在肿瘤单细胞研究中的两个层次
+### 1.2 NMF 已被广泛用于跨样本、跨来源的细胞状态发现，包括 TME
 
-| | 层次一：基因程序 / 细胞状态（**本项目**） | 层次二：多细胞模块（**暂不涉及**） |
+用 NMF 发现基因程序**并不是**一个新问题，也不局限于恶性细胞。与本项目相关的工作：
+
+| 研究 | 做了什么 | 在本项目中的用途 |
 |---|---|---|
-| 输入矩阵 | 基因 × 细胞 表达矩阵 | 样本 × 细胞类型/状态 丰度矩阵，或空间邻域组成 |
+| Gavish et al., *Nature* 2023（3CA） | 在每个肿瘤内做 NMF，再跨 1,000 多个肿瘤聚类成 meta-program；并把分析扩展到**六种常见的非恶性细胞类型**，用这些程序研究 TME 中细胞之间的关系 | 各谱系程序的参考；S2（逐样本 + 共识）策略的来源 |
+| Chapple et al., *Genome Biol* 2024（acNMF） | 在**同时包含恶性、免疫、基质和内皮细胞**的矩阵上运行 cNMF；用拆半复现和基于可复现性的方式选择 K；发现数据集中得到 41 个程序（32 个细胞类型 / 状态，7 个活性程序）；在模拟数据上与 iNMF、scVI、SignatureAnalyzer 比较 | **最接近的已有工作**：全 TME 分解、rank 选择、共识，以及一个小规模方法比较 |
+| Kotliar et al.（TCAT/starCAT） | 在多个 T 细胞数据集上逐数据集运行 cNMF，再跨数据集聚类 | T 细胞程序参考；S3（逐来源 + 共识）策略的来源 |
+| Zheng et al., *Science* 2021 | 泛癌 T 细胞图谱：316 位供者、21 种癌症；T 细胞组成模式和多条耗竭路径（非 NMF） | 独立于 NMF 的 T 细胞状态外部参考 |
+| Cheng et al., *Cell* 2021 | 泛癌肿瘤浸润髓系细胞图谱，包括 TAM 和 DC 的不同状态（非 NMF） | 髓系状态的外部参考 |
+| Barkley et al., *Nat Genet* 2022 | 15 种癌症中反复出现的癌细胞基因模块，并与 TME 细胞类型关联 | 恶性细胞模块参考 |
+
+NMF 用于第二个层次——**多细胞模块**——的研究要少得多，而且输入矩阵不同：EcoTyper（*Cell* 2021）先在各谱系内定义细胞状态，再在约 6,000 个肿瘤中寻找共同出现的状态组合（ecotype）；CoVarNet（*Nature* 2025）在 scRNA-seq 数据中发现细胞模块，并在空间转录组中重现。
+
+| | 层次一：基因程序 / 细胞状态（**本项目**） | 层次二：多细胞模块（**后续工作**） |
+|---|---|---|
+| 输入矩阵 | 基因 × 细胞 表达矩阵 | 样本 × 细胞状态 丰度矩阵，或空间邻域组成 |
 | NMF 得到什么 | 基因程序（W）及其在细胞中的活性（H） | 在样本或空间中共同出现的细胞状态组合 |
-| 代表工作 | cNMF、3CA meta-program、TCAT；EcoTyper 的细胞状态定义步骤 | CoVarNet 的细胞模块、EcoTyper 的 ecotype |
-| 回答的问题 | 细胞处在什么状态？ | 哪些细胞状态共同构成一个微环境生态？ |
+| 代表工作 | 3CA、cNMF/acNMF、TCAT、Barkley et al.；EcoTyper 的细胞状态定义步骤 | EcoTyper 的 ecotype、CoVarNet 的细胞模块 |
+| 应用程度 | 广泛，涵盖恶性细胞和各 TME 谱系 | 研究较少 |
 
-层次二以层次一的结果为输入：如果细胞状态在跨来源、跨样本时不可复现，那么在此基础上得到的多细胞模块也不可靠。所以本项目**现阶段只做层次一**，即评估在跨来源、跨样本的数据中用 NMF 识别基因程序和细胞状态的方法；多细胞模块留作后续工作。
+层次二以层次一的结果为输入：如果细胞状态在跨来源、跨样本时不可复现，在此基础上得到的模块也不可靠。所以本项目聚焦**层次一**。
 
-### 1.3 NMF 的几个固有问题，正是需要 benchmark 的原因
+### 1.3 仍未解决的问题
+
+上述每项研究都只选了**一种**流程和各自的规则：逐肿瘤、逐数据集还是合并后分解；K 怎么选；共识怎么做；技术程序和来源特异程序怎么过滤。这些选择很少在同一数据上被正面比较。acNMF 最接近，但它的比较只在模拟数据上进行，并用硬性细胞标签给程序打分；CanSig（第 3 节）比较了整合策略，但只有一个 NMF 方法，也只看恶性细胞。
+
+因此本项目的贡献**不是**首次发现 TME 程序，而是**评估这些程序背后的方法学选择**在跨来源、跨样本时的表现。上面已发表的程序和图谱（3CA 非恶性 meta-program、TCAT、Zheng et al.、Cheng et al.）作为外部参考（第 1 层），评估不完全依赖 NMF 自己生成的签名。
+
+### 1.4 NMF 的固有问题，使这些选择变得重要
 
 1. **解不唯一、依赖初始化**：不同随机种子会得到不同的 W，所以需要共识（cNMF 跨种子取共识）。
 2. **K 需要人为选择**：程序会随 K 分裂或合并。
@@ -190,7 +209,7 @@ flowchart LR
 | 层级 | 数据 | 真值 | 回答的问题 |
 |---|---|---|---|
 | **第 0 层：模拟** | 已知真值的合成数据：身份程序、连续状态程序、重叠程序、稀有程序、来源特异程序、技术程序（线粒体） | 完全已知 | 找得准吗？会产生假的共享程序吗？在什么条件下失效？ |
-| **第 1 层：参照** | 恶性细胞：Neftel GBM 及 CanSig 使用的数据集；T 细胞：以 TCAT 的 46 个 cGEP 为参照 | 公认程序 | 结论能推广到真实数据吗？能否与 CanSig 对比？ |
+| **第 1 层：参照** | 恶性细胞：Neftel GBM 及 CanSig 使用的数据集；TME 各谱系：3CA 非恶性 meta-program、TCAT 的 46 个 T 细胞 cGEP，以及 Zheng et al.（T 细胞）和 Cheng et al.（髓系）图谱 | 公认程序 | 结论能推广到真实数据吗？能否与 CanSig 对比？ |
 | **第 2 层：应用** | 泛癌 TME 数据（先 T/NK，再髓系），留出锁箱来源 | 无 | 能跨来源复现吗？患者层面可用吗？ |
 
 由于完全模拟的 scRNA-seq 数据可能不够真实（这也是 CanSig 没有使用模拟数据的原因之一），第 0 层还包括半合成数据：把已知程序加入真实表达矩阵中。
@@ -222,7 +241,7 @@ flowchart LR
 
 **已完成**
 - 确定研究范围：只评估基因程序
-- 调研了几项主要工作认定“可靠程序”的标准：3CA、cNMF、TCAT、Barkley et al.、EcoTyper、GeneNMF。共同原则是：在分析单位内发现、以跨单位复现作为认定依据、显式过滤技术程序和双细胞程序
+- 调研了恶性细胞和 TME 各谱系中已有的 NMF 程序发现工作（3CA、acNMF、cNMF、TCAT、Barkley et al.、EcoTyper、GeneNMF）以及谱系图谱（Zheng et al.、Cheng et al.），以及它们认定“可靠程序”的标准。共同原则是：在分析单位内发现、以跨单位复现作为认定依据、显式过滤技术程序和双细胞程序
 - 调研 CanSig 并确定本项目与它的差异
 - TME 试点中已有一个带真值的模拟器原型，以及逐来源发现的流程；合成数据验证通过（只说明代码按设计工作）
 - **真实数据工程预实验（2026-12-04）**：12 种 NMF 方法（scikit-learn ×3、cNMF、RcppML ×2、fastTopics、log1pNMF、CoGAPS、NMF brunet/nsNMF、LIGER iNMF）通过统一接口，在 4 个肿瘤样本的 T/NK 细胞上运行。154/154 个任务全部完成、无一出错，每个任务内存都在 1 GB 以内。程序在生物学上合理，同时发现了正式运行前需要修正的三个问题 → [详情](pilots/2026-12-04_TNK_engineering_pilot_zh.md)
@@ -250,6 +269,10 @@ flowchart LR
 - Barkley D, et al. Cancer cell states recur across tumor types and form specific interactions with the tumor microenvironment. *Nat Genet* 2022.
 - Luca BA, et al. Atlas of clinically distinct cell states and ecosystems across human solid tumors (EcoTyper). *Cell* 2021.
 - Neftel C, et al. An integrative model of cellular states, plasticity, and genetics for glioblastoma. *Cell* 2019.
+- Chapple RH, et al. An integrated single-cell RNA-seq map of human neuroblastoma tumors and preclinical models uncovers divergent mesenchymal-like gene expression programs (acNMF). *Genome Biol* 2024; 25: 161.
+- Zheng L, et al. Pan-cancer single-cell landscape of tumor-infiltrating T cells. *Science* 2021; 374: abe6474.
+- Cheng S, et al. A pan-cancer single-cell transcriptional atlas of tumor infiltrating myeloid cells. *Cell* 2021.
+- CoVarNet: Nature 2025, https://www.nature.com/articles/s41586-025-09053-4 ; code https://github.com/QiangShiPKU/CoVarNet
 - Welch JD, et al. Single-cell multi-omic integration compares and contrasts features of brain cell identity (LIGER). *Cell* 2019.
 - Stein-O'Brien GL, et al. Decomposing cell identity for transfer learning across cellular measurements, platforms, tissues, and species (CoGAPS). *Cell Syst* 2019.
 - DeBruine ZJ, et al. Fast and robust non-negative matrix factorization for single-cell experiments (RcppML). *bioRxiv* 2021.
