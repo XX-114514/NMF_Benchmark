@@ -347,6 +347,65 @@
 
 ---
 
+### 2026-12-04 · NMF 环境与新方法接入基本完成（Claude）
+
+- **结论：NMF 相关的环境问题基本处理完成**，所有方法都可以在同一个镜像中运行。其他分析环境的修复转为下一步（见本条末尾）。
+- **环境**：
+  - 把 `nmf_py` 合并进 R 镜像 `scrna_r_full.sif`。同一个镜像内现在包括：
+    - `nmf_py`（Python，含 cNMF）；
+    - `scrna_r_full`（R 4.3.3）；
+    - 叠加库 `nmf_r43`、`genenmf`、`genenmf_0.4.0`。
+  - R 方法从 nmf_py 直接调用同一镜像内的 Rscript，不再嵌套启动 apptainer。
+  - 旧镜像移到 `_superseded_20261204/`，没有删除。
+- **新方法**（都固定版本，与 PyPI/CRAN 的 sha256 一致；没有改动已有的包）：
+
+  | 方法 | 版本 | 位置 | 说明 |
+  |---|---|---|---|
+  | scHPF | GitHub simslab/scHPF @ df4cb468（0.5.0） | nmf_py | |
+  | Spectra | scSpectra 0.2.1 | nmf_py | 另补 opt-einsum 3.4.0、pyvis 0.1.9、jsonpickle 4.1.4 |
+  | GeneNMF | 0.9.2 + lsa 0.73.4 | `rlib/genenmf` | 按规划 §6a |
+  | GeneNMF | 0.4.0 | `rlib/genenmf_0.4.0` | 只用于与 CanSig 对照 |
+
+  - 两个 GeneNMF 库只与基础库搭配（RcppML 0.3.7.1），不能与 `nmf_r43`（RcppML 1.0.0）叠加，worker 会检查。
+  - nmf_py 前后对比：pip 只多这 5 个包，conda 层逐项相同；R 只多 3 个包。
+- **`nmfbench` 接入**（三个方法的模型对象各不相同，需要分开标注）：
+  - **GeneNMF**（R 适配器）：
+    - 合同新增 `factor_model = metaprogram_consensus`：W 为元程序权重；GeneNMF 没有原生 H，H 用逐细胞 NNLS 回拟合得到，在 manifest 中标注，不计重构误差。
+    - 每个样本至少 200 个细胞，不足的样本整组排除并计入分母。
+    - nMP 支持两种口径：nMP = K，或按 silhouette 自选。
+    - 合同中 K 记录实际得到的元程序数，请求值另记为 `K_requested`。
+  - **scHPF**：
+    - 只接受整数计数；导出 W = E[β]、H = E[θ]ᵀ（线性）。
+    - scHPF 本身不报告为什么停止，适配器按 scHPF 自己的规则从 loss 历史重新判断停止原因。
+  - **Spectra**（半监督，单列轨道）：
+    - 先验必须由调用方给出，并预先冻结；基因范围固定为输入的基因列表（不并入先验中的其他基因）。
+    - 导出内部参数构成的线性 WH。
+    - 训练循环与库自带的完全一致，有测试验证。
+  - R 库路径可以按方法单独指定（`NMFBENCH_R_LIBS_<方法>`）。
+- **测试**：在新镜像内运行全部测试（含真实 R）：**141 passed, 0 failed, 0 skipped**。
+  - 包括原有 10 项 R live 测试（T10 的 R 适配现已实测通过）、GeneNMF 两种口径、scHPF 与 Spectra。
+  - 新增 17 项测试，其中一项先用真实 R 解析 `r_worker.R`：本轮曾因 `r_worker.R` 的一个语法错误让所有 R 方法同时失败，验证时发现并已修正。
+- **已知限制与偏差**：
+  - Spectra 0.2.1 导入时需要 `pkg_resources`，而 nmf_py 的 setuptools 84 已不再提供。`nmfbench` 只在导入时临时提供一个替身，没有改动环境；在 nmfbench 之外直接 `import Spectra` 仍会失败。
+  - GeneNMF 0.4.0 在 CanSig 原容器中搭配的是 Seurat 4.3.0，这里是 Seurat 5.3.1。
+- **另起的 CanSig 试点**（GBM，Neftel SmartSeq2；只用一个数据集，评分是样本内的，属于探索性结果）：
+  - 3CA 数据无法下载，改用 GEO 数据加 CanSig 的元数据重建；CanSig 的评分能复现到误差 ≤0.025 以内。
+  - 观察：
+    - CanSig 分数随 K 增大一直上升，不惩罚程序被拆分；
+    - 输入尺度比损失函数影响更大；
+    - 保留周期细胞时，按尺度归一的方法会先分出一个细胞周期因子。
+- **下一步：处理其他环境问题**，包括：
+  - `scrna_r_covarnet` / `scrna_r_covarnet2` 镜像；
+  - `blisa_r43`；
+  - `envs/py_magic_venv` 链接；
+  - 改写 3 个用 `micromamba activate` 的历史脚本；
+  - scratch 上旧环境与构建中间文件的清理（由用户决定）。
+- **路径变化**：`envs/conda` 已从 scratch 改指向 `envs/conda_images/`（一组薄包装脚本），旧脚本的 `envs/conda/<env>/bin/python|Rscript` 写法仍可用。
+
+  详细记录在 `<项目目录>/envs/migration_20261203/README.md`。
+
+---
+
 ## 任务表（截至 2026-12-01 第 4b 轮复核）
 
 状态：✅ 已完成并经协调者验证；🟡 已编写、未验证；⬜ 未开始；⛔ 被阻塞（括号内为依赖）。

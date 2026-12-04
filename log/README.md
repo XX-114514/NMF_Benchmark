@@ -25,5 +25,6 @@
 | 2026-12-03 | Claude | Detailed design v1; response to an external review (corrections on CanSig matching; positioning as assumption-aware / identifiability); master plan v2. |
 | 2026-12-03 | Claude | Real-data run plan (PBMC Kang18, pan-cancer, scale). Shared R environments on scratch found damaged → rebuilt on project storage. User decisions: fibroblast TME compartment incl. supplementary sources; GeneNMF reported both ways; add scHPF and Spectra. Fibroblast count matrix exported (179,569 cells). |
 | 2026-12-04 | Claude | [Engineering pilot](../pilots/2026-12-04_TNK_engineering_pilot.md): 12 methods × T/NK cells from 4 tumour samples, 154/154 runs finished. |
+| 2026-12-04 | Claude | **NMF environment and new-method integration essentially complete**: nmf_py merged into the R image; GeneNMF (0.9.2, plus 0.4.0 for CanSig comparison), scHPF and Spectra installed and wired into `nmfbench`; full test suite including live R passes 141/141. Other environment problems are next. |
 
 The log also contains the task table (status as of 2026-12-01) at the end.
