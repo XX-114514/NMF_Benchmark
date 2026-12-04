@@ -25,5 +25,6 @@
 | 2026-12-03 | Claude | 详细设计 v1；外部评审回应（更正 CanSig 匹配方式的描述，定位改为 assumption-aware / 可识别性）；项目总计划 v2。 |
 | 2026-12-03 | Claude | 真实数据运行规划（PBMC Kang18、泛癌、规模）。发现 scratch 上的共享 R 环境损坏 → 改到项目存储重建。用户决定：TME 区室选成纤维并纳入补充来源；GeneNMF 两种口径都报告；纳入 scHPF 与 Spectra。导出成纤维计数矩阵（179,569 个细胞）。 |
 | 2026-12-04 | Claude | [工程预实验](../pilots/2026-12-04_TNK_engineering_pilot_zh.md)：12 种方法 × 4 个肿瘤样本的 T/NK 细胞，154/154 个任务完成。 |
+| 2026-12-04 | Claude | [项目总计划 v2](2026-12-03_project_plan_v2_zh.md)（以恶性细胞为主，与 TME 区室工作并行）；[在 CanSig 数据上运行全部 NMF 方法的探索性实验方案](2026-12-04_cansig_exploratory_run_zh.md)，作为当前的工作重点。开始下载 CanSig 的 Zenodo 压缩包（20.65 GB）。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。
