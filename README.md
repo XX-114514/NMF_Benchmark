@@ -1,6 +1,6 @@
 # NMF Benchmark: Discovering Reproducible Gene Programs Across Patients and Sources in Single-Cell Data
 
-**English** | [中文](README_zh.md)
+**English** | [中文](README_zh.md) · [Project log](log/README.md)
 
 > Progress report · Updated 2026-12-04 · Xin Xiong
 >

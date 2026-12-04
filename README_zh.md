@@ -1,6 +1,6 @@
 # NMF Benchmark：在跨患者、跨来源的单细胞数据中发现可复现的基因程序
 
-[English](README.md) | **中文**
+[English](README.md) | **中文** · [项目日志](log/README_zh.md)
 
 > 进度汇报 · 更新于 2026-12-04 · Xin Xiong
 >
