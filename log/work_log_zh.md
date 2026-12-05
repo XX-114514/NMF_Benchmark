@@ -406,6 +406,21 @@
 
   详细记录在 `<项目目录>/envs/migration_20261203/README.md`。
 
+### 2026-12-05 · CanSig 数据上的 NMF 探索性实验完成（Claude）
+
+- 范围：CanSig 的 10 个单细胞数据集（GBM 5、LUAD 3、cSCC 1、BRCA 1；RMS 因 Zenodo 中没有真值签名未做）。表达数据从 CanSig 原文指定的 3CA 网站下载（仓库脚本中的 Dropbox 旧链接已失效），按 CanSig 的代码预处理，规模与原文一致。
+- 方法：11 种 NMF + sklearn_fro_long + cNMF_n100 + GeneNMF 0.4.0（CanSig 口径）；扩展变量：K = 2–12、10 个种子、跨种子共识、cNMF 20/100 次分解与 density 0.5/0.1、签名提取方式（特异性 / 原始载荷）。
+- 规模：3,038 次运行 + 128 个跨种子共识 + 30 次 GeneNMF，约 530 CPU 小时。
+- 对齐：bulk 得分与 CanSig 保存值完全一致；单细胞得分中位差 0.003–0.015（3CA 数据有更新）；GeneNMF 在 Kim、Ji 上完全复现。
+- 主要发现：
+  - 平均得分 BBKNN 0.63、scVI 0.60、scalop 0.60，之后是 LIGER 0.59、加基因缩放的 Frobenius NMF 0.58；
+  - 基因加权和多样本结构是关键因素；签名提取方式与基因加权有交互；
+  - CanSig 得分随 K 单调上升，最高点在 K = 7–12，而稳定性指标倾向 K = 3–5；
+  - KL/泊松类方法和 LIGER 对种子敏感，单次运行得分可相差 0.3；
+  - 迭代预算和 cNMF 的 density 阈值影响很小。
+- 事故：运行期间修改了运行器脚本，导致 50 个任务报错（结果已写出，补做检查后全部通过）；26 个 brunet/nsNMF 任务因内存不足，用 24 GB 重跑。
+- 结果发布在 GitHub `log/2026-12-05_cansig_nmf_pilot/`。
+
 ---
 
 ## 任务表
