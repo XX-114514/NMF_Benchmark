@@ -1,0 +1,32 @@
+scenario	kim_lung	kim_lung	kim_lung	bischoff_lung	bischoff_lung	bischoff_lung	laughney_lung	laughney_lung	laughney_lung
+delta_k	0	1	2	0	1	2	0	1	2
+label									
+sklearn_fro	0.395	0.31	0.375	0.453	0.441	0.454	0.188	0.296	0.217
+sklearn_fro_long	0.395	0.31	0.375	0.453	0.441	0.453	0.188	0.296	0.217
+sklearn_kl	0.421	0.43	0.448	0.267	0.325	0.299	0.311	0.16	0.256
+sklearn_fro_varnorm	0.381	0.44	0.44	0.39	0.336	0.311	0.268	0.219	0.174
+cNMF	0.331	0.32	0.416	0.384	0.333	0.333	0.216	0.275	0.288
+cNMF_n100	0.331	0.326	0.416	0.384	0.333	0.333	0.216	0.275	0.288
+RcppML	0.397	0.322	0.424	0.448	0.413	0.432	0.182	0.222	0.343
+NMF_brunet	0.391	0.435	0.45	0.257	0.282	0.3	0.132	0.285	0.382
+NMF_nsNMF	0.427	0.462	0.408	0.428	0.411	0.437	0.198	0.383	0.33
+fastTopics	0.373	0.433	0.452	0.304	0.277	0.302	0.21	0.323	0.303
+log1pNMF	0.286	0.385	0.402	0.263	0.212	0.223	0.153	0.233	0.28
+CoGAPS	0.353	0.435	0.424	0.276	0.274	0.26	0.182	0.294	0.299
+LIGER_iNMF	0.389	0.393	0.443	0.393	0.411	0.428	0.054	0.182	0.208
+GeneNMF	0.603	0.551	0.551	0.465	0.47	0.449	0.312	0.364	0.373
+CanSig:bbknn	0.498	0.463	0.486	0.529	0.535	0.511	0.367	0.343	0.371
+CanSig:cca	0.088	0.195	0.275	0.085	0.288	0.319	0.26	0.14	0.207
+CanSig:genenmf	0.603	0.582	0.582	0.465	0.47	0.47	0.326	0.294	0.328
+CanSig:harmony	0.408	0.464	0.465	0.262	0.497	0.498	0.284	0.284	0.369
+CanSig:scalop	0.32	0.35	0.35	0.509	0.479	0.54	0.328	0.432	0.415
+CanSig:scvi	0.381	0.443	0.46	0.466	0.503	0.475	0.386	0.42	0.402
+CanSig:unintegrated	0.3	0.342	0.349	0.418	0.48	0.448	0.112	0.213	0.425
+LIGER_iNMF_seedconsensus	0.364	0.397	0.471						
+RcppML_seedconsensus	0.397	0.322	0.424						
+cNMF_seedconsensus	0.331	0.32	0.416						
+fastTopics_seedconsensus	0.373	0.377	0.485						
+log1pNMF_seedconsensus	0.276	0.393	0.382						
+sklearn_fro_seedconsensus	0.395	0.31	0.375						
+sklearn_fro_varnorm_seedconsensus	0.381	0.44	0.44						
+sklearn_kl_seedconsensus	0.44	0.444	0.443						
