@@ -12,7 +12,7 @@ case "$1" in
   s04) $NP -I cansig_pilot/analysis/s04_self_compare.py "$2" ;;
   s05) $SC -I cansig_pilot/analysis/s05_cansig_score.py "$2" "$3" ;;
   s07) $NP -I cansig_pilot/analysis/s07_k_selection.py "$2" ;;
-  s09) $SC -I cansig_pilot/analysis/s09_nmf_score.py "$2" "$3" ;;
+  s09) $SC -I cansig_pilot/analysis/s09_nmf_score.py "$2" "$3" ${4:-} ;;
   s10) $NP -I cansig_pilot/analysis/s10_nmf_score_report.py ;;
   s08) $NP -I cansig_pilot/analysis/s08_summary_report.py ;;
 esac
