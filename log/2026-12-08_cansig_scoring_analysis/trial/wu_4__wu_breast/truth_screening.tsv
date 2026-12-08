@@ -1,0 +1,5 @@
+	n_genes_available	eta2_patient	max_within_corr_other_truth	most_similar_truth	flag_patient_dominated	flag_few_genes	flag_redundant_pair	evaluable
+Basal_SC	47	0.7095795489398123	0.053738420652185204	LumA_SC	True	False	False	False
+Her2E_SC	49	0.5265720174475547	0.1464680824307224	LumA_SC	True	False	False	False
+LumA_SC	46	0.7364021103808576	0.29615812986683626	LumB_SC	True	False	False	False
+LumB_SC	48	0.6747113575850021	0.29615812986683626	LumA_SC	True	False	False	False

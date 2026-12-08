@@ -1,0 +1,4 @@
+	n_genes_available	eta2_patient	max_within_corr_other_truth	most_similar_truth	flag_patient_dominated	flag_few_genes	flag_redundant_pair	evaluable
+ts1	18	0.8634540263456738	0.05058683208939709	ts3	True	True	False	False
+ts2	27	0.6868637407564444	0.1420245959196332	ts3	True	False	False	False
+ts3	50	0.4075849234226369	0.1420245959196332	ts2	False	False	False	True
