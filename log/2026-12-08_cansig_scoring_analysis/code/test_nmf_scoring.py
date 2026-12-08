@@ -79,4 +79,26 @@ assert tc[:2] == ["恢复", "恢复"] and all(c in ("漏检", "弱命中") for c
 S, cal, tc, pc = run(np.column_stack([T, rng.normal(size=(P * N, 3))]))
 assert tc == ["恢复"] * 4 and pc.count("未匹配") >= 2 and abs(S - 1) < 1e-9, (tc, pc, S)
 
+# 例 8（v1.2）：通用轴。真值和程序都加上同一条轴 g，随机向量也带着 g。
+#   不去轴：随机向量与真值的相关很高（基线偏高）；去掉 g 之后：随机向量的相关回到 0 附近，真值–程序的对应仍在。
+g = rng.normal(size=P * N)
+Tg = T + 1.5 * g[:, None]; Zg = rng.normal(size=(P * N, 200)) + 1.5 * g[:, None]
+raw_null = ns.spearman_within(Tg, Zg, sample)[0].mean()
+Tr, Zr = ns.rank_residuals(Tg, g, sample), ns.rank_residuals(Zg, g, sample)
+res_null = ns.pearson_within(Tr, Zr, sample)[0].mean()
+res_diag = np.diag(ns.pearson_within(Tr, ns.rank_residuals(Tg + 0.3 * rng.normal(size=T.shape), g, sample), sample)[0]).mean()
+assert raw_null > 0.4 and abs(res_null) < 0.05 and res_diag > 0.8, (raw_null, res_null, res_diag)
+
+# 例 9（v1.2）：某一列就是通用轴本身 → 残差为 0，相关记 0，不报错
+Rg = ns.pearson_within(ns.rank_residuals(g[:, None], g, sample), Tr, sample)[0]
+assert np.allclose(Rg, 0, atol=1e-6), Rg
+
+# 例 10（v1.2）：真值冗余阈值是 0.4。两个真值患者内相关约 0.45，一个程序同时命中它们 → 不算"被合并"
+ns_T = T.copy(); ns_T[:, 1] = 0.55 * T[:, 0] + rng.normal(size=P * N)
+tt = ns.spearman_within(ns_T, ns_T, sample)[0]
+assert 0.4 <= tt[0, 1] < 0.5, tt[0, 1]
+Rm = ns.spearman_within(ns_T[:, :2], ns_T[:, [0]], sample)[0]
+tc10 = ns.classify(Rm, np.array([0.1, 0.1]), np.eye(1), tt[:2, :2])[0]
+assert "被合并" not in tc10, tc10
+
 print("全部通过")

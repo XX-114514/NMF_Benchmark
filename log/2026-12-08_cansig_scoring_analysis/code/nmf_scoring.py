@@ -7,20 +7,30 @@ nmf_scoring.py —— 适配 NMF 的评分（计划见 docs/NMF适配评分计�
 约定：活性矩阵都是 细胞 × 列 的 numpy 数组；sample 是每个细胞所属的患者（长度 = 细胞数）。
 真值有 m 个（记作 t），程序有 K 个（记作 k）。
 
-【阈值的来源】下面 5 个默认值都是 Claude 在 2026-12-08 的建议值；用户同意先按建议值试算，
-尚未作最终确认。可能的问题记录在 docs/NMF适配评分计划.md 第 10 节。
+【设定的来源】（详细记录见 docs/NMF适配评分计划.md 第 10、12 节）
+  - 下面所有默认值最初都是 Claude 在 2026-12-08 提出的建议值，不是文献里的标准值。
+  - v1.1（试算）：η² > 0.5 或基因 < 20 → 不可评；冗余阈值 0.5；只有"匹配表达量"一种基线。
+  - v1.2（本文件现在的状态）：试算发现三个问题后，Claude 提出修改建议，用户在 2026-12-08 决定
+      "同时报告两种基线；筛查和冗余按 Claude 推荐的做"。所以：
+      · 两种基线都算：匹配表达量（within）、匹配表达量并去掉通用轴（within_noaxis）；
+      · η² 和基因数只作标注，可评标准改为"患者内一致性"（COHERENCE_*）；
+      · 真值之间的冗余阈值降到 0.4（REDUNDANT_TRUTH），程序之间仍是 0.5（REDUNDANT_PROGRAM）。
+    具体数值（0.4、分半次数、95% 分位数等）仍是 Claude 选的，没有逐项经过用户确认。
 """
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 from scipy.stats import rankdata
 
-MIN_CELLS = 50            # 每个患者至少多少个细胞才参加患者内相关          （Claude 建议值）
-ETA2_PATIENT = 0.5        # 真值的患者解释比例超过它 → "患者主导"             （Claude 建议值）
-MIN_TRUTH_GENES = 20      # 真值签名在数据里的可用基因少于它 → "基因不足"     （Claude 建议值）
-REDUNDANT_CORR = 0.5      # 两个真值 / 两个程序的患者内相关 ≥ 它 → 视为冗余    （Claude 建议值）
-HIT_QUANTILE = 0.95       # 命中阈值 = 最大统计量零分布的这个分位数            （Claude 建议值）
+MIN_CELLS = 50            # 每个患者至少多少个细胞才参加患者内相关
+ETA2_PATIENT = 0.5        # 真值的患者解释比例超过它 → 标注"患者主导"（v1.2 起只标注，不排除）
+MIN_TRUTH_GENES = 20      # 真值签名的可用基因少于它 → 标注"基因不足"（v1.2 起只标注，不排除）
+REDUNDANT_TRUTH = 0.4     # 两个真值的患者内相关 ≥ 它 → 冗余对（v1.1 为 0.5）
+REDUNDANT_PROGRAM = 0.5   # 两个程序的患者内相关 ≥ 它 → 冗余
+HIT_QUANTILE = 0.95       # 命中阈值 = 最大统计量零分布的这个分位数
 SECONDARY_FRAC = 0.5      # "明显命中"的相对门槛：相关值不低于该真值、该程序各自最好命中的这个比例
-                          #   （Claude 建议值；单元测试中发现：不加这一条，刚过阈值的偶然命中会把"恢复"误判为"拆分"或"被合并"）
+                          #   （单元测试中发现：不加这一条，刚过阈值的偶然命中会把"恢复"误判为"拆分"或"被合并"）
+COHERENCE_SPLITS = 20     # 患者内一致性：把真值基因随机分成两半的次数
+COHERENCE_QUANTILE = 0.95 # 真值的一致性要超过随机基因集一致性的这个分位数才算"可评"
 
 
 # ------------------------------------------------------------------ 相关
@@ -61,6 +71,38 @@ def spearman_between(A, B, sample):
     mA = np.vstack([A[sample == s].mean(axis=0) for s in groups])
     mB = np.vstack([B[sample == s].mean(axis=0) for s in groups])
     return spearman_pooled(mA, mB)
+
+
+def rank_residuals(X, g, sample, min_cells=MIN_CELLS):
+    """去掉通用轴：每个患者内，把 X 的各列和 g 都转成秩，再从 X 的秩里回归掉 g 的秩（线性）。
+
+    返回与 X 同形状的残差矩阵；细胞数不足的患者整行为 NaN（pearson_within 会跳过）。
+    对残差算患者内 Pearson 相关，就是"控制了 g 的患者内偏 Spearman 相关"。
+    例：X 的某一列就等于 g → 残差全为 0，它与任何东西的相关记 0。
+    """
+    X = np.asarray(X, dtype=float); g = np.asarray(g, dtype=float); sample = np.asarray(sample)
+    out = np.full(X.shape, np.nan)
+    for s in np.unique(sample):
+        idx = sample == s
+        if idx.sum() < min_cells:
+            continue
+        R = rankdata(X[idx], axis=0); R = R - R.mean(axis=0)
+        r = rankdata(g[idx]); r = r - r.mean()
+        out[idx] = R - np.outer(r, R.T @ r / (r @ r)) if (r @ r) > 0 else R
+    return out
+
+
+def pearson_within(A, B, sample, min_cells=MIN_CELLS):
+    """患者内 Pearson 相关，对患者等权平均（用于 rank_residuals 的输出）。返回 (a × b 矩阵, 患者数)。"""
+    sample = np.asarray(sample)
+    mats = []
+    for s in np.unique(sample):
+        idx = sample == s
+        if idx.sum() >= min_cells and not np.isnan(A[idx]).any() and not np.isnan(B[idx]).any():
+            mats.append(_corr_cols(A[idx], B[idx]))
+    if not mats:
+        raise ValueError("没有细胞数足够的患者")
+    return np.mean(mats, axis=0), len(mats)
 
 
 def eta2(x, sample):
@@ -120,7 +162,7 @@ def calibrate(S, S_null, max_null):
 
 
 # ------------------------------------------------------------------ 失败分类
-def classify(R, tau, PP, TT, assigned):
+def classify(R, tau, PP, TT, assigned=None):
     """把每个真值和每个程序归类。
 
     R：m × K 患者内相关；tau：长度 m 的命中阈值；PP：K × K 程序之间的患者内相关；
@@ -134,9 +176,9 @@ def classify(R, tau, PP, TT, assigned):
     真值的类别（按顺序判定，先满足哪条算哪条）：
       漏检    没有程序命中它；
       弱命中  有程序命中它，但没有明显命中（超出随机水平，但那些程序主要跟随别的真值）；
-      被合并  明显命中它的最好的程序，同时明显命中另一个与它不冗余的真值（TT < 0.5）；
-      拆分    有 ≥ 2 个程序明显命中它，其中至少一对程序彼此不冗余（PP < 0.5）；
-      冗余    有 ≥ 2 个程序明显命中它，且它们两两冗余（PP ≥ 0.5）；
+      被合并  明显命中它的最好的程序，同时明显命中另一个与它不冗余的真值（TT < REDUNDANT_TRUTH）；
+      拆分    有 ≥ 2 个程序明显命中它，其中至少一对程序彼此不冗余（PP < REDUNDANT_PROGRAM）；
+      冗余    有 ≥ 2 个程序明显命中它，且它们两两冗余（PP ≥ REDUNDANT_PROGRAM）；
       恢复    恰好 1 个程序明显命中它，且这个程序没有明显命中别的不冗余真值。
     程序的类别：已匹配（至少明显命中一个真值）/ 未匹配。未匹配不算错误。
     返回 (真值类别, 程序类别, 命中矩阵, 明显命中矩阵)。
@@ -153,13 +195,13 @@ def classify(R, tau, PP, TT, assigned):
         if len(ks) == 0:
             truth_cls.append("弱命中"); continue
         best = ks[np.argmax(R[t, ks])]
-        others = [u for u in np.flatnonzero(strong[:, best]) if u != t and TT[t, u] < REDUNDANT_CORR]
+        others = [u for u in np.flatnonzero(strong[:, best]) if u != t and TT[t, u] < REDUNDANT_TRUTH]
         if others:
             truth_cls.append("被合并")
         elif len(ks) >= 2:
             sub = PP[np.ix_(ks, ks)]
             off = sub[~np.eye(len(ks), dtype=bool)]
-            truth_cls.append("拆分" if (off < REDUNDANT_CORR).any() else "冗余")
+            truth_cls.append("拆分" if (off < REDUNDANT_PROGRAM).any() else "冗余")
         else:
             truth_cls.append("恢复")
     prog_cls = ["已匹配" if strong[:, k].any() else "未匹配" for k in range(K)]

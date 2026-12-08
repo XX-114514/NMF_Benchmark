@@ -1,0 +1,179 @@
+method	K	seed	converged	n_iter	seconds
+LIGER_iNMF	4	1		30.0	7.19
+LIGER_iNMF	4	2		30.0	7.22
+LIGER_iNMF	4	3		30.0	7.24
+LIGER_iNMF	5	1		30.0	6.34
+LIGER_iNMF	5	2		30.0	6.38
+LIGER_iNMF	5	3		30.0	6.89
+LIGER_iNMF	6	1		30.0	7.93
+LIGER_iNMF	6	2		30.0	7.14
+LIGER_iNMF	6	3		30.0	7.05
+LIGER_iNMF	7	1		30.0	7.15
+LIGER_iNMF	7	2		30.0	7.91
+LIGER_iNMF	7	3		30.0	8.16
+LIGER_iNMF	8	1		30.0	7.94
+LIGER_iNMF	8	2		30.0	8.17
+LIGER_iNMF	8	3		30.0	7.95
+NMF_brunet	4	1	True	1150.0	939.94
+NMF_brunet	5	1	True	1190.0	1116.4
+NMF_brunet	6	1	True	1060.0	1113.56
+NMF_brunet	7	1	True	1790.0	1985.87
+NMF_brunet	8	1	True	1600.0	1916.39
+NMF_nsNMF	4	1	True	880.0	729.76
+NMF_nsNMF	5	1	True	2210.0	3094.73
+NMF_nsNMF	6	1	True	2530.0	4461.71
+RcppML	4	1	True	15.0	0.8
+RcppML	4	2	True	15.0	0.78
+RcppML	4	3	True	18.0	0.89
+RcppML	5	1	True	32.0	1.3
+RcppML	5	2	True	23.0	1.01
+RcppML	5	3	True	20.0	0.91
+RcppML	6	1	True	46.0	1.92
+RcppML	6	2	True	23.0	1.09
+RcppML	6	3	True	20.0	0.96
+RcppML	7	1	True	26.0	1.27
+RcppML	7	2	True	44.0	1.96
+RcppML	7	3	True	17.0	0.9
+RcppML	8	1	True	24.0	1.01
+RcppML	8	2	True	39.0	1.69
+RcppML	8	3	True	19.0	1.02
+Spectra	4	1			1589.63
+Spectra	5	1			2080.83
+Spectra	6	1			527.97
+Spectra	7	1			8924.64
+Spectra	8	1			6113.8
+cNMF	4	1			138.2
+cNMF	4	2			137.19
+cNMF	4	3			139.77
+cNMF	5	1			112.42
+cNMF	5	2			108.95
+cNMF	5	3			115.73
+cNMF	6	1			93.67
+cNMF	6	2			94.98
+cNMF	6	3			98.36
+cNMF	7	1			157.63
+cNMF	7	2			164.84
+cNMF	7	3			164.3
+cNMF	8	1			252.74
+cNMF	8	2			259.64
+cNMF	8	3			282.73
+fastTopics	4	1	True	200.0	192.59
+fastTopics	5	1	True	200.0	224.1
+fastTopics	6	1	True	200.0	253.41
+fastTopics	7	1	True	200.0	274.32
+fastTopics	8	1	True	200.0	316.92
+fastTopics_randinit	4	1	True	200.0	196.8
+fastTopics_randinit	4	2	True	200.0	193.14
+fastTopics_randinit	4	3	True	200.0	209.8
+fastTopics_randinit	5	1	True	200.0	222.64
+fastTopics_randinit	5	2	True	200.0	216.86
+fastTopics_randinit	5	3	True	200.0	216.91
+fastTopics_randinit	6	1	True	200.0	259.59
+fastTopics_randinit	6	2	True	200.0	259.73
+fastTopics_randinit	6	3	True	200.0	253.23
+fastTopics_randinit	7	1	True	200.0	273.75
+fastTopics_randinit	7	2	True	200.0	279.19
+fastTopics_randinit	7	3	True	200.0	278.56
+fastTopics_randinit	8	1	True	200.0	308.74
+fastTopics_randinit	8	2	True	200.0	309.23
+fastTopics_randinit	8	3	True	200.0	303.38
+log1pNMF	4	1	False	100.0	137.47
+log1pNMF	5	1	False	100.0	158.43
+log1pNMF	6	1	False	100.0	187.26
+log1pNMF	7	1	False	100.0	212.35
+log1pNMF	8	1	False	100.0	232.88
+log1pNMF_long	4	1	True	288.0	575.21
+log1pNMF_long	5	1	True	502.0	1553.43
+log1pNMF_long	6	1	True	697.0	2125.84
+log1pNMF_long	7	1	True	774.0	3957.52
+log1pNMF_long	8	1	False	1000.0	4520.16
+log1pNMF_randinit	4	1	False	100.0	139.06
+log1pNMF_randinit	4	2	False	100.0	139.57
+log1pNMF_randinit	4	3	False	100.0	139.5
+log1pNMF_randinit	5	1	False	100.0	160.2
+log1pNMF_randinit	5	2	False	100.0	163.35
+log1pNMF_randinit	5	3	False	100.0	161.62
+log1pNMF_randinit	6	1	False	100.0	299.06
+log1pNMF_randinit	6	2	False	100.0	191.08
+log1pNMF_randinit	6	3	False	100.0	188.63
+log1pNMF_randinit	7	1	False	100.0	338.76
+log1pNMF_randinit	7	2	False	100.0	333.73
+log1pNMF_randinit	7	3	False	100.0	336.2
+log1pNMF_randinit	8	1	False	100.0	371.34
+log1pNMF_randinit	8	2	False	100.0	366.17
+log1pNMF_randinit	8	3	False	100.0	362.12
+scHPF	4	1	True	170.0	171.41
+scHPF	4	2	True	140.0	138.44
+scHPF	4	3	True	130.0	159.41
+scHPF	5	1	True	210.0	265.15
+scHPF	5	2	True	120.0	284.09
+scHPF	5	3	True	140.0	254.88
+scHPF	6	1	True	290.0	396.58
+scHPF	6	2	True	200.0	300.49
+scHPF	6	3	True	170.0	291.55
+scHPF	7	1	True	440.0	430.09
+scHPF	7	2	True	380.0	765.57
+scHPF	7	3	True	110.0	312.97
+scHPF	8	1	True	230.0	391.89
+scHPF	8	2	True	530.0	591.59
+scHPF	8	3	True	340.0	563.99
+sklearn_fro	4	1	True	371.0	6.55
+sklearn_fro	4	2	True	346.0	6.13
+sklearn_fro	4	3	True	452.0	8.29
+sklearn_fro	5	1	True	287.0	5.88
+sklearn_fro	5	2	True	370.0	7.55
+sklearn_fro	5	3	True	531.0	10.81
+sklearn_fro	6	1	True	445.0	8.92
+sklearn_fro	6	2	True	347.0	6.98
+sklearn_fro	6	3	True	677.0	13.56
+sklearn_fro	7	1	True	374.0	9.05
+sklearn_fro	7	2	True	369.0	8.98
+sklearn_fro	7	3	True	475.0	11.27
+sklearn_fro	8	1	True	419.0	8.97
+sklearn_fro	8	2	True	417.0	9.19
+sklearn_fro	8	3	True	457.0	9.87
+sklearn_fro_default	4	1	False	200.0	3.84
+sklearn_fro_default	5	1	False	200.0	4.51
+sklearn_fro_default	6	1	False	200.0	4.31
+sklearn_fro_default	7	1	False	200.0	5.22
+sklearn_fro_default	8	1	True	193.0	4.65
+sklearn_fro_varnorm	4	1	True	74.0	1.41
+sklearn_fro_varnorm	4	2	True	53.0	1.04
+sklearn_fro_varnorm	4	3	True	72.0	1.53
+sklearn_fro_varnorm	5	1	True	83.0	1.78
+sklearn_fro_varnorm	5	2	True	102.0	2.19
+sklearn_fro_varnorm	5	3	True	90.0	1.94
+sklearn_fro_varnorm	6	1	True	44.0	1.0
+sklearn_fro_varnorm	6	2	True	43.0	0.96
+sklearn_fro_varnorm	6	3	True	45.0	1.01
+sklearn_fro_varnorm	7	1	True	80.0	2.02
+sklearn_fro_varnorm	7	2	True	78.0	1.96
+sklearn_fro_varnorm	7	3	True	81.0	2.04
+sklearn_fro_varnorm	8	1	True	151.0	3.45
+sklearn_fro_varnorm	8	2	True	107.0	2.48
+sklearn_fro_varnorm	8	3	True	113.0	2.52
+sklearn_fro_varnorm_default	4	1	True	45.0	1.17
+sklearn_fro_varnorm_default	5	1	True	65.0	1.78
+sklearn_fro_varnorm_default	6	1	True	40.0	1.22
+sklearn_fro_varnorm_default	7	1	True	145.0	3.92
+sklearn_fro_varnorm_default	8	1	True	109.0	2.77
+sklearn_kl	4	1	True	60.0	46.03
+sklearn_kl	4	2	True	120.0	90.07
+sklearn_kl	4	3	True	120.0	86.68
+sklearn_kl	5	1	True	60.0	48.21
+sklearn_kl	5	2	True	70.0	56.31
+sklearn_kl	5	3	True	110.0	87.02
+sklearn_kl	6	1	True	70.0	64.86
+sklearn_kl	6	2	True	90.0	80.41
+sklearn_kl	6	3	True	110.0	98.19
+sklearn_kl	7	1	True	100.0	96.66
+sklearn_kl	7	2	True	110.0	106.76
+sklearn_kl	7	3	True	140.0	134.78
+sklearn_kl	8	1	True	100.0	108.59
+sklearn_kl	8	2	True	100.0	107.92
+sklearn_kl	8	3	True	80.0	80.28
+sklearn_kl_default	4	1	True	120.0	80.9
+sklearn_kl_default	5	1	True	80.0	65.98
+sklearn_kl_default	6	1	True	90.0	81.94
+sklearn_kl_default	7	1	True	70.0	68.77
+sklearn_kl_default	8	1	True	80.0	88.86

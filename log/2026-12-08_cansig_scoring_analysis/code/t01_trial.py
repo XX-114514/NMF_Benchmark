@@ -1,4 +1,7 @@
 """
+【已归档】这是 v1.1 的试算脚本（2026-12-08），结果在 reports/scoring_v2_trial/。此后 nmf_scoring.py 的
+真值冗余阈值由 0.5 改为 0.4，所以现在重跑本脚本，失败分类会与当时略有不同。正式评分见 ../s09_nmf_score.py。
+
 t01_trial.py —— 新评分的试算：一个"签名集 × 数据集"（发现数据集 = 打分数据集），K = k、k+1、k+2，种子 1
 
 步骤（对应 docs/NMF适配评分计划.md 的各节）：
@@ -61,7 +64,7 @@ def main():
     scr["most_similar_truth"] = [gt_names[j] for j in off.argmax(axis=1)]
     scr["flag_patient_dominated"] = scr.eta2_patient > ns.ETA2_PATIENT
     scr["flag_few_genes"] = scr.n_genes_available < ns.MIN_TRUTH_GENES
-    scr["flag_redundant_pair"] = scr.max_within_corr_other_truth >= ns.REDUNDANT_CORR
+    scr["flag_redundant_pair"] = scr.max_within_corr_other_truth >= 0.5
     scr["evaluable"] = ~(scr.flag_patient_dominated | scr.flag_few_genes)
     scr.to_csv(out / "truth_screening.tsv", sep="\t")
     ev = scr.evaluable.to_numpy()
