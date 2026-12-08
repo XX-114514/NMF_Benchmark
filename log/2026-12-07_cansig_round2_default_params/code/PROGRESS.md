@@ -10,8 +10,10 @@
 | 12-07 约 21:00 | Spectra 70 个全部完成；第一次分析（31519126–29）完成，无报错 |
 | 12-07 22:30 | 写出 docs/结果解读.md 第一版（不含 CoGAPS；brunet、nsNMF 只有部分）。brunet 70/70、nsNMF 43/70、CoGAPS 0/70。提交第二次分析，等 brunet/nsNMF 全部结束后自动开始 |
 | 12-08 | 新评分试算（5 个组合，阈值为 Claude 建议值，未最终确认）完成，结果与问题见 docs/评分试算结果.md；零分布偏高已用 d02_null_check.py 诊断。brunet 70/70、nsNMF 67/70、CoGAPS 0/70。全量重算等用户确认 |
+| 12-08 下午 | 用户决定：两种基线都报告，筛查和冗余按 Claude 的推荐做，推进全量重算。写出 docs/评分试算发现的问题.md、计划第 12 节；新增 s09（评分）、s10（汇总）。提交 s09：Ji 试跑 31576675、其余 15 个组合 31582948；s10 在其后自动运行。第二轮代码、报告和试算材料已推送到 GitHub 分支 claude/cansig-scoring-analysis |
+| 12-08 傍晚 | 新评分 v1.2 全量重算完成：16 个组合全部成功（s09 31576675、31582948；s10 31583021），无报错。写出 docs/新评分全量结果解读.md，结果在 reports/nmf_scores/。不含 CoGAPS |
 
 ## 待办
-1. brunet/nsNMF 完成 → 第二次分析自动运行 → 更新 docs/结果解读.md 中这两个方法的数字
-2. CoGAPS 完成后（预计 12-10 至 12-11）→ 再跑一次 analysis/submit_analysis.sh，补 CoGAPS 的解读
-3. 推送到 GitHub（待用户确认）
+1. nsNMF 剩余 3 个运行完成 → 第二次分析（31535113–16）自动运行 → 更新 docs/结果解读.md 中 brunet、nsNMF 的数字
+2. CoGAPS 完成后（预计 12-10 至 12-11）→ 重跑 analysis/submit_analysis.sh，以及 s09（analysis_s09.tsv）和 s10 → 补 CoGAPS 的解读 → 推送
+3. 待用户决定：筛查标准在这批数据上不起作用（26 个真值全部可评），是否换更严的标准；通用轴的性质是否要验证
