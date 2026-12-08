@@ -1,0 +1,32 @@
+FILE Seurat_object_TNFA_Perturb_seq.rds 
+Seurat 5.3.1 
+class Seurat 
+An object of class Seurat 
+33525 features across 386631 samples within 1 assay 
+Active assay: RNA (33525 features, 2000 variable features)
+ 2 layers present: counts, data
+
+ASSAY RNA Assay 
+  layer counts dim 33525 x 386631 | integer TRUE | max 953.00 | class dgCMatrix
+  UMI/cell median 4618  genes/cell median 2601
+  layer data dim 33525 x 386631 | integer FALSE | max 7.18 | class dgCMatrix
+
+META columns: orig.ident, nCount_RNA, nFeature_RNA, sample, cell_type, pathway, percent.mito, sample_ID, Batch_info, bc1_well, bc2_well, bc3_well, guide, gene, mixscale_score 
+  orig.ident: 32 levels | 42=19592; 41=18398; 43=18285; 44=17654; 49=15649; 33=15571; 34=14947; 35=14878; 29=14824; 31=14608; 30=14333; 32=14296
+  nCount_RNA numeric: min 560 median 4.62e+03 max 1.05e+05 NA 0
+  nFeature_RNA numeric: min 501 median 2.6e+03 max 9.96e+03 NA 0
+  sample: 7 levels | HT29_TNFA=94460; MCF7_TNFA=69482; K562_TNFA=62635; HAP1_TNFA=60865; A549_TNFA=48322; BXPC3_TNFA=27316; BXCP3_TNFA=23551
+  cell_type: 6 levels | HT29=94460; MCF7=69482; K562=62635; HAP1=60865; BXPC3=50867; A549=48322
+  pathway: 1 levels | TNFA=386631
+  percent.mito numeric: min 0 median 7.37 max 20 NA 0
+  sample_ID: 16 levels | sample_7=25324; sample_2=24921; sample_6=24767; sample_5=24750; sample_8=24668; sample_4=24495; sample_10=24208; sample_16=24197; sample_3=24066; sample_15=24044; sample_14=24016; sample_9=24012
+  Batch_info: 2 levels | Rep2=198732; Rep1=187899
+  bc1_well: 25 levels | NA=187899; D7=11133; D5=10571; D6=10404; D8=10266; C9=9799; C11=9444; C10=9407; C12=9277; D3=8535; D2=8369; C2=8106
+  bc2_well: 97 levels | NA=187899; H12=2956; H11=2580; H9=2482; H10=2479; H6=2400; H7=2377; B2=2270; A4=2265; B6=2247; C9=2229; D10=2228
+  bc3_well: 97 levels | NA=187899; C12=2306; B1=2291; B3=2269; B10=2264; C6=2253; B7=2239; D9=2236; C11=2233; A3=2223; C7=2219; B11=2211
+  guide: 179 levels | MMP9g2=6569; MAPK9g2=6338; IRF1g2=5679; CASP7g1=5531; NFKBIAg2=5104; TRAF3g1=5074; NKX3-1g1=4924; TNFRSF1Bg2=4922; MYCg3=4650; REPIN1g3=4605; ID2g3=4596; MAP2K3g3=4519
+  gene: 56 levels | NT=21097; IRF1=13757; MMP9=13727; CSF2=12362; REPIN1=11939; NFKBIA=11816; MTF1=11574; TNFRSF1B=11077; NKX3-1=9952; ID2=9947; TRAF3=9696; NFKBIE=9511
+  mixscale_score numeric: min -10.7 median 1 max 18.3 NA 0
+
+reductions:  
+DONE

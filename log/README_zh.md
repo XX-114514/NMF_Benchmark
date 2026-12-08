@@ -30,5 +30,6 @@
 | 2026-12-05 | Claude | [CanSig 数据上的 NMF 探索性实验：结果](2026-12-05_cansig_nmf_pilot/README_zh.md)（10 个数据集，3,038 次运行；[主要发现](2026-12-05_cansig_nmf_pilot/reports/summary/FINDINGS.md)）；同时发布 [项目总计划 v2](2026-12-03_project_plan_v2_zh.md) 与 [探索性实验方案](2026-12-04_cansig_exploratory_run_zh.md)。 |
 | 2026-12-07 → | Claude | [CanSig 数据第二轮：改用各软件默认参数](2026-12-07_cansig_round2_default_params/README_zh.md)。用户指出第一轮参数与默认值不符（CoGAPS 2000 对 50000 次迭代等），要求全部重做；12-05 的第一轮结果作废。新接入 scHPF、Spectra。3,565 / 3,638 个运行完成，CoGAPS 仍在计算。 |
 | 2026-12-08 | Claude | [CanSig 评分方法分析与适配 NMF 的评分](2026-12-08_cansig_scoring_analysis/README_zh.md)：CanSig 评分与 NMF 不相配的 4 个环节；新评分（患者内相关 + 扣除零分布）计划、5 个组合的试算、[试算发现的 3 个问题及处理](2026-12-08_cansig_scoring_analysis/04_评分试算发现的问题.md)。阈值为 Claude 的建议值；用户决定同时报告两种基线、筛查和冗余按 Claude 的推荐做，并对全部运行重算，[结果解读](2026-12-08_cansig_scoring_analysis/05_新评分全量结果解读.md)：方法排序与 CanSig 得分基本一致（秩相关 0.92），差别主要在数据集之间；新的可评标准未筛掉任何真值。不含 CoGAPS。 |
+| 2026-12-08 | Claude | [外部真值数据：下载与核查](2026-12-08_external_truth_data/README_zh.md)。按用户要求找与 CanSig 同类的文献签名数据和适合 NMF 的扰动数据，110 个文件、34.7 GB，校验全部通过。逐项核查后：文献签名类 16 个数据集中 7 个可直接用、7 个要先补签名或注释、2 个不建议作主力；扰动类 14 组中 9 组可直接用、3 组有限制、2 组不能用。未做预处理，未跑方法；使用顺序是 Claude 的建议，待确认。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。

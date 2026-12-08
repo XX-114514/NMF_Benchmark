@@ -1,0 +1,24 @@
+FILE Bulk_RNAseq_Seurat_object_IFNG_and_TGFB_stim.rds 
+Seurat 5.3.1 
+class Seurat 
+An object of class Seurat 
+60649 features across 9 samples within 1 assay 
+Active assay: RNA (60649 features, 2000 variable features)
+ 3 layers present: counts, data, scale.data
+
+ASSAY RNA Assay 
+  layer counts dim 60649 x 9 | integer TRUE | max 930.00 | class dgCMatrix
+  UMI/cell median 637770  genes/cell median 16530
+  layer data dim 60649 x 9 | integer FALSE | max 2.97 | class dgCMatrix
+  layer scale.data dim 2000 x 9 | integer FALSE | max 3.59 | class matrix
+
+META columns: orig.ident, nCount_RNA, nFeature_RNA, sample, stim, replicate 
+  orig.ident: 1 levels | SeuratProject=9
+  nCount_RNA numeric: min 5e+05 median 6.38e+05 max 8.56e+05 NA 0
+  nFeature_RNA numeric: min 1.37e+04 median 1.65e+04 max 1.81e+04 NA 0
+  sample: 9 levels | IFNG_rep1=1; IFNG_rep2=1; IFNG_rep3=1; TGFB1_rep1=1; TGFB1_rep2=1; TGFB1_rep3=1; control_rep1=1; control_rep2=1; control_rep3=1
+  stim: 3 levels | IFNG=3; TGFB1=3; control=3
+  replicate: 3 levels | rep1=3; rep2=3; rep3=3
+
+reductions:  
+DONE
