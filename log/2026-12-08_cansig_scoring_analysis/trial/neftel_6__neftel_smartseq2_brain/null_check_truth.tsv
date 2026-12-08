@@ -1,0 +1,7 @@
+	truth_vs_axis_within	truth_vs_n_detected_within	truth_vs_matched_random_mean	truth_vs_uniform_random_mean	truth_vs_matched_random_mean_axis_removed
+npc2	-0.177	-0.045	-0.098	-0.052	-0.004
+ac	0.513	0.05	0.285	0.065	0.016
+opc	0.281	0.116	0.158	-0.015	0.01
+mes2	0.321	0.085	0.175	0.083	0.009
+npc1	-0.134	-0.059	-0.072	-0.069	-0.003
+mes1	0.464	-0.0	0.255	0.128	0.011

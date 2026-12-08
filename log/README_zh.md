@@ -28,6 +28,7 @@
 | 2026-12-04 | Claude | **NMF 环境与新方法接入基本完成**：nmf_py 合并进 R 镜像；GeneNMF（0.9.2，另有 0.4.0 供 CanSig 对照）、scHPF、Spectra 安装并接入 `nmfbench`；全部测试（含真实 R）141/141 通过。下一步处理其他环境问题。 |
 | 2026-12-04 | Claude | 探索性实验方案：在 CanSig 数据（恶性细胞）上运行全部方法。已核实 CanSig 的预处理；真值签名文件不在其仓库中；数据下载与存放待确认。 |
 | 2026-12-05 | Claude | [CanSig 数据上的 NMF 探索性实验：结果](2026-12-05_cansig_nmf_pilot/README_zh.md)（10 个数据集，3,038 次运行；[主要发现](2026-12-05_cansig_nmf_pilot/reports/summary/FINDINGS.md)）；同时发布 [项目总计划 v2](2026-12-03_project_plan_v2_zh.md) 与 [探索性实验方案](2026-12-04_cansig_exploratory_run_zh.md)。 |
-| 2026-12-08 | Claude | [CanSig 评分方法分析与适配 NMF 的评分计划](2026-12-08_cansig_scoring_analysis/README_zh.md)：CanSig 评分与 NMF 不相配的 4 个环节及实测诊断；[新评分计划草案](2026-12-08_cansig_scoring_analysis/02_NMF适配评分计划.md)（患者内相关 + 扣除零分布，待确认后重算）。注：12-05 的第一轮结果因参数与软件默认值不符已作废，第二轮结果待 CoGAPS 完成后推送。 |
+| 2026-12-07 → | Claude | [CanSig 数据第二轮：改用各软件默认参数](2026-12-07_cansig_round2_default_params/README_zh.md)。用户指出第一轮参数与默认值不符（CoGAPS 2000 对 50000 次迭代等），要求全部重做；12-05 的第一轮结果作废。新接入 scHPF、Spectra。3,565 / 3,638 个运行完成，CoGAPS 仍在计算。 |
+| 2026-12-08 | Claude | [CanSig 评分方法分析与适配 NMF 的评分](2026-12-08_cansig_scoring_analysis/README_zh.md)：CanSig 评分与 NMF 不相配的 4 个环节；新评分（患者内相关 + 扣除零分布）计划、5 个组合的试算、[试算发现的 3 个问题及处理](2026-12-08_cansig_scoring_analysis/04_评分试算发现的问题.md)。阈值为 Claude 的建议值；用户决定同时报告两种基线、筛查和冗余按 Claude 的推荐做，并对全部运行重算，[结果解读](2026-12-08_cansig_scoring_analysis/05_新评分全量结果解读.md)：方法排序与 CanSig 得分基本一致（秩相关 0.92），差别主要在数据集之间；新的可评标准未筛掉任何真值。不含 CoGAPS。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。

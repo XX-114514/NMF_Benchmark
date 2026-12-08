@@ -1,0 +1,8 @@
+	value
+signature_bin_mean	22.105
+rand_rand_within_matched	0.261
+rand_rand_within_uniform	0.059
+axis_vs_n_detected_within	0.313
+mu0_matched_K=k	0.21
+mu0_uniform_K=k	0.106
+mu0_matched_axis_removed_K=k	0.103

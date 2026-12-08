@@ -1,0 +1,5 @@
+	n_genes_available	eta2_patient	max_within_corr_other_truth	most_similar_truth	flag_patient_dominated	flag_few_genes	flag_redundant_pair	evaluable
+AC	50	0.5165032906454275	0.3018726682791749	MES	True	False	False	False
+MES	50	0.4209158603997215	0.3018726682791749	AC	False	False	False	True
+NPC	50	0.5097658023938467	0.12806454313807375	OPC	True	False	False	False
+OPC	50	0.43484948051292743	0.28913528149515844	AC	False	False	False	True

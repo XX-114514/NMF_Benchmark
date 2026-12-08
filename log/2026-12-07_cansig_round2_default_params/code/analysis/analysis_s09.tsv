@@ -1,0 +1,17 @@
+step	a	b
+s09	neftel_4	neftel_smartseq2_brain
+s09	neftel_6	neftel_smartseq2_brain
+s09	neftel_4	neftel_10x_brain
+s09	neftel_6	neftel_10x_brain
+s09	neftel_4	yuan_brain
+s09	neftel_6	yuan_brain
+s09	neftel_4	couturier_brain
+s09	neftel_6	couturier_brain
+s09	neftel_4	wang_brain
+s09	neftel_6	wang_brain
+s09	kim_3	kim_lung
+s09	kim_3	bischoff_lung
+s09	kim_3	laughney_lung
+s09	ji_3	ji_skin
+s09	wu_4	wu_breast
+s09	wu_6	wu_breast

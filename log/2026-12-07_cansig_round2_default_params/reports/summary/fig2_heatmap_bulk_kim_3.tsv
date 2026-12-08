@@ -1,0 +1,39 @@
+scenario	kim_lung	kim_lung	kim_lung	bischoff_lung	bischoff_lung	bischoff_lung	laughney_lung	laughney_lung	laughney_lung
+delta_k	0	1	2	0	1	2	0	1	2
+label									
+sklearn_fro	0.552	0.496	0.632	0.475	0.569	0.587	0.295	0.413	0.401
+sklearn_fro_default	0.552	0.496	0.631	0.475	0.569	0.585	0.295	0.413	0.483
+sklearn_kl	0.505	0.524	0.504	0.478	0.523	0.593	0.338	0.359	0.392
+sklearn_kl_default	0.406	0.516	0.512	0.474	0.579	0.621	0.348	0.628	0.57
+sklearn_fro_varnorm	0.584	0.496	0.707	0.471	0.582	0.524	0.435	0.509	0.456
+sklearn_fro_varnorm_default	0.584	0.511	0.529	0.471	0.538	0.569	0.435	0.504	0.456
+cNMF	0.51	0.502	0.565	0.438	0.462	0.466	0.401	0.413	0.424
+RcppML	0.55	0.444	0.593	0.495	0.581	0.566	0.312	0.324	0.401
+NMF_brunet	0.449	0.512	0.516						
+NMF_nsNMF		0.569	0.546						
+fastTopics	0.49	0.465	0.643	0.539	0.539	0.472	0.321	0.346	0.419
+fastTopics_randinit	0.443	0.465	0.505	0.539	0.534	0.472	0.321	0.424	0.431
+log1pNMF	0.464	0.396	0.53	0.473	0.541	0.487	0.296	0.372	0.461
+log1pNMF_randinit	0.431	0.553	0.567	0.566	0.524	0.546	0.387	0.358	0.546
+log1pNMF_long	0.468	0.46	0.538	0.518	0.541	0.472	0.358	0.395	0.495
+scHPF	0.453	0.495	0.523	0.534	0.553	0.488	0.338	0.367	0.466
+LIGER_iNMF	0.459	0.401	0.586	0.546	0.529	0.486	0.21	0.366	0.44
+Spectra	0.521	0.586	0.459	0.556	0.542	0.506	0.368	0.451	0.491
+GeneNMF	0.548	0.619	0.666	0.548	0.603	0.578	0.512	0.533	0.584
+GeneNMF_default	0.288	0.483	0.437	0.445	0.5	0.452	0.441	0.555	0.518
+CanSig:bbknn	0.605	0.636	0.634	0.654	0.635	0.648	0.434	0.449	0.45
+CanSig:cca	0.42	0.33	0.528	0.412	0.34	0.365	0.415	0.469	0.415
+CanSig:genenmf	0.628	0.619	0.666	0.493	0.625	0.598	0.5	0.523	0.523
+CanSig:harmony	0.591	0.572	0.631	0.487	0.628	0.638	0.496	0.496	0.597
+CanSig:scalop	0.444	0.54	0.54	0.611	0.561	0.629	0.538	0.462	0.46
+CanSig:scvi	0.386	0.373	0.406	0.674	0.693	0.713	0.426	0.562	0.571
+CanSig:unintegrated	0.388	0.436	0.566	0.561	0.519	0.6	0.25	0.387	0.639
+LIGER_iNMF_seedconsensus	0.468	0.425	0.637						
+RcppML_seedconsensus	0.545	0.468	0.601						
+cNMF_seedconsensus	0.51	0.502	0.565						
+fastTopics_randinit_seedconsensus	0.434	0.465	0.628						
+log1pNMF_randinit_seedconsensus	0.445	0.576	0.503						
+scHPF_seedconsensus	0.369	0.494	0.52						
+sklearn_fro_seedconsensus	0.552	0.496	0.632						
+sklearn_fro_varnorm_seedconsensus	0.584	0.496	0.707						
+sklearn_kl_seedconsensus	0.548	0.513	0.468						

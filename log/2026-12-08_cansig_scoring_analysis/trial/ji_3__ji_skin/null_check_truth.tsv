@@ -1,0 +1,4 @@
+	truth_vs_axis_within	truth_vs_n_detected_within	truth_vs_matched_random_mean	truth_vs_uniform_random_mean	truth_vs_matched_random_mean_axis_removed
+diff	0.129	0.008	0.074	-0.008	-0.0
+TSK	0.209	-0.107	0.122	0.121	0.006
+basal	0.153	-0.272	0.092	0.141	0.009

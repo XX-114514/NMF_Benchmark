@@ -1,0 +1,4 @@
+	n_genes_available	eta2_patient	max_within_corr_other_truth	most_similar_truth	flag_patient_dominated	flag_few_genes	flag_redundant_pair	evaluable
+diff	50	0.09403978620725191	-0.5529929388949264	TSK	False	False	False	True
+TSK	50	0.17828265474436697	0.4714491648840362	basal	False	False	False	True
+basal	50	0.1905820157288755	0.4714491648840362	TSK	False	False	False	True
