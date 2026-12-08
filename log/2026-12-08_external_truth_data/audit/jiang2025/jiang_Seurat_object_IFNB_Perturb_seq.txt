@@ -1,0 +1,34 @@
+FILE Seurat_object_IFNB_Perturb_seq.rds 
+Seurat 5.3.1 
+class Seurat 
+An object of class Seurat 
+34025 features across 328542 samples within 1 assay 
+Active assay: RNA (34025 features, 2000 variable features)
+ 2 layers present: counts, data
+
+ASSAY RNA Assay 
+  layer counts dim 34025 x 328542 | integer TRUE | max 600.00 | class dgCMatrix
+  UMI/cell median 5130  genes/cell median 2818
+  layer data dim 34025 x 328542 | integer FALSE | max 7.09 | class dgCMatrix
+
+META columns: orig.ident, nCount_RNA, nFeature_RNA, sample, bc1_well, bc2_well, bc3_well, percent.mito, cell_type, pathway, RNA_snn_res.0.9, seurat_clusters, sample_ID, Batch_info, guide, gene, mixscale_score 
+  orig.ident: 24 levels | 24=21118; 21=21059; 23=21013; 22=20867; 13=17522; 15=17326; 14=17296; 16=15815; 19=15312; 10=14961; 18=14954; 09=14930
+  nCount_RNA numeric: min 568 median 5.13e+03 max 8.96e+04 NA 0
+  nFeature_RNA numeric: min 501 median 2.82e+03 max 1e+04 NA 0
+  sample: 7 levels | BXPC3_IFNB=73929; HAP1_IFNB=67959; MCF7_IFNB=58903; HT29_IFNB=56836; A549_IFNB=32233; K562_IFNB=28554; unknown_unknown=10128
+  bc1_well: 24 levels | B12=21118; B9=21059; B11=21013; B10=20867; B1=17522; B3=17326; B2=17296; B4=15815; B7=15312; A10=14961; B6=14954; A9=14930
+  bc2_well: 95 levels | A7=3946; D4=3831; B8=3830; H8=3795; H7=3782; H6=3778; C3=3776; B2=3770; B6=3765; D10=3760; A5=3759; B3=3738
+  bc3_well: 96 levels | B9=3879; D3=3813; B10=3716; C9=3663; C6=3649; D9=3649; D6=3629; D7=3629; G6=3627; C11=3614; G9=3613; B7=3604
+  percent.mito numeric: min 0 median 5.35 max 20 NA 0
+  cell_type: 6 levels | BXPC3=84057; HAP1=67959; MCF7=58903; HT29=56836; A549=32233; K562=28554
+  pathway: 1 levels | IFNB=328542
+  RNA_snn_res.0.9: 24 levels | NA=177537; 5=17495; 11=13702; 16=12222; 10=11235; 4=10975; 8=10237; 17=8253; 15=8091; 14=7744; 12=6923; 13=6644
+  seurat_clusters: 24 levels | NA=177537; 5=17495; 11=13702; 16=12222; 10=11235; 4=10975; 8=10237; 17=8253; 15=8091; 14=7744; 12=6923; 13=6644
+  sample_ID: 16 levels | sample_3=21813; sample_12=21066; sample_11=20918; sample_2=20868; sample_14=20834; sample_15=20695; sample_5=20664; sample_13=20500; sample_4=20437; sample_7=20389; sample_8=20262; sample_6=20255
+  Batch_info: 2 levels | Rep2=177537; Rep1=151005
+  guide: 197 levels | RAP1GAPg3=4374; DTX3Lg1=3937; IRF7g2=3561; STAT5Ag2=3525; ELK1g2=3460; IRF1g2=3419; BRD9g1=3237; IFNAR2g1=3215; ETS2g2=3186; BATF2g2=3148; CEBPGg1=3075; TYK2g3=3044
+  gene: 62 levels | NT=14582; STAT5A=8981; RAP1GAP=8441; VAV1=7833; IRF1=7817; IRF7=7795; ETS2=7717; ELK1=7593; STAT1=7516; DTX3L=7310; IFNAR2=6891; JAK1=6777
+  mixscale_score numeric: min -8.99 median 0.69 max 21.2 NA 0
+
+reductions:  
+DONE

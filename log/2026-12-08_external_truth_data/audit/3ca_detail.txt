@@ -1,0 +1,237 @@
+====================================================================================================
+Aynaud2020_Other-Models
+          2,165  Data_Aynaud2020_Other-Models/Samples.csv
+      1,166,748  Data_Aynaud2020_Other-Models/PDX/Cells.csv
+        163,448  Data_Aynaud2020_Other-Models/PDX/Genes.txt
+    502,533,513  Data_Aynaud2020_Other-Models/PDX/Exp_data_UMIcounts.mtx
+     47,757,186  Data_Aynaud2020_Other-Models/CellLines/Exp_data_counts.mtx
+         29,548  Data_Aynaud2020_Other-Models/CellLines/Cells.csv
+        250,374  Data_Aynaud2020_Other-Models/CellLines/Genes.txt
+  [CellLines] cells 598 | columns ['cell_name', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [CellLines] cell_type: {'NA': 598}
+  [CellLines] cell_subtype: {'d7_Xeno': 109, 'd0_Xeno': 106, 'd7+4': 96, 'd7': 48, 'd7+2': 48, 'd7+3': 48, 'd7+7': 48, 'd7+15': 48, 'd7+10': 47}
+  [CellLines] umap1: {'': 598}
+  [CellLines] umap2: {'': 598}
+  [CellLines] cell_cycle_phase: {'Not cycling': 277, 'Intermediate': 137, 'G2/M': 99, 'G1/S': 85}
+  [CellLines] mp_top_score: {'': 598}
+  [CellLines] mp_top: {'': 598}
+  [CellLines] mp_assignment: {'': 598}
+  [CellLines] malignant per sample: {}
+  [PDX] cells 15739 | columns ['cell_name', 'sample', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [PDX] cell_type: {'NA': 15739}
+  [PDX] cell_cycle_phase: {'Not cycling': 11745, 'G1/S': 1375, 'G2/M': 1124, '': 1066, 'Intermediate': 429}
+  [PDX] mp_top_score: {'': 15739}
+  [PDX] mp_top: {'': 15739}
+  [PDX] mp_assignment: {'': 15739}
+  [PDX] malignant per sample: {}
+====================================================================================================
+Chan2021_Lung
+          5,215  Data_Chan2021_Lung/Samples.csv
+     15,263,622  Data_Chan2021_Lung/Cells.csv
+        210,358  Data_Chan2021_Lung/Genes.txt
+  3,353,427,088  Data_Chan2021_Lung/Exp_data_UMIcounts.mtx
+  [.] cells 86662 | columns ['cell_name', 'sample', 'patient', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source', 'treatment', 'procedure', 'disease']
+  [.] cell_type: {'Malignant': 51052, 'T_cell': 21576, 'B_cell': 2981, 'Fibroblast': 2910, 'Epithelial': 2251, 'Endothelial': 2008, 'Dendritic': 1814, 'Macrophage': 1352, 'Mast': 551, 'Plasma': 163, 'Neutrophil': 4}
+  [.] patient: {'RU1108a': 10633, 'RU1293A': 5575, 'RU1231A': 4911, 'RU1170g': 4523, 'RU1181': 4496, 'RU1134': 4136, 'RU1145': 3866, 'RU1215': 3843, 'RU1144': 3559, 'RU1229A': 3483, 'RU1262C': 3251, 'RU1066': 3121}
+  [.] cell_subtype: {'SCLC-A': 29099, 'T_cell': 21576, 'SCLC-N': 18176, 'SCLC-P': 2989, 'B_cell': 2981, 'Fibroblast': 2910, 'Endothelial': 2008, 'Dendritic': 1814, 'Macrophage': 1352, 'NSCLC': 788, 'Mast': 551, 'Ionocyte': 448}
+  [.] cell_cycle_phase: {'Not cycling': 64666, 'G1/S': 12750, 'G2/M': 5221, 'Intermediate': 4021, '': 4}
+  [.] source: {'lung': 48844, 'LN': 16410, 'liver': 6974, 'pleural_effusion': 5911, 'axilla': 5575, 'adrenal_kidney': 2948}
+  [.] treatment: {'Naive': 31091, 'Platinum Doublet': 20080, 'Platinum Doublet,Immunotherapy': 17139, 'Platinum Doublet,PARP inhibitor,TMZ': 10633, 'Platinum Doublet,Immunotherapy,TKI': 2260, 'Platinum Doublet,Immunotherapy,TMZ,Other chemotherapy,VEGF inhibitor': 2068, 'Platinum Doublet,Immunotherapy,TMZ,Other chemotherapy': 1947, 'Immunotherapy': 1444}
+  [.] procedure: {'Resection': 46870, 'Biopsy': 33881, 'Thoracentesis': 5911}
+  [.] disease: {'SCLC': 62868, 'LUAD': 23794}
+  [.] malignant per sample: {'RU1293A': 5243, 'RU1231A': 4837, 'RU1108a_Bambanker_Frozen': 3946, 'RU1108a_RPMI': 3807, 'RU1215': 3766, 'RU1229A_Frozen': 3213, 'RU1145': 3078, 'RU1322A_LN': 2966, 'RU1108a_Bambanker': 2746, 'RU1066': 2654, 'RU1080C': 2546, 'RU1181C': 2283, 'RU1144_LN': 1910, 'RU1181B': 1851, 'RU1152': 1419, 'RU426B': 1265, 'RU1144_T': 958, 'RU1124A_LN': 763, 'RU1262C': 689, 'PleuralEffusion': 517, 'RU779D': 183, 'RU1195A': 165, 'RU1065C': 102, 'RU1311A_T_1': 92, 'RU1135': 15, 'RU1134-CN2': 11, 'RU1137': 9, 'RU1057_T': 7, 'RU1271': 4, 'RU1061': 3, 'RU1134_Sort-Freeze': 1, 'RU1170g_Sort-Freeze': 1, 'RU1170g': 1, 'RU1138': 1}
+====================================================================================================
+Filbin2018_Brain
+    219,845,689  Data_Filbin2018_Brain/Exp_data_TPM.mtx
+          1,931  Data_Filbin2018_Brain/Samples.csv
+        408,850  Data_Filbin2018_Brain/Cells.csv
+        166,355  Data_Filbin2018_Brain/Genes.txt
+  [.] cells 2587 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'housekeeping_gene_expression', 'opc_variable', 'oc_like', 'ac_like', 'opc_like']
+  [.] cell_type: {'Malignant': 2259, 'Oligodendrocyte': 232, 'Macrophage': 96}
+  [.] cell_cycle_phase: {'Not cycling': 2209, 'G1/S': 232, 'Intermediate': 77, 'G2/M': 69}
+  [.] mp_top: {'Astrocytes': 365, '': 328, 'Oligo Progenitor': 265, 'Cell Cycle - G1/S': 232, 'Stress': 206, 'MYC': 184, 'NPC/OPC': 119, 'Translation initiation': 113, 'Cell Cycle - G2/M': 112, 'Respiration': 103, 'NPC Glioma': 73, 'IG': 41}
+  [.] mp_assignment: {'': 1861, 'Astrocytes': 277, 'Cell Cycle - G1/S': 200, 'Cell Cycle - G2/M': 102, 'Oligo Progenitor': 76, 'Stress': 47, 'Oligo normal': 17, 'Respiration': 7}
+  [.] malignant per sample: {'MUV05': 667, 'BCH869': 489, 'BCH836': 438, 'MUV10': 283, 'BCH1126': 241, 'MUV01': 141}
+====================================================================================================
+Galen2019_Hematologic
+          8,862  Data_Galen2019_Hematologic/Samples.csv
+      3,266,806  Data_Galen2019_Hematologic/Cells.csv
+        264,359  Data_Galen2019_Hematologic/Genes.txt
+    493,683,453  Data_Galen2019_Hematologic/Exp_data_UMIcounts.mtx
+  [.] cells 33392 | columns ['cell_name', 'sample', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source']
+  [.] cell_type: {'Malignant': 16169, 'T_cell': 7462, 'Myeloid': 3801, 'NK_cell': 1812, 'Erythrocyte': 1567, 'Plasma': 1077, 'Undifferentiated': 992, 'B_cell': 512}
+  [.] cell_subtype: {'T': 6385, 'Prog-like': 4438, 'GMP-like': 3055, 'Mono-like': 2655, 'Mono': 2191, 'cDC-like': 2125, 'HSC-like': 1979, 'ProMono-like': 1917, 'NK': 1812, 'CTL': 1077, 'Plasma': 1077, 'lateEry': 1067}
+  [.] cell_cycle_phase: {'': 19309, 'Not cycling': 10090, 'G1/S': 2249, 'G2/M': 1036, 'Intermediate': 708}
+  [.] mp_assignment: {'': 30716, 'Cell Cycle - G1/S': 805, 'Cell Cycle - G2/M': 683, 'Interferon/MHC-II (I)': 242, 'MYC': 189, 'Cell Cycle HMG-rich': 183, 'EMT III': 110, 'Stress': 100, 'MP41 (Unassigned)': 91, 'Respiration': 80, 'Hemato-related II': 48, 'CD4 - Cell Cycle': 37}
+  [.] source: {'patient': 30712, 'cell_line': 2680}
+  [.] malignant per sample: {'AML921A-D0': 3378, 'AML556-D0': 2062, 'MUTZ3': 1502, 'AML707B-D0': 1370, 'OCI-AML3': 1178, 'AML328-D29': 1145, 'AML419A-D0': 1068, 'AML1012-D0': 856, 'AML916-D0': 775, 'AML328-D0': 693, 'AML210A-D0': 464, 'AML870-D0': 314, 'AML475-D0': 308, 'AML329-D20': 259, 'AML329-D0': 253, 'AML328-D171': 161, 'AML328-D113': 153, 'AML420B-D0': 100, 'AML707B-D18': 61, 'AML329-D37': 16, 'AML556-D31': 15, 'AML707B-D41': 13, 'AML420B-D35': 10, 'AML870-D14': 7, 'AML707B-D113': 5, 'AML420B-D14': 1, 'AML475-D29': 1, 'AML707B-D97': 1}
+====================================================================================================
+Gojo2020_Brain
+    505,371,376  Data_Gojo2020_Brain/Exp_data_TPM.mtx
+          6,579  Data_Gojo2020_Brain/Samples.csv
+        772,462  Data_Gojo2020_Brain/Cells.csv
+        182,109  Data_Gojo2020_Brain/Genes.txt
+  [.] cells 6739 | columns ['cell_name', 'sample', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [.] cell_type: {'Malignant': 5551, 'NA': 614, 'Macrophage': 250, 'OPC': 121, 'T_cell': 108, 'Oligodendrocyte': 95}
+  [.] cell_subtype: {'': 1188, 'PF-Ependymal-like': 1123, 'ST-RELA-Variable': 746, 'PF-NSC-like': 688, 'PF-Astroependymal-like': 376, 'PF-Immune-Reactive': 363, 'PF-Glial-Progenitor-like': 337, 'ST-Midline': 271, 'ST-Radial-Glia-like': 215, 'PF-S-Phase': 170, 'ST-YAP1': 137, 'PF-G2M-Phase': 133}
+  [.] cell_cycle_phase: {'Not cycling': 5458, '': 614, 'G1/S': 359, 'Intermediate': 158, 'G2/M': 150}
+  [.] mp_assignment: {'': 4710, 'Stress': 369, 'Astrocytes': 294, 'Cilia': 273, 'Cell Cycle - G1/S': 235, 'Cell Cycle - G2/M': 179, 'Interferon/MHC-II (I)': 121, 'Respiration': 112, 'Hypoxia': 95, 'NPC Glioma': 74, 'Protein maturation': 66, 'Proteasomal degradation': 32}
+  [.] malignant per sample: {'MUV038': 362, 'MUV043': 352, 'MUV071': 334, 'MUV056': 333, 'MUV018': 332, 'MUV053': 331, 'MUV013': 320, 'MUV043Nuc2': 307, 'BT1412Nuc': 293, 'BT1480Nuc': 278, 'MUV021': 272, 'MUV043Nuc1': 272, 'MUV052': 251, 'MUV068': 248, 'MUV014': 219, 'BT1030': 216, 'MUV051': 187, 'CPDM0785': 167, 'MUV063': 164, 'MUV006': 140, 'Peds4': 88, 'BT1678': 85}
+====================================================================================================
+Hovestadt2019_Brain
+  1,193,074,291  Data_Hovestadt2019_Brain/Exp_data_TPM.mtx
+          7,115  Data_Hovestadt2019_Brain/Samples.csv
+        677,327  Data_Hovestadt2019_Brain/Cells.csv
+        213,727  Data_Hovestadt2019_Brain/Genes.txt
+  [.] cells 8691 | columns ['cell_name', 'sample', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source']
+  [.] cell_type: {'NA': 8691}
+  [.] cell_cycle_phase: {'Not cycling': 6840, 'G1/S': 1123, 'G2/M': 384, 'Intermediate': 344}
+  [.] mp_top_score: {'': 8691}
+  [.] mp_top: {'': 8691}
+  [.] mp_assignment: {'': 8691}
+  [.] source: {'Patient': 7745, 'PDX': 946}
+  [.] malignant per sample: {}
+====================================================================================================
+Izar2020_Ovarian
+    260,532,406  Data_Izar2020_Ovarian/SmartSeq2/Exp_data_TPM.mtx
+        111,154  Data_Izar2020_Ovarian/SmartSeq2/Cells.csv
+        213,750  Data_Izar2020_Ovarian/SmartSeq2/Genes.txt
+          4,144  Data_Izar2020_Ovarian/Samples.csv
+    492,431,679  Data_Izar2020_Ovarian/10X/Exp_data_TPM.mtx
+      1,061,635  Data_Izar2020_Ovarian/10X/Cells.csv
+         99,717  Data_Izar2020_Ovarian/10X/Genes.txt
+  [10X] cells 9609 | columns ['cell_name', 'sample', 'patient', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'cluster_old', 'cluster_new']
+  [10X] cell_type: {'Macrophage': 6007, 'Fibroblast': 2026, 'Malignant': 751, 'B_cell': 360, 'NA': 181, 'T_cell': 169, 'Dendritic': 92, 'Erythrocyte': 23}
+  [10X] patient: {'5': 5998, '6': 1192, '3': 821, '4': 671, '2': 573, '1': 354}
+  [10X] cell_cycle_phase: {'Not cycling': 6740, '': 2322, 'G2/M': 245, 'G1/S': 204, 'Intermediate': 98}
+  [10X] mp_assignment: {'': 7700, 'Lipid-associated': 439, 'Cell Cycle': 345, 'Metal response': 189, 'CAF6': 122, 'MAC1': 90, 'Hypoxia': 75, 'Stress': 73, 'CAF1': 68, 'MES/Glycolysis': 66, 'Cell Cycle - G2/M': 66, 'Respiration': 56}
+  [10X] cluster_old: {'1': 3191, '11': 2535, '2': 1613, '8': 360, '7': 334, '13': 263, '15': 169, '20': 152, '17': 149, '5': 148, '10': 133, '9': 103}
+  [10X] cluster_new: {'13': 3191, '10': 2535, '8': 1613, '16': 360, '5': 334, '9': 263, '17': 169, '2': 152, '3': 149, '12': 148, '11': 133, '6': 103}
+  [10X] malignant per sample: {'3250.1': 303, '3266': 171, '1976': 153, '3288.1': 98, '3250': 21, '3288': 5}
+  [SmartSeq2] cells 1179 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [SmartSeq2] cell_type: {'Malignant': 1158, 'Macrophage': 15, 'Fibroblast': 6}
+  [SmartSeq2] cell_cycle_phase: {'Not cycling': 748, 'G1/S': 155, 'Intermediate': 149, 'G2/M': 106, '': 21}
+  [SmartSeq2] mp_assignment: {'': 819, 'Cell Cycle - G1/S': 147, 'Cell Cycle - G2/M': 122, 'Interferon/MHC-II (I)': 40, 'Stress': 16, 'Hypoxia': 10, 'Respiration': 9, 'Stress (in vitro)': 8, 'EpiSen': 5, 'Secreted I': 3}
+  [SmartSeq2] malignant per sample: {'10': 299, '7': 252, '9': 221, '8': 179, '5': 155, '11': 52}
+====================================================================================================
+Jansky2021_Neuroendocrine
+          3,231  Data_Jansky2021_Neuroendocrine/Samples.csv
+      4,986,557  Data_Jansky2021_Neuroendocrine/Cells.csv
+        278,330  Data_Jansky2021_Neuroendocrine/Genes.txt
+    753,509,740  Data_Jansky2021_Neuroendocrine/Exp_data_UMIcounts.mtx
+  [.] cells 64769 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'authors_cell_type']
+  [.] cell_type: {'NA': 34579, 'Malignant': 28116, 'Mesenchymal': 792, 'Hepatocyte': 653, 'Macrophage': 314, 'Endothelial': 279, 'Schwann': 36}
+  [.] cell_cycle_phase: {'': 46092, 'Not cycling': 17681, 'G1/S': 544, 'G2/M': 394, 'Intermediate': 58}
+  [.] mp_assignment: {'': 63161, 'MP41 (Unassigned)': 616, 'Cell Cycle - G2/M': 394, 'NPC Glioma': 301, 'Respiration': 149, 'Cell Cycle - G1/S': 82, 'Cell Cycle HMG-rich': 37, 'Protein maturation': 14, 'MYC': 8, 'EMT I': 7}
+  [.] authors_cell_type: {'Tumor cells': 59312, 'Immune cells': 2655, 'Mesenchymal cells': 1297, 'Liver cells': 669, 'Endothelial cells': 559, 'Schwann cells': 277}
+  [.] malignant per sample: {'NB06': 5907, 'NB07': 3809, 'NB08': 3243, 'NB03': 2689, 'NB14': 2209, 'NB12': 1953, 'NB09': 1751, 'NB04': 1732, 'NB05': 1435, 'NB01': 1217, 'NB13': 895, 'NB10': 586, 'NB11': 561, 'NB02': 129}
+====================================================================================================
+Jerby-Arnon2018_Skin
+    930,149,361  Data_Jerby-Arnon2018_Skin/Exp_data_TPM.mtx
+          7,420  Data_Jerby-Arnon2018_Skin/Samples.csv
+      1,003,190  Data_Jerby-Arnon2018_Skin/Cells.csv
+        213,727  Data_Jerby-Arnon2018_Skin/Genes.txt
+  [.] cells 7186 | columns ['cell_name', 'sample', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source', 'cell_cohort']
+  [.] cell_type: {'T_cell': 3321, 'Malignant': 2018, 'B_cell': 818, 'Macrophage': 420, 'NA': 307, 'Fibroblast': 106, 'Endothelial': 104, 'NK_cell': 92}
+  [.] cell_subtype: {'Malignant': 2018, 'T_Cell_CD8': 1759, 'T_Cell_CD4': 856, 'B_cell': 818, 'T_cell': 706, 'Macrophage': 420, 'Unassigned': 307, 'Fibroblast': 106, 'Endothelial': 104, 'NK_cell': 92}
+  [.] cell_cycle_phase: {'Not cycling': 6238, 'G1/S': 339, '': 307, 'G2/M': 177, 'Intermediate': 125}
+  [.] mp_assignment: {'': 5971, 'CD8 - Cytotoxic': 135, 'Interferon/MHC-II (I)': 100, 'CD8 - Memory/Naive1': 98, 'CD4 - Cytotoxic': 86, 'Stress': 83, 'CD4 - Naive1': 79, 'MHC-II': 58, 'CD4 - Cell Cycle': 57, 'Cell Cycle - G1/S': 52, 'Hypoxia': 46, 'CD4 - Dysfunction': 44}
+  [.] source: {'treatment.naive': 3630, 'post.treatment': 3556}
+  [.] cell_cohort: {'Tirosh': 4199, 'New': 2987}
+  [.] malignant per sample: {'Mel79': 486, 'Mel102': 169, 'Mel103': 137, 'Mel88': 124, 'Mel110': 123, 'Mel78': 120, 'Mel81': 120, 'Mel89': 100, 'Mel194': 96, 'Mel106': 94, 'Mel80': 92, 'Mel129pa': 92, 'Mel98': 76, 'Mel71': 62, 'Mel112': 28, 'Mel128': 26, 'Mel84': 16, 'Mel53': 14, 'Mel105': 14, 'Mel60': 12, 'Mel94': 6, 'Mel82': 6, 'Mel121.1': 5}
+====================================================================================================
+Jerby-Arnon2021_Sarcoma
+    474,242,925  Data_Jerby-Arnon2021_Sarcoma/SmartSeq2/Exp_data_TPM.mtx
+        723,052  Data_Jerby-Arnon2021_Sarcoma/SmartSeq2/Cells.csv
+        166,355  Data_Jerby-Arnon2021_Sarcoma/SmartSeq2/Genes.txt
+          3,643  Data_Jerby-Arnon2021_Sarcoma/Samples.csv
+      1,088,718  Data_Jerby-Arnon2021_Sarcoma/10X/Cells.csv
+         63,234  Data_Jerby-Arnon2021_Sarcoma/10X/Genes.txt
+    300,843,438  Data_Jerby-Arnon2021_Sarcoma/10X/Exp_data_UMIcounts.mtx
+  [10X] cells 9174 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [10X] cell_type: {'Malignant': 8323, 'Endothelial': 418, 'Macrophage': 275, 'Fibroblast': 158}
+  [10X] cell_cycle_phase: {'Not cycling': 8644, 'G1/S': 287, 'G2/M': 174, 'Intermediate': 69}
+  [10X] mp_assignment: {'': 7548, 'Stress': 269, 'EMT I': 243, 'Cell Cycle - G1/S': 167, 'Protein maturation': 149, 'IG': 138, 'Cell Cycle - G2/M': 129, 'EMT III': 99, 'Secreted II': 92, 'Proteasomal degradation': 63, 'Secreted I': 56, 'EpiSen': 43}
+  [10X] malignant per sample: {'SyS13': 3797, 'SyS14': 2381, 'SyS12pt': 2145}
+  [SmartSeq2] cells 6951 | columns ['cell_name', 'sample', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [SmartSeq2] cell_type: {'Malignant': 4371, 'T_cell': 1100, 'Macrophage': 943, 'Mast': 185, 'NK_cell': 102, 'B_cell': 90, 'Fibroblast': 81, 'Endothelial': 79}
+  [SmartSeq2] cell_subtype: {'CD45-': 4531, 'CD45+': 2420}
+  [SmartSeq2] cell_cycle_phase: {'Not cycling': 6573, 'G1/S': 232, 'G2/M': 91, 'Intermediate': 55}
+  [SmartSeq2] mp_assignment: {'': 5418, 'Stress': 453, 'Stress/HSP': 168, 'Cell Cycle - G1/S': 153, 'EMT I': 123, 'Monocyte/Secreted': 79, 'Lipid-associated': 77, 'EMT III': 77, 'Cell Cycle - G2/M': 59, 'Respiration': 46, 'CD8 - Memory/Naive1': 39, 'Interferon/MHC-II (I)': 26}
+  [SmartSeq2] malignant per sample: {'SyS12': 550, 'SyS11.met': 473, 'SyS11': 458, 'SyS5': 433, 'SyS7': 402, 'SyS14': 373, 'SyS13': 349, 'SyS1': 349, 'SyS12pt': 334, 'SyS2': 321, 'SyS16': 296, 'SyS10': 33}
+====================================================================================================
+Kinker2020_Other-Models
+  4,004,109,607  Data_Kinker2020_Other-Models/Exp_data_TPM.mtx
+         33,207  Data_Kinker2020_Other-Models/Samples.csv
+      4,171,342  Data_Kinker2020_Other-Models/Cells.csv
+        185,061  Data_Kinker2020_Other-Models/Genes.txt
+  [.] cells 53513 | columns ['cell_name', 'sample', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source']
+  [.] cell_type: {'NA': 53513}
+  [.] umap1: {'': 53513}
+  [.] umap2: {'': 53513}
+  [.] cell_cycle_phase: {'Not cycling': 29006, 'G2/M': 15096, 'G1/S': 8050, 'Intermediate': 1361}
+  [.] mp_top_score: {'': 53513}
+  [.] mp_top: {'': 53513}
+  [.] mp_assignment: {'': 53513}
+  [.] source: {'LUNG': 11845, 'UPPER_AERODIGESTIVE_TRACT': 7102, 'SKIN': 5351, 'BREAST': 3285, 'CENTRAL_NERVOUS_SYSTEM': 2967, 'OESOPHAGUS': 2544, 'OVARY': 2495, 'PANCREAS': 2368, 'LARGE_INTESTINE': 2104, 'ENDOMETRIUM': 2057, 'KIDNEY': 1561, 'LIVER': 1550}
+  [.] malignant per sample: {}
+====================================================================================================
+Puram2017_Head-and-Neck
+    730,570,899  Data_Puram2017_Head-and-Neck/Exp_data_TPM.mtx
+          4,752  Data_Puram2017_Head-and-Neck/Samples.csv
+        694,700  Data_Puram2017_Head-and-Neck/Cells.csv
+        213,727  Data_Puram2017_Head-and-Neck/Genes.txt
+  [.] cells 5902 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'source']
+  [.] cell_type: {'Malignant': 2539, 'Fibroblast': 1440, 'T_cell': 1237, 'Endothelial': 260, 'B_cell': 138, 'Mast': 120, 'Macrophage': 98, 'Dendritic': 51, 'Myocyte': 19}
+  [.] cell_cycle_phase: {'Not cycling': 4972, 'G1/S': 491, 'G2/M': 290, 'Intermediate': 130, '': 19}
+  [.] mp_assignment: {'': 3334, 'Stress': 341, 'Cell Cycle - G2/M': 298, 'CD8 - Memory/Naive1': 245, 'Cell Cycle - G1/S': 235, 'Pericyte-like': 210, 'Interferon/MHC-II (I)': 181, 'Complement': 128, 'CD4 - Treg': 124, 'EMT II': 118, 'EpiSen': 109, 'CD8 - Cytotoxic': 95}
+  [.] source: {'Primary': 4541, 'Lymph_node': 1361}
+  [.] malignant per sample: {'20': 676, '17': 353, '26': 284, '18': 263, '25': 229, '6': 157, '28': 149, '5': 138, '22': 123, '16': 100, '12': 23, '13': 15, '24': 13, '10': 6, '7': 6, '8': 3, '9': 1}
+====================================================================================================
+Raghavan2021_Pancreas
+          1,919  Data_Raghavan2021_Pancreas/Samples.csv
+      4,002,260  Data_Raghavan2021_Pancreas/Cells.csv
+        111,124  Data_Raghavan2021_Pancreas/Genes.txt
+    791,960,208  Data_Raghavan2021_Pancreas/Exp_data_UMIcounts.mtx
+  [.] cells 24412 | columns ['cell_name', 'sample', 'patient', 'cell_type', 'cell_subtype', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'disease', 'source']
+  [.] cell_type: {'Malignant': 7904, 'T_cell': 6959, 'Macrophage': 5331, 'Dendritic': 1204, 'Fibroblast': 883, 'B_cell': 769, 'Plasma': 580, 'Endothelial': 495, 'Epithelial': 287}
+  [.] patient: {'PANFR0489R': 2344, 'PANFR0592': 2103, 'PANFR0557': 1863, 'PANFR0473': 1370, 'PANFR0545': 1318, 'PANFR0604': 1277, 'PANFR0580': 1243, 'PANFR0593': 1170, 'PANFR0562': 1140, 'PANFR0552': 1112, 'PANFR0576': 1011, 'PANFR0383': 1008}
+  [.] cell_subtype: {'Malignant': 7904, 'T_NK': 6470, 'Macrophage': 5331, 'Mesenchymal': 883, 'B_cell': 769, 'DC': 765, 'Plasma': 580, 'Endothelial': 495, 'T_reg': 489, 'Hepatocyte': 287, 'pDC': 279, 'XCR1_DC': 160}
+  [.] cell_cycle_phase: {'Not cycling': 20544, '': 1706, 'G2/M': 947, 'G1/S': 806, 'Intermediate': 409}
+  [.] disease: {'PDAC': 23169, 'PANET': 1243}
+  [.] source: {'Liver': 21454, 'Omentum': 1756, 'Adrenal gland': 862, 'Lung': 255, 'Peritoneum': 85}
+  [.] malignant per sample: {'PANFR0545_Biopsy_None': 1053, 'PANFR0383_Biopsy_None': 674, 'PANFR0580_Biopsy_None': 662, 'PANFR0605_Biopsy_None': 612, 'PANFR0562_Biopsy_None': 574, 'PANFR0598_Biopsy_None': 555, 'PANFR0575_Biopsy_None': 516, 'PANFR0576_Biopsy_None': 390, 'PANFR0635_Biopsy_None': 376, 'PANFR0578_Biopsy_None': 322, 'PANFR0592_Biopsy_None': 260, 'PANFR0526_Biopsy_None': 250, 'PANFR0631_Biopsy_None': 237, 'PANFR0489R_Biopsy_None': 229, 'PANFR0543_Biopsy_None': 208, 'PANFR0552_Biopsy_None': 197, 'PANFR0473_Biopsy_None': 164, 'PANFR0593_Biopsy_None': 159, 'PANFR0583_Biopsy_None': 143, 'PANFR0489_Biopsy_None': 129, 'PANFR0637_Biopsy_None': 120, 'PANFR0557_Biopsy_None': 45, 'PANFR0588_Biopsy_None': 29}
+====================================================================================================
+Tirosh2016_Brain
+    643,496,467  Data_Tirosh2016_Brain/Exp_data_TPM.mtx
+          2,121  Data_Tirosh2016_Brain/Samples.csv
+        560,580  Data_Tirosh2016_Brain/Cells.csv
+        166,355  Data_Tirosh2016_Brain/Genes.txt
+  [.] cells 4347 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment', 'Differentiation', 'Stemness', 'malignant']
+  [.] cell_type: {'Malignant': 4089, 'Macrophage': 235, 'NA': 23}
+  [.] cell_cycle_phase: {'Not cycling': 4194, 'G1/S': 115, '': 23, 'G2/M': 9, 'Intermediate': 6}
+  [.] mp_assignment: {'': 2924, 'Astrocytes': 695, 'Oligo Progenitor': 333, 'Stress': 232, 'Cell Cycle - G1/S': 52, 'MAC3': 35, 'Oligo normal': 34, 'Stress/HSP': 27, 'Respiration': 9, 'Monocyte/Secreted': 6}
+  [.] malignant: {'yes': 4044, 'no': 280, '': 23}
+  [.] malignant per sample: {'MGH54': 1185, 'MGH53': 760, 'MGH36': 694, 'MGH97': 582, 'MGH93': 440, 'MGH60': 428}
+====================================================================================================
+Tirosh2016_Skin
+    589,725,305  Data_Tirosh2016_Skin/Exp_data_TPM.mtx
+          4,455  Data_Tirosh2016_Skin/Samples.csv
+        494,412  Data_Tirosh2016_Skin/Cells.csv
+        213,729  Data_Tirosh2016_Skin/Genes.txt
+  [.] cells 4645 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [.] cell_type: {'T_cell': 2040, 'Malignant': 1257, 'NA': 548, 'B_cell': 512, 'Macrophage': 119, 'Endothelial': 62, 'Fibroblast': 56, 'NK_cell': 51}
+  [.] cell_cycle_phase: {'Not cycling': 3812, '': 548, 'G1/S': 168, 'G2/M': 66, 'Intermediate': 51}
+  [.] mp_assignment: {'': 3857, 'CD8 - Cytotoxic': 97, 'CD8 - Memory/Naive1': 79, 'Stress': 78, 'CD4 - Cytotoxic': 53, 'Hypoxia': 50, 'Interferon/MHC-II (I)': 42, 'Cell Cycle - G1/S': 39, 'CD4 - Naive1': 38, 'CD4 - Dysfunction': 38, 'CD8 - Naive2': 37, 'Cell Cycle - G2/M': 29}
+  [.] malignant per sample: {'79': 468, '81': 133, '80': 125, '78': 120, '88': 117, '89': 98, '71': 54, '59': 54, '82': 32, '53': 16, '84': 14, '94': 10, '60': 9, '65': 4, '75': 3}
+====================================================================================================
+Venteicher2017_Brain
+  1,066,386,881  Data_Venteicher2017_Brain/Exp_data_TPM.mtx
+          3,094  Data_Venteicher2017_Brain/Samples.csv
+        636,345  Data_Venteicher2017_Brain/Cells.csv
+        166,355  Data_Venteicher2017_Brain/Genes.txt
+  [.] cells 6341 | columns ['cell_name', 'sample', 'cell_type', 'complexity', 'umap1', 'umap2', 'g1s_score', 'g2m_score', 'cell_cycle_phase', 'mp_top_score', 'mp_top', 'mp_assignment']
+  [.] cell_type: {'Malignant': 5097, 'Macrophage': 1038, 'NA': 98, 'Oligodendrocyte': 98, 'T_cell': 10}
+  [.] cell_cycle_phase: {'Not cycling': 5926, 'G1/S': 229, '': 108, 'G2/M': 43, 'Intermediate': 35}
+  [.] mp_assignment: {'': 4914, 'Astrocytes': 389, 'Stress': 196, 'Cell Cycle - G1/S': 179, 'Oligo Progenitor': 160, 'Respiration': 112, 'NPC Glioma': 107, 'Stress/HSP': 91, 'Monocyte/Secreted': 43, 'Cell Cycle - G2/M': 36, 'MAC3': 26, 'Lipid-associated': 21}
+  [.] malignant per sample: {'MGH61': 1273, 'MGH56': 842, 'MGH64': 656, 'MGH44': 557, 'MGH42': 466, 'MGH45': 416, 'MGH57': 334, 'MGH43': 249, 'MGH107': 192, 'MGH103': 112}

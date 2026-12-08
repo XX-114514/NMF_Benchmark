@@ -1,0 +1,32 @@
+FILE Seurat_object_IFNG_Perturb_seq.rds 
+Seurat 5.3.1 
+class Seurat 
+An object of class Seurat 
+33525 features across 245240 samples within 1 assay 
+Active assay: RNA (33525 features, 2000 variable features)
+ 2 layers present: counts, data
+
+ASSAY RNA Assay 
+  layer counts dim 33525 x 245240 | integer TRUE | max 825.00 | class dgCMatrix
+  UMI/cell median 4364  genes/cell median 2520
+  layer data dim 33525 x 245240 | integer FALSE | max 7.21 | class dgCMatrix
+
+META columns: orig.ident, nCount_RNA, nFeature_RNA, sample, cell_type, pathway, percent.mito, sample_ID, Batch_info, bc1_well, bc2_well, bc3_well, guide, gene, mixscale_score 
+  orig.ident: 28 levels | 22=14997; 23=14465; 21=13181; 24=12955; 26=10204; 25=10159; 27=9508; 28=9405; 18=9389; 19=9281; 13=8934; 17=8552
+  nCount_RNA numeric: min 543 median 4.36e+03 max 8.85e+04 NA 0
+  nFeature_RNA numeric: min 501 median 2.52e+03 max 1e+04 NA 0
+  sample: 7 levels | HT29_IFNG=54923; MCF7_IFNG=46131; BXCP3_IFNG=39276; BXPC3_IFNG=28278; K562_IFNG=28005; A549_IFNG=25810; HAP1_IFNG=22817
+  cell_type: 6 levels | BXPC3=67554; HT29=54923; MCF7=46131; K562=28005; A549=25810; HAP1=22817
+  pathway: 1 levels | IFNG=245240
+  percent.mito numeric: min 0 median 3.99 max 20 NA 0
+  sample_ID: 16 levels | sample_2=16023; sample_7=15997; sample_6=15915; sample_16=15824; sample_8=15803; sample_3=15703; sample_5=15655; sample_15=15605; sample_4=15481; sample_1=15341; sample_14=15164; sample_9=14993
+  Batch_info: 2 levels | Rep2=130006; Rep1=115234
+  bc1_well: 25 levels | NA=115234; A9=8046; A12=7893; B7=7488; B10=7485; B6=7290; A10=7062; B11=7045; B12=7001; B9=6747; B8=6649; A11=6238
+  bc2_well: 97 levels | NA=115234; H12=1687; H10=1632; H9=1605; A7=1573; H7=1570; B1=1557; E8=1552; D4=1543; H6=1538; C9=1536; D10=1528
+  bc3_well: 97 levels | NA=115234; B9=1584; C6=1556; C12=1544; B3=1531; B8=1521; E11=1501; D8=1498; B1=1495; D6=1494; A1=1491; D7=1487
+  guide: 191 levels | ATF3g1=8576; IFNGR2g1=5214; RUNX1g3=4958; PTPN11g2=4665; IRF1g1=4079; EHFg1=3960; RUNX1g2=3739; TBX21g1=3661; PARP12g3=3355; SP100g3=3295; IRF1g2=3284; JAK1g3=2899
+  gene: 60 levels | NT=12780; RUNX1=11589; ATF3=10623; PTPN11=9883; IFNGR2=8916; IRF1=8726; PARP12=7443; SP100=7434; TBX21=7344; ETV7=6060; JAK1=5868; JAK2=5853
+  mixscale_score numeric: min -10 median 0.931 max 27.3 NA 0
+
+reductions:  
+DONE
