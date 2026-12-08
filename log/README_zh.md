@@ -30,5 +30,6 @@
 | 2026-12-05 | Claude | [CanSig 数据上的 NMF 探索性实验：结果](2026-12-05_cansig_nmf_pilot/README_zh.md)（10 个数据集，3,038 次运行；[主要发现](2026-12-05_cansig_nmf_pilot/reports/summary/FINDINGS.md)）；同时发布 [项目总计划 v2](2026-12-03_project_plan_v2_zh.md) 与 [探索性实验方案](2026-12-04_cansig_exploratory_run_zh.md)。 |
 | 2026-12-07 → | Claude | [CanSig 数据第二轮：改用各软件默认参数](2026-12-07_cansig_round2_default_params/README_zh.md)。用户指出第一轮参数与默认值不符（CoGAPS 2000 对 50000 次迭代等），要求全部重做；12-05 的第一轮结果作废。新接入 scHPF、Spectra。3,565 / 3,638 个运行完成，CoGAPS 仍在计算。 |
 | 2026-12-08 | Claude | [CanSig 评分方法分析与适配 NMF 的评分](2026-12-08_cansig_scoring_analysis/README_zh.md)：CanSig 评分与 NMF 不相配的 4 个环节；新评分（患者内相关 + 扣除零分布）计划、5 个组合的试算、[试算发现的 3 个问题及处理](2026-12-08_cansig_scoring_analysis/04_评分试算发现的问题.md)。阈值为 Claude 的建议值；用户决定同时报告两种基线、筛查和冗余按 Claude 的推荐做，并对全部运行重算，[结果解读](2026-12-08_cansig_scoring_analysis/05_新评分全量结果解读.md)：方法排序与 CanSig 得分基本一致（秩相关 0.92），差别主要在数据集之间；新的可评标准未筛掉任何真值。不含 CoGAPS。 |
+| 2026-12-09 | Claude | [扰动数据上的评分](2026-12-09_perturbation_scoring/README_zh.md)：真值用实验设计（剂量、处理时间），直接与方法的使用度比较。第一次试算（5 个场景）：方法排序与 CanSig 数据上的基本无关（秩相关 −0.23 到 0.21）；log1pNMF 由垫底变为居前，不加权 Frobenius 在小 K 下垫底。评分设计为 Claude 定，未经逐项确认。同日：[探索实验 x01](2026-12-08_cansig_scoring_analysis/07_x01_逐患者元程序验证.md) 不支持"逐患者处理是得分高的原因"。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。

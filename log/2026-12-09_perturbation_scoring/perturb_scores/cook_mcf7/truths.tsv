@@ -1,0 +1,7 @@
+truth	kind	n_cells	levels
+time_EGF	main	1937	0:400;1:391;2:413;3:441;4:292
+time_TGFB1	main	1649	0:523;1:477;2:205;3:422;4:22
+time_TNF	main	1852	0:319;1:497;2:434;3:526;4:76
+withdraw_EGF	extra	1532	0:292;1:415;2:427;3:398
+withdraw_TGFB1	extra	371	0:22;1:142;2:158;3:49
+withdraw_TNF	extra	506	0:76;1:230;2:127;3:73
