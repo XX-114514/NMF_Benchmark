@@ -8,7 +8,7 @@
 | 文件 | 内容 |
 |---|---|
 | `01_扰动数据评分计划.md` | 为什么做、评分设计（真值 = 实验设计；主视图 = 方法自己的使用度）、试算范围 |
-| `02_扰动数据试算结果.md` | 第一次试算（5 个场景；Adamson 待补）：方法排序与 CanSig 数据上的基本无关 |
+| `02_扰动数据试算结果.md` | 第一次试算（6 个场景，Adamson 见第 7 节）：方法排序与 CanSig 数据上的基本无关 |
 | `code/g01_perturb_score.py`、`run_g01.sbatch` | 评分脚本（依赖 `../2026-12-08_cansig_scoring_analysis/code/nmf_scoring.py`） |
 | `perturb_scores/<场景>/` | 输出：`truths`、`null`、`scores_long`、`per_truth`、`per_program`、`withdrawal`（大表为 `.tsv.gz`） |
 
