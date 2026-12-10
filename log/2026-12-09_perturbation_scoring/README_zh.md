@@ -13,7 +13,8 @@
 | `03_扰动数据直接检测结果.md` | 直接检测（g02）：留出检测 r_cv、线性读出、不依赖 NMF 的上限；以及 CanSig 排序能否预测扰动上的表现（g03） |
 | `code/g02_perturb_detect.py`、`run_g02.sbatch`、`run_g02_multi.sbatch` | 直接检测脚本（单样本 / 多样本场景） |
 | `code/g03_cansig_vs_perturb.py` | CanSig 得分与扰动检测的比较 |
-| `perturb_detect/<场景>/`、`perturb_detect/summary/` | g02 / g03 输出（大表为 `.tsv.gz`） |
+| `code/g06_sensitivity.py` | 12-11 补：g03 结论的敏感性检查（去掉个别方法、只在同一批真值上比较），输出 A10、A11；据此撤回了“CanSig 排序在基因层面有意义” |
+| `perturb_detect/<场景>/`、`perturb_detect/summary/` | g02 / g03 / g06 输出（大表为 `.tsv.gz`）；`jiang_ins` 没有可检测的真值，只有靶点筛查表 |
 | `perturb_scores/<场景>/` | 输出：`truths`、`null`、`scores_long`、`per_truth`、`per_program`、`withdrawal`（大表为 `.tsv.gz`） |
 
 代码中的服务器路径已换成占位符 `<NMFBENCH_ROOT>`、`<PANCANCER_ROOT>`。
