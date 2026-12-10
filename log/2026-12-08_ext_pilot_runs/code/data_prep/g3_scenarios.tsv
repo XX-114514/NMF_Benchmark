@@ -1,0 +1,15 @@
+sciplex2_a549	single	-
+sciplex4_a549	single	-
+sciplex4_mcf7	single	-
+adamson_upr	single	-
+norman2019	multi	-
+mixseq_pool24	multi	-
+cook_a549	single	-
+cook_du145	single	-
+cook_mcf7	single	-
+cook_ovca420	single	-
+jiang_tgfb	multi	TGFB
+jiang_ifng	multi	IFNG
+jiang_ifnb	multi	IFNB
+jiang_tnfa	multi	TNFA
+jiang_ins	multi	INS

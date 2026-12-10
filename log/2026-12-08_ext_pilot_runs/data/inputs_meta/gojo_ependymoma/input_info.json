@@ -1,0 +1,18 @@
+{
+  "scenario": "gojo_ependymoma",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/gojo_ependymoma.h5ad",
+  "n_genes": 4000,
+  "n_cells": 2906,
+  "n_samples": 20,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "53f6f258a0628ca9d7103a701dedd3d89a829d9e082063d72a003b5bdd899130",
+    "cells.txt": "e47767013709a7fd0bcd714d266f43c8832952a90700fc5a9bc73892be6ce203",
+    "counts_genes_x_cells.mtx": "dd756132dc97292c04b703f029c46568d479252bfdc01fafd1bc796a80cd9ca4",
+    "genes.txt": "0dcc166bdfb6a60bbd7521542cbacc5b9b6364bdae142cb3e87ecc4e1622f42f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scenario": "frangieh_ifng",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/frangieh_ifng.h5ad",
+  "n_genes": 4000,
+  "n_cells": 10000,
+  "n_samples": 1,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "8d182218159c095664465f5afc6fe84c7815e70c28d93d7fcf7979f724fa7969",
+    "cells.txt": "768b64f07dc6a17e248635e7a5c6c024f31f3029cfd0ea7a6fcb6c497cc40d13",
+    "counts_genes_x_cells.mtx": "7a5fa217d628f1cd51c3dd2f981325f51b8e69d67d53c4eeb7f4fa6690e607e9",
+    "genes.txt": "e37645057fb0d9f525b7d8462754ab680754a612d3a06b6e38d4eb0ce58cecef"
+  }
+}

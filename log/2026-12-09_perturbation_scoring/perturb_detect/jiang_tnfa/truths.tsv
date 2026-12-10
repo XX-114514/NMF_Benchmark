@@ -1,0 +1,4 @@
+scenario	truth	family	n_cells	n_samples	levels	ceiling	ceiling_up
+jiang_tnfa	KO_TNFRSF1A	response	348	6	0:174;1:174	0.4707855219113837	0.20313483854281067
+jiang_tnfa	off_vs_NT	response	348	6	0:174;1:174	0.42441002073453676	0.15113213233576225
+jiang_tnfa	off_vs_rest	contrast	9744	6	0:9570;1:174	0.11556053136443001	0.05589144106966729

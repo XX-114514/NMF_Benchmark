@@ -1,0 +1,18 @@
+{
+  "scenario": "jiang_tgfb",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/jiang_tgfb.h5ad",
+  "n_genes": 4000,
+  "n_cells": 9834,
+  "n_samples": 6,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "fd2b0bbdfc6adb9e1c894e7de1857f38054761675ab1a9148f03a848ca3d7565",
+    "cells.txt": "fe1122ab669b210255e1aaa6200d58f19b742a7052d0a5b4919e035a7395ab55",
+    "counts_genes_x_cells.mtx": "745c690accbc8baf5b9f10454b8673096535bddc7e666bf52befde2b621fc91e",
+    "genes.txt": "fbc3c828150612182e17b8cd84e6a9d12ab6a2490019b485f2355312baefba34"
+  }
+}
