@@ -1,0 +1,317 @@
+====================================================================================================
+AdamsonWeissman2016_GSM2406675_10X001.h5ad (5768, 35635) | integer: True | X max: 555.0 | median total: 9928.5 | median genes: 2569.5
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['perturbation', 'read count', 'UMI count', 'tissue_type', 'cell_line', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'nperts']
+  perturbation: 10 levels | 62(mod)_pBA581=1769; SPI1_pDS255=696; EP300_pDS268=632; SNAI1_pDS266=562; ZNF326_pDS262=557; BHLHE40_pDS258=553; CREB1_pDS269=506; DDIT3_pDS263=477; nan=10; *=6
+  tissue_type: 1 levels | cell_line=5768
+  cell_line: 1 levels | K562=5768
+  cancer: 1 levels | True=5768
+  disease: 1 levels | chronic myelogenous leukemia=5768
+  perturbation_type: 1 levels | CRISPR=5768
+  celltype: 1 levels | lymphoblasts=5768
+  organism: 1 levels | human=5768
+  nperts: 3 levels | 2=5752; 0=10; 1=6
+  crosstab cell_line x perturbation:
+perturbation  *  62(mod)_pBA581  BHLHE40_pDS258  CREB1_pDS269  DDIT3_pDS263  EP300_pDS268  SNAI1_pDS266  SPI1_pDS255  ZNF326_pDS262  nan
+cell_line                                                                                                                               
+K562          6            1769             553           506           477           632           562          696            557   10
+====================================================================================================
+AdamsonWeissman2016_GSM2406677_10X005.h5ad (15006, 32738) | integer: True | X max: 1966.0 | median total: 24911.5 | median genes: 4289.0
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['perturbation', 'read count', 'UMI count', 'tissue_type', 'cell_line', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'nperts']
+  perturbation: 21 levels | 3x_neg_ctrl_pMJ144-1=1715; ATF6_PERK_IRE1_pMJ158=1693; ATF6_only_pMJ145=1691; IRE1_only_pMJ148=1685; 3x_neg_ctrl_pMJ144-2=1650; PERK_IRE1_pMJ154=1629; ATF6_PERK_pMJ150=1603; PERK_only_pMJ146=1560; ATF6_IRE1_pMJ152=1449; nan=296; *=13; PSMD12_pDS009=6; PSMA1_pDS007=4; IER3IP1_pDS003=3; XBP1_pBA578=2
+  tissue_type: 1 levels | cell_line=15006
+  cell_line: 1 levels | K562=15006
+  cancer: 1 levels | True=15006
+  disease: 1 levels | chronic myelogenous leukemia=15006
+  perturbation_type: 1 levels | CRISPR=15006
+  celltype: 1 levels | lymphoblasts=15006
+  organism: 1 levels | human=15006
+  nperts: 5 levels | 3=9617; 4=5058; 0=296; 2=22; 1=13
+  crosstab cell_line x perturbation:
+perturbation   *  3x_neg_ctrl_pMJ144-1  3x_neg_ctrl_pMJ144-2  ATF4_pBA576  ATF6_IRE1_pMJ152  ATF6_PERK_IRE1_pMJ158  ATF6_PERK_pMJ150  ATF6_only_pMJ145  C7orf26_pDS004  Gal4-4(mod)_pBA582  IER3IP1_pDS003  IRE1_only_pMJ148  PERK_IRE1_pMJ154  PERK_only_pMJ146  PSMA1_pDS007  PSMD12_pDS009  SNAI1_pDS266  XBP1_pBA578  XBP1_pBA579  YIPF5_pDS001  nan
+cell_line                                                                                                                                                                                                                                                                                                                                               
+K562          13                  1715                  1650            1              1449                   1693              1603              1691               2                   1               3              1685              1629              1560             4              6             1            2            1             1  296
+====================================================================================================
+AdamsonWeissman2016_GSM2406681_10X010.h5ad (65337, 32738) | integer: True | X max: 1487.0 | median total: 15340.0 | median genes: 3681.5
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['perturbation', 'read count', 'UMI count', 'tissue_type', 'cell_line', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'nperts']
+  perturbation: 115 levels | 63(mod)_pBA580=6010; nan=2613; Gal4-4(mod)_pBA582=1283; IER3IP1_pDS002=1222; SEC61B_pDS033=1185; ASCC3_pDS052=1142; DNAJC19_pDS026=1000; HSPA9_pDS088=894; HSPA5_pDS017=881; SAMM50_pDS156=817; YIPF5_pDS186=817; TARS_pDS405=803; XRN1_pDS411=788; GBF1_pDS043=760; TIMM23_pDS284=757
+  tissue_type: 1 levels | cell_line=65337
+  cell_line: 1 levels | K562=65337
+  cancer: 1 levels | True=65337
+  disease: 1 levels | chronic myelogenous leukemia=65337
+  perturbation_type: 1 levels | CRISPR=65337
+  celltype: 1 levels | lymphoblasts=65337
+  organism: 1 levels | human=65337
+  nperts: 3 levels | 2=62623; 0=2613; 1=101
+====================================================================================================
+AissaBenevolenskaya2021.h5ad (119071, 17820) | integer: True | X max: 704.0 | median total: 75.0 | median genes: 49.0
+layers: [] | raw: False | var cols: ['mt', 'ribo', 'ncounts', 'ncells']
+obs cols: ['GEO', 'time', 'cell_line', 'perturbation', 'batch', 'subseries', 'replicate', 'tissue_type', 'cancer', 'perturbation_type', 'disease', 'celltype', 'organism', 'nperts', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'chembl-ID']
+  GEO: 4 levels | GSM4869650=29983; GSM4869652=29963; GSM4869651=29785; GSM4869653=29340
+  time: 1 levels | 72=119071
+  cell_line: 1 levels | PC9_xenograft=119071
+  perturbation: 4 levels | control=29983; osimertinib=29963; crizotinib=29785; osimertinib+crizotinib=29340
+  batch: 1 levels | Xenograft=119071
+  subseries: 1 levels | GSE160244=119071
+  replicate: 1 levels | =119071
+  tissue_type: 1 levels | cell_line=119071
+  cancer: 1 levels | True=119071
+  perturbation_type: 1 levels | drug=119071
+  disease: 1 levels | =119071
+  celltype: 1 levels | =119071
+  organism: 1 levels | human=119071
+  nperts: 1 levels | 1=119071
+  chembl-ID: 4 levels | nan=29983; CHEMBL3353410=29963; CHEMBL601719=29785; CHEMBL3353410;CHEMBL601719=29340
+  crosstab cell_line x perturbation:
+perturbation   control  crizotinib  osimertinib  osimertinib+crizotinib
+cell_line                                                              
+PC9_xenograft    29983       29785        29963                   29340
+  crosstab perturbation x time:
+time                       72
+perturbation                 
+control                 29983
+crizotinib              29785
+osimertinib             29963
+osimertinib+crizotinib  29340
+====================================================================================================
+FrangiehIzar2021_RNA.h5ad (218331, 23712) | integer: True | X max: 2294.0 | median total: 10967.0 | median genes: 3299.0
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['library_preparation_protocol', 'perturbation_2', 'MOI', 'sgRNA', 'UMI_count', 'guide_id', 'umap_x', 'umap_y', 'perturbation', 'tissue_type', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'perturbation_type_2', 'nperts', 'ngenes', 'ncounts', 'percent_mito', 'percent_ribo']
+  library_preparation_protocol: 1 levels | 10X 3' v3 sequencing=218331
+  perturbation_2: 3 levels | IFNγ=87590; Co-culture=73114; Control=57627
+  sgRNA: 819 levels | nan=91365; IFNGR2_2=358; NO_SITE_47=333; NO_SITE_913=317; HLA-DRB5_2=315; NO_SITE_36=296; ONE_NON-GENE_SITE_531=296; NO_SITE_23=296; CD59_2=287; FGFR1_1=285; JAK2_1=285; JMJD7_1=283; JAK1_2=283; NO_SITE_678=281; ONE_NON-GENE_SITE_658=281
+  guide_id: 58211 levels | nan=23028; IFNGR2_2=358; NO_SITE_47=333; NO_SITE_913=317; HLA-DRB5_2=315; NO_SITE_36=296; NO_SITE_23=296; ONE_NON-GENE_SITE_531=296; CD59_2=287; FGFR1_1=285; JAK2_1=285; JAK1_2=283; JMJD7_1=283; NO_SITE_678=281; ONE_NON-GENE_SITE_658=281
+  perturbation: 249 levels | control=57605; ACTA2=1458; B2M=1379; A2M=1331; AEBP1=1302; CD59=1238; CD274=1222; CTSD=1217; IFNGR2=1203; CSPG4=1195; CD44=1193; FGFR1=1182; CDH19=1175; CD58=1166; APOC2=1137
+  tissue_type: 1 levels | cell_line_co-culture=218331
+  cancer: 1 levels | True=218331
+  disease: 1 levels | melanoma=218331
+  perturbation_type: 1 levels | CRISPR=218331
+  celltype: 1 levels | melanocytes=218331
+  organism: 1 levels | human=218331
+  perturbation_type_2: 1 levels | IFN-γ stimulation=218331
+  nperts: 2 levels | 1=160726; 0=57605
+====================================================================================================
+FrangiehIzar2021_protein.h5ad (218331, 24) | integer: True | X max: 876464.0 | median total: 819.5 | median genes: 16.0
+layers: [] | raw: False | var cols: ['Target', 'Clone', 'TotalSeq A#', 'Barcode', 'Isotype_control', 'ncounts', 'ncells']
+obs cols: ['library_preparation_protocol', 'perturbation_2', 'MOI', 'sgRNA', 'UMI_count', 'guide_id', 'umap_x', 'umap_y', 'perturbation', 'tissue_type', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'perturbation_type_2', 'nperts', 'ngenes', 'ncounts', 'percent_mito', 'percent_ribo']
+  library_preparation_protocol: 1 levels | 10X 3' v3 sequencing=218331
+  perturbation_2: 3 levels | IFNγ=87590; Co-culture=73114; Control=57627
+  sgRNA: 819 levels | nan=91365; IFNGR2_2=358; NO_SITE_47=333; NO_SITE_913=317; HLA-DRB5_2=315; NO_SITE_36=296; ONE_NON-GENE_SITE_531=296; NO_SITE_23=296; CD59_2=287; FGFR1_1=285; JAK2_1=285; JMJD7_1=283; JAK1_2=283; NO_SITE_678=281; ONE_NON-GENE_SITE_658=281
+  guide_id: 58211 levels | nan=23028; IFNGR2_2=358; NO_SITE_47=333; NO_SITE_913=317; HLA-DRB5_2=315; NO_SITE_36=296; NO_SITE_23=296; ONE_NON-GENE_SITE_531=296; CD59_2=287; FGFR1_1=285; JAK2_1=285; JAK1_2=283; JMJD7_1=283; NO_SITE_678=281; ONE_NON-GENE_SITE_658=281
+  perturbation: 249 levels | control=57605; ACTA2=1458; B2M=1379; A2M=1331; AEBP1=1302; CD59=1238; CD274=1222; CTSD=1217; IFNGR2=1203; CSPG4=1195; CD44=1193; FGFR1=1182; CDH19=1175; CD58=1166; APOC2=1137
+  tissue_type: 1 levels | cell_line_co-culture=218331
+  cancer: 1 levels | True=218331
+  disease: 1 levels | melanoma=218331
+  perturbation_type: 1 levels | CRISPR=218331
+  celltype: 1 levels | melanocytes=218331
+  organism: 1 levels | human=218331
+  perturbation_type_2: 1 levels | IFN-γ stimulation=218331
+  nperts: 2 levels | 1=160726; 0=57605
+====================================================================================================
+GehringPachter2019.h5ad (20382, 13256) | integer: False | X max: 7.2986650466918945 | median total: 2405.46533203125 | median genes: 1448.0
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['batch', 'disease', 'cancer', 'tissue_type', 'celltype', 'perturbation', 'perturbation_2', 'perturbation_3', 'perturbation_4', 'dose_unit', 'dose_unit_2', 'dose_unit_3', 'dose_unit_4', 'organism', 'perturbation_type', 'dose_value', 'dose_value_2', 'dose_value_3', 'dose_value_4', 'nperts', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo']
+  batch: 4 levels | 0=9249; 1=8755; 3=1226; 2=1152
+  disease: 1 levels | healthy=20382
+  cancer: 1 levels | False=20382
+  tissue_type: 1 levels | primary=20382
+  celltype: 1 levels | neural stem cells=20382
+  perturbation: 1 levels | BMP4=20382
+  perturbation_2: 1 levels | EGF and bFGF=20382
+  perturbation_3: 1 levels | 1:5 Scriptaid:decitabine=20382
+  perturbation_4: 1 levels | retinoic acid=20382
+  dose_unit: 1 levels | ng/mL=20382
+  dose_unit_2: 1 levels | ng/mL=20382
+  dose_unit_3: 1 levels | uM=20382
+  dose_unit_4: 1 levels | uM=20382
+  organism: 1 levels | mouse=20382
+  perturbation_type: 1 levels | drug=20382
+  dose_value: 3 levels | 8=9162; 0=8470; 40=2750
+  dose_value_2: 4 levels | 40.0=11055; 200.0=5994; 8.0=2808; 1.6=525
+  nperts: 3 levels | 3=10373; 2=8910; 1=1099
+  crosstab perturbation x dose_value:
+dose_value       0    40     8
+perturbation                  
+BMP4          8470  2750  9162
+====================================================================================================
+McFarlandTsherniak2020.h5ad (182875, 32738) | integer: True | X max: 6873.0 | median total: 18279.0 | median genes: 3792.5
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['DepMap_ID', 'cancer', 'cell_det_rate', 'cell_line', 'cell_quality', 'channel', 'disease', 'dose_unit', 'dose_value', 'doublet_CL1', 'doublet_CL2', 'doublet_GMM_prob', 'doublet_dev_imp', 'doublet_z_margin', 'hash_assignment', 'hash_tag', 'num_SNPs', 'organism', 'percent.mito', 'perturbation', 'perturbation_type', 'sex', 'singlet_ID', 'singlet_dev', 'singlet_dev_z', 'singlet_margin', 'singlet_z_margin', 'time', 'tissue_type', 'tot_reads', 'nperts', 'ngenes', 'ncounts', 'percent_mito', 'percent_ribo', 'chembl-ID']
+  DepMap_ID: 209 levels | ACH-000463=6867; ACH-000717=4625; ACH-000189=3862; ACH-000228=3279; ACH-000397=3172; ACH-000977=2979; ACH-001190=2690; ACH-000423=2482; ACH-000174=2474; ACH-000713=2442; ACH-000834=2441; ACH-000764=2418; ACH-000565=2406; ACH-000367=2316; ACH-000791=2310
+  cancer: 1 levels | True=182875
+  cell_line: 209 levels | NCIH460=6867; COLO680N=4625; RCC10RGB=3862; BICR31=3279; TEN=3172; LNCAPCLONEFGC=2979; SKMEL2=2690; SKMEL3=2482; CAL62=2474; CAOV3=2442; UMUC1=2441; SH10TC=2418; RCM1=2406; NCIH226=2316; RERFLCAD1=2310
+  cell_quality: 5 levels | normal=155164; doublet=16775; low_quality=7213; empty_droplet=3672; low_confidence=51
+  channel: 17 levels | nan=124991; A=10822; B=9206; 4.0=5387; 10=5142; 9=4378; 5.0=3378; 6=2828; 5=2763; 2=2147; 2.0=2142; 1=1923; 8=1832; 1.0=1683; 3=1660
+  disease: 21 levels | lung cancer=47336; skin cancer=15149; ovarian cancer=14572; brain cancer=13159; colon/colorectal cancer=10516; pancreatic cancer=9810; kidney cancer=8691; bladder cancer=8562; head and neck cancer=8461; esophageal cancer=8146; gastric cancer=7427; breast cancer=7221; endometrial/uterine cancer=6161; thyroid cancer=4661; prostate cancer=4381
+  dose_unit: 2 levels | µM=154710; nan=28165
+  dose_value: 8 levels | 0.0=57447; 0.1=56207; nan=28165; 2.5=16731; 5.0=9623; 1.0=7070; 10.0=3825; 0.5=3807
+  doublet_CL1: 212 levels | NCIH460_LUNG=6851; COLO680N_OESOPHAGUS=4627; RCC10RGB_KIDNEY=3852; BICR31_UPPER_AERODIGESTIVE_TRACT=3275; TEN_ENDOMETRIUM=3168; LNCAPCLONEFGC_PROSTATE=2980; SKMEL2_SKIN=2693; SKMEL3_SKIN=2480; UMUC1_URINARY_TRACT=2456; CAL62_THYROID=2453; CAOV3_OVARY=2438; SH10TC_STOMACH=2415; RCM1_LARGE_INTESTINE=2413; NCIH226_LUNG=2327; RERFLCAD1_LUNG=2314
+  doublet_CL2: 310 levels | SKMEL2_SKIN=6692; NCIH2347_LUNG=4017; COLO680N_OESOPHAGUS=3240; LS1034_LARGE_INTESTINE=3211; RCC10RGB_KIDNEY=2918; BT474_BREAST=2883; SNU1079_BILIARY_TRACT=2761; IGROV1_OVARY=2688; CAL62_THYROID=2629; COV434_OVARY=2585; IALM_LUNG=2422; TEN_ENDOMETRIUM=2395; LNCAPCLONEFGC_PROSTATE=2295; RERFLCAD1_LUNG=2284; RCM1_LARGE_INTESTINE=2133
+  hash_assignment: 284 levels | nan=162983; DMSO_48hr=2942; Tram_24hr=2080; Tram_48hr=1876; Untreated_48hr=1711; DMSO_24hr=1545; Tram_6hr=1347; DMSO_3hr=1329; DMSO_12hr=1262; Tram_12hr=1168; DMSO_6hr=1156; Tram_3hr=1137; DMSO_24hr,DMSO_48hr=47; Tram_24hr,DMSO_48hr=45; Untreated_48hr,DMSO_48hr=44
+  hash_tag: 14 levels | nan=162847; DMSO_48hr=2942; multiplet=2339; Tram_24hr=2080; Tram_48hr=1876; Untreated_48hr=1711; DMSO_24hr=1545; Tram_6hr=1347; DMSO_3hr=1329; DMSO_12hr=1262; Tram_12hr=1168; DMSO_6hr=1156; Tram_3hr=1137; unknown=136
+  organism: 1 levels | human=182875
+  perturbation: 18 levels | Trametinib=41300; control=29143; BRD3379=21206; Dabrafenib=12814; Navitoclax=9623; sgLACZ=7567; sgOR2J2=7250; AZD5591=7098; sgGPX4-2=6831; sgGPX4-1=6517; Idasanutlin=5990; JQ1=5591; Bortezomib=5150; Prexasertib=3972; Everolimus=3825
+  perturbation_type: 2 levels | drug=154710; CRISPR=28165
+  sex: 3 levels | Male=98511; Female=77709; Unknown=6655
+  singlet_ID: 209 levels | NCIH460_LUNG=6867; COLO680N_OESOPHAGUS=4625; RCC10RGB_KIDNEY=3862; BICR31_UPPER_AERODIGESTIVE_TRACT=3279; TEN_ENDOMETRIUM=3172; LNCAPCLONEFGC_PROSTATE=2979; SKMEL2_SKIN=2690; SKMEL3_SKIN=2482; CAL62_THYROID=2474; CAOV3_OVARY=2442; UMUC1_URINARY_TRACT=2441; SH10TC_STOMACH=2418; RCM1_LARGE_INTESTINE=2406; NCIH226_LUNG=2316; RERFLCAD1_LUNG=2310
+  time: 4 levels | 24=101610; 6=33072; 72, 96=28165; 3, 6, 12, 24, 48=20028
+  tissue_type: 1 levels | cell_line=182875
+  nperts: 2 levels | 1=153732; 0=29143
+  chembl-ID: 12 levels | nan=84105; CHEMBL2103875=41300; CHEMBL2028663=12814; CHEMBL443684=9623; CHEMBL4297482=7098; CHEMBL2402737=5990; CHEMBL325041=5150; CHEMBL3544911=3972; CHEMBL1908360=3825; CHEMBL1173655=3807; CHEMBL2387080=3098; CHEMBL888=2093
+====================================================================================================
+NormanWeissman2019_filtered.h5ad (111445, 33694) | integer: True | X max: 2759.0 | median total: 13681.5 | median genes: 3223.0
+layers: [] | raw: False | var cols: ['ensemble_id', 'ncounts', 'ncells']
+obs cols: ['guide_id', 'read_count', 'UMI_count', 'coverage', 'gemgroup', 'good_coverage', 'number_of_cells', 'tissue_type', 'cell_line', 'cancer', 'disease', 'perturbation_type', 'celltype', 'organism', 'perturbation', 'nperts', 'ngenes', 'ncounts', 'percent_mito', 'percent_ribo']
+  guide_id: 290 levels | NegCtrl10_NegCtrl0;NegCtrl10_NegCtrl0=3532; NegCtrl1_NegCtrl0;NegCtrl1_NegCtrl0=2948; NegCtrl11_NegCtrl0;NegCtrl11_NegCtrl0=2839; NegCtrl0_NegCtrl0;NegCtrl0_NegCtrl0=2536; CEBPE_RUNX1T1;CEBPE_RUNX1T1=1219; KLF1_NegCtrl0;KLF1_NegCtrl0=1197; TBX3_TBX2;TBX3_TBX2=1167; SLC4A1_NegCtrl0;SLC4A1_NegCtrl0=1000; ETS2_CNN1;ETS2_CNN1=905; UBASH3B_OSR2;UBASH3B_OSR2=796; DUSP9_ETS2;DUSP9_ETS2=787; NegCtrl0_BAK1;NegCtrl0_BAK1=770; NegCtrl0_KLF1;NegCtrl0_KLF1=763; NegCtrl0_ETS2;NegCtrl0_ETS2=750; DUSP9_NegCtrl0;DUSP9_NegCtrl0=731
+  good_coverage: 2 levels | True=104507; False=6938
+  tissue_type: 1 levels | cell_line=111445
+  cell_line: 1 levels | K562=111445
+  cancer: 1 levels | True=111445
+  disease: 1 levels | chronic myelogenous leukemia=111445
+  perturbation_type: 1 levels | CRISPR=111445
+  celltype: 1 levels | lymphoblasts=111445
+  organism: 1 levels | human=111445
+  perturbation: 237 levels | control=11855; KLF1=1960; BAK1=1457; CEBPE=1233; CEBPE_RUNX1T1=1219; UBASH3B=1202; ETS2=1201; TBX3_TBX2=1167; OSR2=1003; SLC4A1=1000; SET=986; ELMSAN1=937; ETS2_CNN1=905; MAP2K6=878; FOXF1=874
+  nperts: 3 levels | 1=57831; 2=41759; 0=11855
+====================================================================================================
+ReplogleWeissman2022_K562_essential.h5ad (310385, 8563) | integer: True | X max: 1597.0 | median total: 13112.0 | median genes: 3606.5
+layers: [] | raw: False | var cols: ['chr', 'start', 'end', 'class', 'strand', 'length', 'in_matrix', 'mean']
+obs cols: ['batch', 'gene', 'gene_id', 'transcript', 'gene_transcript', 'guide_id', 'percent_mito', 'UMI_count', 'z_gemgroup_UMI', 'core_scale_factor', 'core_adjusted_UMI_count', 'disease', 'cancer', 'cell_line', 'sex', 'age', 'perturbation', 'organism', 'perturbation_type', 'tissue_type', 'ncounts', 'ngenes', 'nperts', 'percent_ribo']
+  gene: 2058 levels | non-targeting=10691; RPL3=1996; NCBP2=992; KIF11=974; SLC39A9=752; DONSON=745; NUP205=735; GAB2=674; BUB1=648; SNX15=637; CPSF3=627; CHMP6=624; RRM2=577; MED12=573; SSRP1=562
+  gene_id: 2058 levels | non-targeting=10691; ENSG00000100316=1996; ENSG00000114503=992; ENSG00000138160=974; ENSG00000029364=752; ENSG00000159147=745; ENSG00000155561=735; ENSG00000033327=674; ENSG00000169679=648; ENSG00000110025=637; ENSG00000119203=627; ENSG00000176108=624; ENSG00000171848=577; ENSG00000184634=573; ENSG00000149136=562
+  transcript: 58 levels | P1P2=264548; P1=15801; P2=12884; non-targeting=10691; ENST00000380743.4=319; ENST00000393695.3=284; ENST00000443236.1=233; ENST00000330339.7=223; ENST00000421176.3=218; ENST00000340333.3=216; ENST00000510175.1,ENST00000511079.1,ENST00000513304.1,ENST00000513889.1=215; ENST00000438167.3=202; ENST00000329516.3=202; ENST00000560659.2=197; ENST00000408951.1=188
+  gene_transcript: 2273 levels | 7472_RPL3_P1P2_ENSG00000100316=1996; 5494_NCBP2_P1P2_ENSG00000114503=992; 4374_KIF11_P1P2_ENSG00000138160=974; 8080_SLC39A9_P1P2_ENSG00000029364=752; 2336_DONSON_P1P2_ENSG00000159147=745; 5891_NUP205_P1P2_ENSG00000155561=735; 3246_GAB2_P1P2_ENSG00000033327=674; 935_BUB1_P1P2_ENSG00000169679=648; 1842_CPSF3_P1P2_ENSG00000119203=627; 1588_CHMP6_P1P2_ENSG00000176108=624; 7558_RRM2_P1P2_ENSG00000171848=577; 4932_MED12_P1P2_ENSG00000184634=573; 8458_SSRP1_P1P2_ENSG00000149136=562; 812_BCR_P1P2_ENSG00000186716=561; 6874_PSMD6_P1P2_ENSG00000163636=555
+  guide_id: 2273 levels | RPL3_+_39715369.23-P1P2|RPL3_+_39715378.23-P1P2=1996; NCBP2_-_196669400.23-P1P2|NCBP2_-_196669410.23-P1P2=992; KIF11_-_94352958.23-P1P2|KIF11_-_94352939.23-P1P2=974; SLC39A9_+_69865454.23-P1P2|SLC39A9_-_69865448.23-P1P2=752; DONSON_+_34960976.23-P1P2|DONSON_+_34960973.23-P1P2=745; NUP205_-_135242670.23-P1P2|NUP205_-_135242651.23-P1P2=735; GAB2_-_78128828.23-P1P2|GAB2_-_78128897.23-P1P2=674; BUB1_-_111435363.23-P1P2|BUB1_-_111435372.23-P1P2=648; CPSF3_+_9564024.23-P1P2|CPSF3_+_9563875.23-P1P2=627; CHMP6_-_78965692.23-P1P2|CHMP6_+_78965716.23-P1P2=624; RRM2_+_10262870.23-P1P2|RRM2_+_10262952.23-P1P2=577; MED12_+_70338481.23-P1P2|MED12_+_70338552.23-P1P2=573; SSRP1_-_57102976.23-P1P2|SSRP1_-_57103355.23-P1P2=562; BCR_-_23523174.23-P1P2|BCR_-_23522920.23-P1P2=561; PSMD6_-_64009133.23-P1P2|PSMD6_-_64009114.23-P1P2=555
+  disease: 1 levels | chronic myeloid leukemia=310385
+  cancer: 1 levels | True=310385
+  cell_line: 1 levels | K562=310385
+  sex: 1 levels | Female=310385
+  perturbation: 2058 levels | control=10691; RPL3=1996; NCBP2=992; KIF11=974; SLC39A9=752; DONSON=745; NUP205=735; GAB2=674; BUB1=648; SNX15=637; CPSF3=627; CHMP6=624; RRM2=577; MED12=573; SSRP1=562
+  organism: 1 levels | human=310385
+  perturbation_type: 1 levels | CRISPR=310385
+  tissue_type: 1 levels | cell_line=310385
+  nperts: 2 levels | 1=299694; 0=10691
+====================================================================================================
+SrivatsanTrapnell2020_sciplex2.h5ad (24262, 58347) | integer: True | X max: 3213.0 | median total: 4241.5 | median genes: 2298.0
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['ncounts', 'hash_umis', 'pval_demultiplexing', 'qval_demultiplexing', 'top_to_second_best_ratio', 'top_oligo', 'perturbation', 'dose_value', 'well', 'celltype', 'cell_line', 'cancer', 'disease', 'tissue_type', 'organism', 'perturbation_type', 'ngenes', 'percent_mito', 'percent_ribo', 'nperts', 'chembl-ID']
+  top_oligo: 193 levels | nan=529; Nutlin_10_AA03=266; Dex_100_AC01=264; Nutlin_10_AA11=247; Dex_5_AD08=236; Dex_50_AD06=231; Dex_1_AD09=230; Dex_1_AD01=230; Dex_50_AC10=219; Dex_100_AC09=218; Dex_100_BC09=213; Dex_5_AC04=209; Dex_50_AC02=207; Dex_100_BD05=206; Nutlin_1_AA05=205
+  perturbation: 5 levels | Dex=8064; Nutlin=5956; SAHA=5530; BMS=4183; control=529
+  dose_value: 9 levels | 0=3901; 0.1=3479; 1=3119; 0.5=3094; 10=2832; 5=2828; 50=2433; 100=2047; nan=529
+  well: 193 levels | nan=529; AA03=266; AC01=264; AA11=247; AD08=236; AD06=231; AD09=230; AD01=230; AC10=219; AC09=218; BC09=213; AC04=209; AC02=207; BD05=206; AA05=205
+  celltype: 1 levels | alveolar basal epithelial cells=24262
+  cell_line: 1 levels | A549=24262
+  cancer: 1 levels | True=24262
+  disease: 1 levels | lung adenocarcinoma=24262
+  tissue_type: 1 levels | cell_line=24262
+  organism: 1 levels | human=24262
+  perturbation_type: 1 levels | drug=24262
+  nperts: 1 levels | 1=24262
+  chembl-ID: 2 levels | nan=18306; CHEMBL407632;CHEMBL191334=5956
+  crosstab cell_line x perturbation:
+perturbation   BMS   Dex  Nutlin  SAHA  control
+cell_line                                      
+A549          4183  8064    5956  5530      529
+  crosstab perturbation x dose_value:
+dose_value       0  0.1  0.5     1    10   100     5    50  nan
+perturbation                                                   
+BMS            980  930  739   512   298   129   452   143    0
+Dex            914  918  845  1051   898  1296  1011  1131    0
+Nutlin        1002  849  792   892  1096    86   829   410    0
+SAHA          1005  782  718   664   540   536   536   749    0
+control          0    0    0     0     0     0     0     0  529
+====================================================================================================
+SrivatsanTrapnell2020_sciplex3.h5ad (799317, 110983) | integer: True | X max: 9425.0 | median total: 1506.0 | median genes: 956.5
+layers: [] | raw: False | var cols: ['ensembl_id']
+obs cols: ['ncounts', 'well', 'plate', 'cell_line', 'replicate', 'time', 'dose_value', 'pathway_level_1', 'pathway_level_2', 'perturbation', 'target', 'pathway', 'dose_unit', 'celltype', 'disease', 'cancer', 'tissue_type', 'organism', 'perturbation_type']
+  well: 865 levels | nan=36522; plate10_B2=1428; plate10_C12=1428; plate10_B3=1418; plate10_H5=1391; plate10_B8=1388; plate10_H6=1385; plate8_H4=1378; plate10_A2=1366; plate10_A4=1365; plate10_A3=1363; plate8_G6=1361; plate9_C3=1354; plate10_D1=1349; plate8_H6=1349
+  plate: 53 levels | nan=36522; plate44=28510; plate43=27816; plate47=27355; plate48=23814; plate46=23486; plate20=23463; plate17=23405; plate42=23057; plate41=22041; plate51=21459; plate50=21343; plate24=20525; plate52=20275; plate18=20080
+  cell_line: 4 levels | MCF7=344862; A549=244281; K562=173652; nan=36522
+  replicate: 3 levels | rep2=411710; rep1=351085; nan=36522
+  time: 3 levels | 24.0=680685; 72.0=82110; nan=36522
+  dose_value: 6 levels | 10.0=202725; 100.0=192858; 1000.0=183356; 10000.0=166278; nan=36522; 0.0=17578
+  pathway_level_1: 18 levels | Epigenetic regulation=214942; Tyrosine kinase signaling=98672; JAK/STAT signaling=90758; Cell cycle regulation=76617; DNA damage & DNA repair=74600; nan=36522; Other=24461; Nuclear receptor signaling=22328; Protein folding & Protein degradation=22027; Metabolic regulation=21555; Antioxidant=18377; Vehicle=17578; Neuronal signaling=15915; HIF signaling=14962; Apoptotic regulation=14954
+  pathway_level_2: 56 levels | Histone deacetylation=141857; JAK kinase activity=75442; RTK activity=70146; Aurora kinase activity=59460; nan=36522; ADP-rybosilation=36260; Histone methylation=34221; Nucleotide analog=25423; Nuclear receptor activity=22328; DNA methylation=18984; Antioxidant=18377; Vehicle=17578; MAPK activity=14619; CDK activity=12180; Bromodomain=11679
+  perturbation: 190 levels | nan=36522; control=17578; Ellagic acid=6257; Divalproex Sodium=6203; Ruxolitinib (INCB018424)=6143; MC1568=6126; UNC1999=6088; Tazemetostat (EPZ-6438)=6036; Fasudil (HA-1077) HCl=6002; PFI-1 (PF-6405761)=5948; SRT2104 (GSK2245840)=5942; Resveratrol=5942; BMS-911543=5927; Selisistat (EX 527)=5920; Iniparib (BSI-201)=5920
+  target: 88 levels | HDAC=100157; JAK=68623; Aurora Kinase=47737; nan=36522; PARP=32537; Histone Methyltransferase=32168; DNA/RNA Synthesis=29290; Sirtuin=25292; Vehicle=17578; Epigenetic Reader Domain=17535; Topoisomerase=15199; DNA Methyltransferase=15177; HIF=14962; DNA alkylator=11776; MEK=11148
+  pathway: 22 levels | Epigenetics=171604; DNA Damage=118293; JAK/STAT=82602; Cell Cycle=77601; Protein Tyrosine Kinase=55774; Angiogenesis=41494; Cytoskeletal Signaling=39219; nan=36522; Endocrinology & Hormones=22123; Metabolism=18589; Apoptosis=18413; Vehicle=17578; Neuronal Signaling=14839; MAPK=14619; Others=14331
+  dose_unit: 1 levels | nM=799317
+  celltype: 4 levels | mammary epithelial cells=344862; alveolar basal epithelial cells=244281; lymphoblasts=173652; None=36522
+  disease: 4 levels | breast adenocarcinoma=344862; lung adenocarcinoma=244281; chronic myelogenous leukemia=173652; None=36522
+  cancer: 1 levels | True=799317
+  tissue_type: 1 levels | cell_line=799317
+  organism: 1 levels | human=799317
+  perturbation_type: 1 levels | drug=799317
+====================================================================================================
+SrivatsanTrapnell2020_sciplex4.h5ad (98437, 58347) | integer: True | X max: 5487.0 | median total: 1567.0 | median genes: 937.0
+layers: [] | raw: False | var cols: ['ensembl_id', 'ncounts', 'ncells']
+obs cols: ['hash_UMI_counts', 'dose_value', 'perturbation', 'dose_value_2', 'perturbation_2', 'cell_line', 'plate_id', 'well_id', 'celltype', 'cancer', 'disease', 'tissue_type', 'organism', 'perturbation_type', 'perturbation_type_2', 'nperts', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'chembl-ID']
+  dose_value: 14 levels | 0=23182; 5=11757; 50=9012; 10=8222; 0.05=7929; 0.25=7450; 0.5=6897; 2.5=6403; 25=5536; 100=4516; 1=2599; 2=2517; 20=2377; nan=40
+  perturbation: 9 levels | PDH.inhibitor=20015; ACLY.inhibitor=18299; control=16519; ACSS2.inhibitor=12557; Citrate=9885; Pyruvate=8811; Acetate=8512; Chloride=3799; nan=40
+  dose_value_2: 9 levels | 0=42448; 1=35309; 10=9633; 0.01=2600; 0.1=2556; 0.05=2426; 0.5=2107; 5=1318; nan=40
+  perturbation_2: 4 levels | Pracinostat=49137; control=42448; Abexinostat=6812; nan=40
+  cell_line: 3 levels | A549=49325; MCF7=49072; nan=40
+  plate_id: 8 levels | plate5=19349; plate8=18183; plate11=15871; plate10=13987; plate3=12954; plate9=9949; plate4=8104; nan=40
+  well_id: 97 levels | G8=1497; F6=1426; G9=1422; F8=1400; F7=1395; G7=1378; E9=1328; H9=1316; E8=1310; G11=1302; G4=1301; D7=1297; E6=1253; H8=1250; F9=1249
+  celltype: 3 levels | alveolar basal epithelial cells=49325; mammary epithelial cells=49072; None=40
+  cancer: 1 levels | True=98437
+  disease: 3 levels | lung adenocarcinoma=49325; breast adenocarcinoma=49072; None=40
+  tissue_type: 1 levels | cell_line=98437
+  organism: 1 levels | human=98437
+  perturbation_type: 1 levels | drug=98437
+  perturbation_type_2: 1 levels | drug=98437
+  nperts: 3 levels | 1=53835; 2=42036; 0=2566
+  chembl-ID: 4 levels | nan=75942; CHEMBL1261=9885; CHEMBL1162144=8811; CHEMBL36=3799
+  crosstab cell_line x perturbation:
+perturbation  ACLY.inhibitor  ACSS2.inhibitor  Acetate  Chloride  Citrate  PDH.inhibitor  Pyruvate  control  nan
+cell_line                                                                                                       
+A549                    8854             4400     5532      2702     6078           9712      5155     6892    0
+MCF7                    9445             8157     2980      1097     3807          10303      3656     9627    0
+nan                        0                0        0         0        0              0         0        0   40
+  crosstab perturbation x dose_value:
+dose_value           0  0.05  0.25   0.5     1    10   100     2   2.5    20    25     5    50  nan
+perturbation                                                                                       
+ACLY.inhibitor    2223  2681  2337  2448     0     0     0     0  2352     0  2551  2351  1356    0
+ACSS2.inhibitor   2200  2559  2366  1877     0     0     0     0  1510     0   597  1146   302    0
+Acetate              0     0     0     0     0  2284  1792     0     0     0     0  2307  2129    0
+Chloride             0     0     0     0     0   979   982     0     0     0     0  1033   805    0
+Citrate              0     0     0     0  2599  2392     0  2517     0  2377     0     0     0    0
+PDH.inhibitor     2240  2689  2747  2572     0     0     0     0  2541     0  2388  2495  2343    0
+Pyruvate             0     0     0     0     0  2567  1742     0     0     0     0  2425  2077    0
+control          16519     0     0     0     0     0     0     0     0     0     0     0     0    0
+nan                  0     0     0     0     0     0     0     0     0     0     0     0     0   40
+====================================================================================================
+ZhaoSims2021.h5ad (165748, 60725) | integer: True | X max: 1515.0 | median total: 1987.0 | median genes: 1146.5
+layers: [] | raw: False | var cols: ['ncounts', 'ncells']
+obs cols: ['sample', 'GEO', 'Sample', 'tissue', 'age', 'sex', 'location', 'diagnosis', 'library', 'dose_value', 'dose_unit', 'perturbation', 'tissue_type', 'cancer', 'disease', 'celltype', 'organism', 'perturbation_type', 'ncounts', 'ngenes', 'percent_mito', 'percent_ribo', 'nperts', 'chembl-ID']
+  sample: 10 levels | PW030=50909; PW034=33861; PW036=22505; PW032=20751; PW040=16269; PW029=6150; PW053=5436; PW052=4883; PW051=3808; PW031=1176
+  GEO: 43 levels | GSM4483761=15894; GSM4483743=14478; GSM4483760=7782; GSM4483759=7506; GSM4483752=7366; GSM4483746=7118; GSM4483750=7085; GSM4483763=6749; GSM4483744=6669; GSM4483764=6540; GSM4483765=6120; GSM4483747=4806; GSM4483742=4454; GSM4483748=4128; GSM4483769=4055
+  Sample: 43 levels | PW034-703=15894; PW030-701=14478; PW034-702=7782; PW034-701=7506; PW032-701=7366; PW030-704=7118; PW030-708=7085; PW036-701=6749; PW030-702=6669; PW036-702=6540; PW036-703=6120; PW030-705=4806; PW029-702=4454; PW030-706=4128; PW040-705=4055
+  tissue: 2 levels | acute slice culture of glioma resection=143821; glioma surgical biopsy=21927
+  sex: 2 levels | m=111610; f=54138
+  location: 6 levels | right parietal=50909; right temporal=38774; left parieto-occipital=33861; left frontal=21927; right frontal=14127; splenial extension into left parietal=6150
+  diagnosis: 2 levels | Glioblastoma, WHO Grade IV=151621; Glioblastoma, WHO Grade IV, recurrent=14127
+  library: 43 levels | PW034-703=15894; PW030-701=14478; PW034-702=7782; PW034-701=7506; PW032-701=7366; PW030-704=7118; PW030-708=7085; PW036-701=6749; PW030-702=6669; PW036-702=6540; PW036-703=6120; PW030-705=4806; PW029-702=4454; PW030-706=4128; PW040-705=4055
+  dose_value: 6 levels | nan=88313; 2.5=36513; 0.2=22220; 50=8934; 40=7085; 1.8=2683
+  dose_unit: 3 levels | nan=88313; uM=62861; nM=14574
+  perturbation: 7 levels | control=88313; etoposide=36513; panobinostat=22220; Ana-12=7085; RO4929097=4806; Tazemetostat=4128; Ispenisib=2683
+  tissue_type: 1 levels | primary=165748
+  cancer: 1 levels | True=165748
+  disease: 1 levels | glioblastoma=165748
+  celltype: 1 levels | unknown=165748
+  organism: 1 levels | human=165748
+  perturbation_type: 1 levels | drug=165748
+  nperts: 1 levels | 1=165748
+  chembl-ID: 5 levels | nan=98081; CHEMBL44657=36513; CHEMBL483254=22220; CHEMBL4297422=4806; CHEMBL3414621=4128
+  crosstab perturbation x dose_value:
+dose_value      0.2   1.8    2.5    40    50    nan
+perturbation                                       
+Ana-12            0     0      0  7085     0      0
+Ispenisib         0  2683      0     0     0      0
+RO4929097         0     0      0     0  4806      0
+Tazemetostat      0     0      0     0  4128      0
+control           0     0      0     0     0  88313
+etoposide         0     0  36513     0     0      0
+panobinostat  22220     0      0     0     0      0

@@ -1,0 +1,614 @@
+==========================================================================================
+A549_EGF_KinaseScreen {'shape': (12926, 5574), 'integer': True, 'genes_first': True, 'med_total': 10334.0, 'med_total_row': 854.5, 'idx0': ['AL669831.5', 'FAM41C', 'AL645608.3'], 'col0': ['AAACCCAAGAGATTCA', 'AAACCCAGTAGAATGT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate1': np.int64(5574)}
+  Barcode: {'Bar65': np.int64(861), 'Bar57': np.int64(530), 'Bar69': np.int64(400), 'Bar50': np.int64(372), 'Bar59': np.int64(353), 'Bar10': np.int64(283), 'Bar67': np.int64(280), 'Bar51': np.int64(269), 'Bar58': np.int64(259), 'Bar66': np.int64(252), 'Bar64': np.int64(242), 'Bar24': np.int64(211), 'Bar68': np.int64(203), 'Bar63': np.int64(189), 'Bar55': np.int64(163), 'Bar70': np.int64(152), 'Bar60': np.int64(151), 'Bar53': np.int64(85), 'Bar71': np.int64(81), 'Bar61': np.int64(81), 'Bar72': np.int64(69), 'Bar52': np.int64(24), 'Bar56': np.int64(22), 'Bar54': np.int64(18), 'Bar62': np.int64(16), 'Bar49': np.int64(8)}
+  Drug: {'LY364947': np.int64(861), 'Ruxolitinib': np.int64(530), 'Uninhibited_Untreated': np.int64(494), 'AG-370': np.int64(400), 'Doramapimod': np.int64(372), 'SB-431542': np.int64(353), 'Uninhibited_EGF': np.int64(328), 'Y-27632 2HCl': np.int64(280), 'Erlotinib': np.int64(269), 'ABT-869': np.int64(252), 'Gefitinib': np.int64(242), 'SP 600125': np.int64(203), 'CHIR99021': np.int64(189), 'BIBF 1120': np.int64(163), 'AG-1296': np.int64(152), 'PD 173074': np.int64(151), 'Phthalazinone Pyrazole': np.int64(85), 'Necrostatin-5': np.int64(81), 'Valproic Acid': np.int64(81), 'NVP-BEZ235': np.int64(24), 'CAY10657': np.int64(22), 'Torin 1': np.int64(18), 'PD 0325901': np.int64(16), 'PKC 412': np.int64(8)}
+  Target: {'TGFB1': np.int64(1214), 'PDGFR': np.int64(552), 'JAK1-2': np.int64(530), 'EGFR': np.int64(511), 'Uninhibited_Untreated': np.int64(494), 'VEGFR': np.int64(415), 'MAPK': np.int64(372), 'Uninhibited_EGF': np.int64(328), 'ROCK': np.int64(280), 'GSK3B': np.int64(270), 'JNK': np.int64(203), 'FGFR': np.int64(151), 'Aurora-A Kinase': np.int64(85), 'RIP1': np.int64(81), 'PI3K': np.int64(24), 'IKK2': np.int64(22), 'mTOR': np.int64(18), 'MEK': np.int64(16), 'PKC': np.int64(8)}
+  CellLine: {'A549': np.int64(5574)}
+  Treatment: {'EGF': np.int64(5080), 'Untreated': np.int64(494)}
+  Doublet: {'Singlet': np.int64(5574)}
+  Condition: {'EGF_LY364947': np.int64(861), 'EGF_Ruxolitinib': np.int64(530), 'Untreated_Control': np.int64(494), 'EGF_AG-370': np.int64(400), 'EGF_Doramapimod': np.int64(372), 'EGF_SB-431542': np.int64(353), 'EGF_Control': np.int64(328), 'EGF_Y-27632 2HCl': np.int64(280), 'EGF_Erlotinib': np.int64(269), 'EGF_ABT-869': np.int64(252), 'EGF_Gefitinib': np.int64(242), 'EGF_SP 600125': np.int64(203), 'EGF_CHIR99021': np.int64(189), 'EGF_BIBF 1120': np.int64(163), 'EGF_AG-1296': np.int64(152), 'EGF_PD 173074': np.int64(151), 'EGF_Phthalazinone Pyrazole': np.int64(85), 'EGF_Necrostatin-5': np.int64(81), 'EGF_Valproic Acid': np.int64(81), 'EGF_NVP-BEZ235': np.int64(24), 'EGF_CAY10657': np.int64(22), 'EGF_Torin 1': np.int64(18), 'EGF_PD 0325901': np.int64(16), 'EGF_PKC 412': np.int64(8)}
+  DrugBroad: {'Inhibited': np.int64(4752), 'Uninhibited': np.int64(822)}
+  ConditionBroad: {'EGF_Inhibited': np.int64(4752), 'Untreated_Uninhibited': np.int64(494), 'EGF_Uninhibited': np.int64(328)}
+  Phase: {'S': np.int64(2383), 'G2M': np.int64(1850), 'G1': np.int64(1341)}
+  RNA_snn_res.0.1: {'0': np.int64(5161), '3': np.int64(214), '2': np.int64(133), '4': np.int64(44), '5': np.int64(12), '1': np.int64(10)}
+  seurat_clusters: {'0': np.int64(3503), '1': np.int64(1115), '2': np.int64(634), '3': np.int64(193), '4': np.int64(92), '5': np.int64(37)}
+  RNA_snn_res.0.25: {'0': np.int64(3503), '1': np.int64(1115), '2': np.int64(634), '3': np.int64(193), '4': np.int64(92), '5': np.int64(37)}
+==========================================================================================
+A549_EGF_TimeCourse {'shape': (13132, 12435), 'integer': True, 'genes_first': True, 'med_total': 16544.0, 'med_total_row': 2097.5, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAACCTGAGGATGGAA', 'Mix1_AAACCTGTCTATCCTA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(2536), 'Mix4b': np.int64(2424), 'Mix3a': np.int64(2160), 'Mix2': np.int64(2120), 'Mix3b': np.int64(1996), 'Mix1': np.int64(1199)}
+  Sample: {'A549_EGF_3d_rm': np.int64(2204), 'A549_EGF_8h_rm': np.int64(1970), 'A549_EGF_7d': np.int64(1833), 'A549_EGF_1d': np.int64(1651), 'A549_EGF_1d_rm': np.int64(1545), 'A549_EGF_3d': np.int64(1490), 'A549_EGF_0d': np.int64(985), 'A549_EGF_8h': np.int64(757)}
+  CellLine: {'A549': np.int64(12435)}
+  Treatment: {'EGF': np.int64(12435)}
+  Time: {'3d_rm': np.int64(2204), '8h_rm': np.int64(1970), '7d': np.int64(1833), '1d': np.int64(1651), '1d_rm': np.int64(1545), '3d': np.int64(1490), '0d': np.int64(985), '8h': np.int64(757)}
+  Doublet: {'Singlet': np.int64(12435)}
+  Phase: {'S': np.int64(5324), 'G1': np.int64(5099), 'G2M': np.int64(2012)}
+  Mix: {'Mix4a': np.int64(2536), 'Mix4b': np.int64(2424), 'Mix3a': np.int64(2160), 'Mix2': np.int64(2120), 'Mix3b': np.int64(1996), 'Mix1': np.int64(1199)}
+  SCT_snn_res.0.8: {'2': np.int64(4033), '3': np.int64(3227), '1': np.int64(3085), '5': np.int64(1963), '6': np.int64(91), '9': np.int64(16), '15': np.int64(6), '18': np.int64(6), '16': np.int64(4), '20': np.int64(2), '17': np.int64(1), '13': np.int64(1)}
+  SCT_snn_res.0.1: {'0': np.int64(12420), '5': np.int64(6), '1': np.int64(4), '2': np.int64(3), '3': np.int64(1), '4': np.int64(1)}
+  RNA_snn_res.0.1: {'0': np.int64(12429), '5': np.int64(6)}
+  seurat_clusters: {'0': np.int64(3221), '1': np.int64(2898), '2': np.int64(2596), '3': np.int64(1178), '4': np.int64(1096), '5': np.int64(890), '6': np.int64(279), '7': np.int64(277)}
+  RNA_snn_res.0.05: {'0': np.int64(12435)}
+  Cluster: {'0': np.int64(12435)}
+  RNA_snn_res.0.5: {'0': np.int64(3221), '1': np.int64(2898), '2': np.int64(2596), '3': np.int64(1178), '4': np.int64(1096), '5': np.int64(890), '6': np.int64(279), '7': np.int64(277)}
+==========================================================================================
+A549_TGFB1_KinaseScreen {'shape': (12926, 1959), 'integer': True, 'genes_first': True, 'med_total': 8977.0, 'med_total_row': 277.0, 'idx0': ['AL669831.5', 'FAM41C', 'AL645608.3'], 'col0': ['AAACCCACACCAAAGG', 'AAACCCACAGAGATTA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate1': np.int64(1959)}
+  Barcode: {'Bar41': np.int64(371), 'Bar10': np.int64(283), 'Bar24': np.int64(211), 'Bar47': np.int64(137), 'Bar36': np.int64(119), 'Bar33': np.int64(83), 'Bar26': np.int64(77), 'Bar43': np.int64(69), 'Bar37': np.int64(67), 'Bar45': np.int64(63), 'Bar48': np.int64(56), 'Bar35': np.int64(51), 'Bar39': np.int64(50), 'Bar42': np.int64(49), 'Bar31': np.int64(42), 'Bar44': np.int64(41), 'Bar46': np.int64(38), 'Bar34': np.int64(32), 'Bar27': np.int64(30), 'Bar40': np.int64(28), 'Bar30': np.int64(20), 'Bar29': np.int64(15), 'Bar32': np.int64(13), 'Bar25': np.int64(11), 'Bar38': np.int64(3)}
+  Drug: {'Uninhibited_Untreated': np.int64(494), 'LY364947': np.int64(371), 'Necrostatin-5': np.int64(137), 'PD 173074': np.int64(119), 'Uninhibited_TGFB1': np.int64(88), 'Ruxolitinib': np.int64(83), 'Doramapimod': np.int64(77), 'Y-27632 2HCl': np.int64(69), 'Valproic Acid': np.int64(67), 'AG-370': np.int64(63), 'SB-431542': np.int64(51), 'CHIR99021': np.int64(50), 'ABT-869': np.int64(49), 'BIBF 1120': np.int64(42), 'SP 600125': np.int64(41), 'AG-1296': np.int64(38), 'Erlotinib': np.int64(30), 'Gefitinib': np.int64(28), 'Torin 1': np.int64(20), 'Phthalazinone Pyrazole': np.int64(15), 'CAY10657': np.int64(13), 'PKC 412': np.int64(11), 'PD 0325901': np.int64(3)}
+  Target: {'Uninhibited_Untreated': np.int64(494), 'TGFB1': np.int64(422), 'RIP1': np.int64(137), 'FGFR': np.int64(119), 'GSK3B': np.int64(117), 'PDGFR': np.int64(101), 'VEGFR': np.int64(91), 'Uninhibited_TGFB1': np.int64(88), 'JAK1-2': np.int64(83), 'MAPK': np.int64(77), 'ROCK': np.int64(69), 'EGFR': np.int64(58), 'JNK': np.int64(41), 'mTOR': np.int64(20), 'Aurora-A Kinase': np.int64(15), 'IKK2': np.int64(13), 'PKC': np.int64(11), 'MEK': np.int64(3)}
+  CellLine: {'A549': np.int64(1959)}
+  Treatment: {'TGFB1': np.int64(1465), 'Untreated': np.int64(494)}
+  Doublet: {'Singlet': np.int64(1959)}
+  Condition: {'Untreated_Control': np.int64(494), 'TGFB1_LY364947': np.int64(371), 'TGFB1_Necrostatin-5': np.int64(137), 'TGFB1_PD 173074': np.int64(119), 'TGFB1_Control': np.int64(88), 'TGFB1_Ruxolitinib': np.int64(83), 'TGFB1_Doramapimod': np.int64(77), 'TGFB1_Y-27632 2HCl': np.int64(69), 'TGFB1_Valproic Acid': np.int64(67), 'TGFB1_AG-370': np.int64(63), 'TGFB1_SB-431542': np.int64(51), 'TGFB1_CHIR99021': np.int64(50), 'TGFB1_ABT-869': np.int64(49), 'TGFB1_BIBF 1120': np.int64(42), 'TGFB1_SP 600125': np.int64(41), 'TGFB1_AG-1296': np.int64(38), 'TGFB1_Erlotinib': np.int64(30), 'TGFB1_Gefitinib': np.int64(28), 'TGFB1_Torin 1': np.int64(20), 'TGFB1_Phthalazinone Pyrazole': np.int64(15), 'TGFB1_CAY10657': np.int64(13), 'TGFB1_PKC 412': np.int64(11), 'TGFB1_PD 0325901': np.int64(3)}
+  DrugBroad: {'Inhibited': np.int64(1377), 'Uninhibited': np.int64(582)}
+  ConditionBroad: {'TGFB1_Inhibited': np.int64(1377), 'Untreated_Uninhibited': np.int64(494), 'TGFB1_Uninhibited': np.int64(88)}
+  Phase: {'S': np.int64(770), 'G2M': np.int64(613), 'G1': np.int64(576)}
+  RNA_snn_res.0.1: {'0': np.int64(1017), '1': np.int64(844), '2': np.int64(52), '4': np.int64(41), '3': np.int64(3), '5': np.int64(2)}
+  seurat_clusters: {'0': np.int64(1041), '1': np.int64(900), '2': np.int64(18)}
+  RNA_snn_res.0.25: {'0': np.int64(1041), '1': np.int64(900), '2': np.int64(18)}
+==========================================================================================
+A549_TGFB1_TimeCourse {'shape': (13239, 3568), 'integer': True, 'genes_first': True, 'med_total': 15456.0, 'med_total_row': 589.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAAGCAACACTTCGAA', 'Mix1_AACTCTTCACAGCCCA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(972), 'Mix4b': np.int64(889), 'Mix2': np.int64(739), 'Mix3a': np.int64(367), 'Mix3b': np.int64(322), 'Mix1': np.int64(279)}
+  Sample: {'A549_TGFB1_8h': np.int64(885), 'A549_TGFB1_1d': np.int64(788), 'A549_TGFB1_3d': np.int64(754), 'A549_TGFB1_0d': np.int64(577), 'A549_TGFB1_8h_rm': np.int64(238), 'A549_TGFB1_1d_rm': np.int64(155), 'A549_TGFB1_7d': np.int64(129), 'A549_TGFB1_3d_rm': np.int64(42)}
+  CellLine: {'A549': np.int64(3568)}
+  Treatment: {'TGFB1': np.int64(3568)}
+  Time: {'8h': np.int64(885), '1d': np.int64(788), '3d': np.int64(754), '0d': np.int64(577), '8h_rm': np.int64(238), '1d_rm': np.int64(155), '7d': np.int64(129), '3d_rm': np.int64(42)}
+  Doublet: {'Singlet': np.int64(3568)}
+  Phase: {'G1': np.int64(1635), 'S': np.int64(1439), 'G2M': np.int64(494)}
+  Mix: {'Mix4a': np.int64(972), 'Mix4b': np.int64(889), 'Mix2': np.int64(739), 'Mix3a': np.int64(367), 'Mix3b': np.int64(322), 'Mix1': np.int64(279)}
+  SCT_snn_res.0.8: {'9': np.int64(2054), '1': np.int64(493), '2': np.int64(351), '3': np.int64(324), '5': np.int64(210), '6': np.int64(120), '18': np.int64(10), '16': np.int64(4), '20': np.int64(1), '13': np.int64(1)}
+  SCT_snn_res.0.1: {'0': np.int64(3553), '5': np.int64(10), '2': np.int64(4), '4': np.int64(1)}
+  RNA_snn_res.0.1: {'0': np.int64(3558), '5': np.int64(10)}
+  seurat_clusters: {'0': np.int64(1133), '1': np.int64(952), '2': np.int64(807), '3': np.int64(676)}
+  RNA_snn_res.0.05: {'0': np.int64(3568)}
+  Cluster: {'0': np.int64(3568)}
+  RNA_snn_res.0.5: {'0': np.int64(1133), '1': np.int64(952), '2': np.int64(807), '3': np.int64(676)}
+==========================================================================================
+A549_TNF_KinaseScreen {'shape': (12926, 3112), 'integer': True, 'genes_first': True, 'med_total': 10163.5, 'med_total_row': 481.0, 'idx0': ['AL669831.5', 'FAM41C', 'AL645608.3'], 'col0': ['AAACCCAAGACGACGT', 'AAACCCAAGATACATG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate1': np.int64(3112)}
+  Barcode: {'Bar83': np.int64(401), 'Bar81': np.int64(343), 'Bar10': np.int64(283), 'Bar82': np.int64(268), 'Bar91': np.int64(219), 'Bar24': np.int64(211), 'Bar89': np.int64(207), 'Bar95': np.int64(181), 'Bar85': np.int64(173), 'Bar87': np.int64(157), 'Bar92': np.int64(140), 'Bar90': np.int64(115), 'Bar88': np.int64(110), 'Bar94': np.int64(99), 'Bar93': np.int64(85), 'Bar96': np.int64(48), 'Bar84': np.int64(45), 'Bar74': np.int64(20), 'Bar86': np.int64(7)}
+  Drug: {'Uninhibited_Untreated': np.int64(494), 'SB-431542': np.int64(401), 'Ruxolitinib': np.int64(343), 'Uninhibited_TNF': np.int64(316), 'Y-27632 2HCl': np.int64(219), 'LY364947': np.int64(207), 'Necrostatin-5': np.int64(181), 'Valproic Acid': np.int64(173), 'CHIR99021': np.int64(157), 'SP 600125': np.int64(140), 'ABT-869': np.int64(115), 'Gefitinib': np.int64(110), 'AG-1296': np.int64(99), 'AG-370': np.int64(85), 'PD 173074': np.int64(45), 'Doramapimod': np.int64(20), 'PD 0325901': np.int64(7)}
+  Target: {'TGFB1': np.int64(608), 'Uninhibited_Untreated': np.int64(494), 'JAK1-2': np.int64(343), 'GSK3B': np.int64(330), 'Uninhibited_TNF': np.int64(316), 'ROCK': np.int64(219), 'PDGFR': np.int64(184), 'RIP1': np.int64(181), 'JNK': np.int64(140), 'VEGFR': np.int64(115), 'EGFR': np.int64(110), 'FGFR': np.int64(45), 'MAPK': np.int64(20), 'MEK': np.int64(7)}
+  CellLine: {'A549': np.int64(3112)}
+  Treatment: {'TNF': np.int64(2618), 'Untreated': np.int64(494)}
+  Doublet: {'Singlet': np.int64(3112)}
+  Condition: {'Untreated_Control': np.int64(494), 'TNF_SB-431542': np.int64(401), 'TNF_Ruxolitinib': np.int64(343), 'TNF_Control': np.int64(316), 'TNF_Y-27632 2HCl': np.int64(219), 'TNF_LY364947': np.int64(207), 'TNF_Necrostatin-5': np.int64(181), 'TNF_Valproic Acid': np.int64(173), 'TNF_CHIR99021': np.int64(157), 'TNF_SP 600125': np.int64(140), 'TNF_ABT-869': np.int64(115), 'TNF_Gefitinib': np.int64(110), 'TNF_AG-1296': np.int64(99), 'TNF_AG-370': np.int64(85), 'TNF_PD 173074': np.int64(45), 'TNF_Doramapimod': np.int64(20), 'TNF_PD 0325901': np.int64(7)}
+  DrugBroad: {'Inhibited': np.int64(2302), 'Uninhibited': np.int64(810)}
+  ConditionBroad: {'TNF_Inhibited': np.int64(2302), 'Untreated_Uninhibited': np.int64(494), 'TNF_Uninhibited': np.int64(316)}
+  Phase: {'S': np.int64(1269), 'G2M': np.int64(1047), 'G1': np.int64(796)}
+  RNA_snn_res.0.1: {'0': np.int64(2914), '3': np.int64(117), '2': np.int64(68), '5': np.int64(7), '1': np.int64(4), '4': np.int64(2)}
+  seurat_clusters: {'0': np.int64(2107), '1': np.int64(870), '2': np.int64(135)}
+  RNA_snn_res.0.25: {'0': np.int64(2107), '1': np.int64(870), '2': np.int64(135)}
+==========================================================================================
+A549_TNF_TimeCourse {'shape': (13143, 12911), 'integer': True, 'genes_first': True, 'med_total': 16244.0, 'med_total_row': 2177.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAACCTGTCATGCTCC', 'Mix1_AAACGGGAGTGTCCCG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(2687), 'Mix4b': np.int64(2604), 'Mix2': np.int64(2249), 'Mix3a': np.int64(2092), 'Mix3b': np.int64(1877), 'Mix1': np.int64(1402)}
+  Sample: {'A549_TNF_1d': np.int64(1955), 'A549_TNF_3d': np.int64(1912), 'A549_TNF_7d': np.int64(1669), 'A549_TNF_8h': np.int64(1659), 'A549_TNF_1d_rm': np.int64(1544), 'A549_TNF_3d_rm': np.int64(1501), 'A549_TNF_8h_rm': np.int64(1404), 'A549_TNF_0d': np.int64(1267)}
+  CellLine: {'A549': np.int64(12911)}
+  Treatment: {'TNF': np.int64(12911)}
+  Time: {'1d': np.int64(1955), '3d': np.int64(1912), '7d': np.int64(1669), '8h': np.int64(1659), '1d_rm': np.int64(1544), '3d_rm': np.int64(1501), '8h_rm': np.int64(1404), '0d': np.int64(1267)}
+  Doublet: {'Singlet': np.int64(12911)}
+  Phase: {'G1': np.int64(5551), 'S': np.int64(5507), 'G2M': np.int64(1853)}
+  Mix: {'Mix4a': np.int64(2687), 'Mix4b': np.int64(2604), 'Mix2': np.int64(2249), 'Mix3a': np.int64(2092), 'Mix3b': np.int64(1877), 'Mix1': np.int64(1402)}
+  SCT_snn_res.0.8: {'6': np.int64(3556), '1': np.int64(3252), '3': np.int64(2267), '5': np.int64(2089), '2': np.int64(1345), '9': np.int64(350), '18': np.int64(40), '16': np.int64(6), '15': np.int64(3), '13': np.int64(2), '17': np.int64(1)}
+  SCT_snn_res.0.1: {'0': np.int64(12864), '5': np.int64(37), '2': np.int64(4), '1': np.int64(3), '4': np.int64(2), '3': np.int64(1)}
+  RNA_snn_res.0.1: {'0': np.int64(12880), '5': np.int64(31)}
+  seurat_clusters: {'0': np.int64(3460), '1': np.int64(3172), '2': np.int64(2788), '3': np.int64(1172), '4': np.int64(852), '5': np.int64(844), '6': np.int64(623)}
+  RNA_snn_res.0.05: {'0': np.int64(12911)}
+  Cluster: {'0': np.int64(12911)}
+  RNA_snn_res.0.5: {'0': np.int64(3460), '1': np.int64(3172), '2': np.int64(2788), '3': np.int64(1172), '4': np.int64(852), '5': np.int64(844), '6': np.int64(623)}
+==========================================================================================
+A549_Untreated_KinaseScreen {'shape': (12926, 4501), 'integer': True, 'genes_first': True, 'med_total': 9849.0, 'med_total_row': 663.0, 'idx0': ['AL669831.5', 'FAM41C', 'AL645608.3'], 'col0': ['AAACCCAAGGAACTAT', 'AAACCCAGTTGGGATG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate1': np.int64(4501)}
+  Barcode: {'Bar2': np.int64(375), 'Bar13': np.int64(373), 'Bar9': np.int64(335), 'Bar21': np.int64(313), 'Bar17': np.int64(310), 'Bar10': np.int64(283), 'Bar23': np.int64(270), 'Bar3': np.int64(257), 'Bar15': np.int64(232), 'Bar11': np.int64(229), 'Bar19': np.int64(228), 'Bar24': np.int64(211), 'Bar16': np.int64(201), 'Bar20': np.int64(176), 'Bar18': np.int64(167), 'Bar12': np.int64(157), 'Bar22': np.int64(147), 'Bar5': np.int64(109), 'Bar7': np.int64(69), 'Bar8': np.int64(14), 'Bar4': np.int64(13), 'Bar1': np.int64(12), 'Bar6': np.int64(11), 'Bar14': np.int64(9)}
+  Drug: {'Uninhibited_Untreated': np.int64(494), 'Doramapimod': np.int64(375), 'Valproic Acid': np.int64(373), 'Ruxolitinib': np.int64(335), 'AG-370': np.int64(313), 'LY364947': np.int64(310), 'Necrostatin-5': np.int64(270), 'Erlotinib': np.int64(257), 'CHIR99021': np.int64(232), 'SB-431542': np.int64(229), 'Y-27632 2HCl': np.int64(228), 'Gefitinib': np.int64(201), 'SP 600125': np.int64(176), 'ABT-869': np.int64(167), 'PD 173074': np.int64(157), 'AG-1296': np.int64(147), 'Phthalazinone Pyrazole': np.int64(109), 'BIBF 1120': np.int64(69), 'CAY10657': np.int64(14), 'NVP-BEZ235': np.int64(13), 'PKC 412': np.int64(12), 'Torin 1': np.int64(11), 'PD 0325901': np.int64(9)}
+  Target: {'GSK3B': np.int64(605), 'TGFB1': np.int64(539), 'Uninhibited_Untreated': np.int64(494), 'PDGFR': np.int64(460), 'EGFR': np.int64(458), 'MAPK': np.int64(375), 'JAK1-2': np.int64(335), 'RIP1': np.int64(270), 'VEGFR': np.int64(236), 'ROCK': np.int64(228), 'JNK': np.int64(176), 'FGFR': np.int64(157), 'Aurora-A Kinase': np.int64(109), 'IKK2': np.int64(14), 'PI3K': np.int64(13), 'PKC': np.int64(12), 'mTOR': np.int64(11), 'MEK': np.int64(9)}
+  CellLine: {'A549': np.int64(4501)}
+  Treatment: {'Untreated': np.int64(4501)}
+  Doublet: {'Singlet': np.int64(4501)}
+  Condition: {'Untreated_Control': np.int64(494), 'Untreated_Doramapimod': np.int64(375), 'Untreated_Valproic Acid': np.int64(373), 'Untreated_Ruxolitinib': np.int64(335), 'Untreated_AG-370': np.int64(313), 'Untreated_LY364947': np.int64(310), 'Untreated_Necrostatin-5': np.int64(270), 'Untreated_Erlotinib': np.int64(257), 'Untreated_CHIR99021': np.int64(232), 'Untreated_SB-431542': np.int64(229), 'Untreated_Y-27632 2HCl': np.int64(228), 'Untreated_Gefitinib': np.int64(201), 'Untreated_SP 600125': np.int64(176), 'Untreated_ABT-869': np.int64(167), 'Untreated_PD 173074': np.int64(157), 'Untreated_AG-1296': np.int64(147), 'Untreated_Phthalazinone Pyrazole': np.int64(109), 'Untreated_BIBF 1120': np.int64(69), 'Untreated_CAY10657': np.int64(14), 'Untreated_NVP-BEZ235': np.int64(13), 'Untreated_PKC 412': np.int64(12), 'Untreated_Torin 1': np.int64(11), 'Untreated_PD 0325901': np.int64(9)}
+  DrugBroad: {'Inhibited': np.int64(4007), 'Uninhibited': np.int64(494)}
+  ConditionBroad: {'Untreated_Inhibited': np.int64(4007), 'Untreated_Uninhibited': np.int64(494)}
+  Phase: {'S': np.int64(1835), 'G2M': np.int64(1466), 'G1': np.int64(1200)}
+  RNA_snn_res.0.1: {'0': np.int64(4041), '3': np.int64(314), '2': np.int64(107), '4': np.int64(25), '1': np.int64(9), '5': np.int64(5)}
+  seurat_clusters: {'0': np.int64(2595), '1': np.int64(1499), '2': np.int64(319), '3': np.int64(88)}
+  RNA_snn_res.0.25: {'0': np.int64(2595), '1': np.int64(1499), '2': np.int64(319), '3': np.int64(88)}
+==========================================================================================
+DU145_EGF_KinaseScreen {'shape': (13018, 4867), 'integer': True, 'genes_first': True, 'med_total': 7868.0, 'med_total_row': 761.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAACCCACAAAGAACT', 'AAACCCACAGGTCCCA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate2': np.int64(4867)}
+  Barcode: {'Bar36': np.int64(641), 'Bar34': np.int64(523), 'Bar35': np.int64(406), 'Bar47': np.int64(317), 'Bar28': np.int64(293), 'Bar31': np.int64(267), 'Bar44': np.int64(210), 'Bar27': np.int64(206), 'Bar42': np.int64(202), 'Bar30': np.int64(200), 'Bar73': np.int64(194), 'Bar32': np.int64(175), 'Bar26': np.int64(172), 'Bar40': np.int64(159), 'Bar46': np.int64(154), 'Bar87': np.int64(150), 'Bar39': np.int64(140), 'Bar33': np.int64(132), 'Bar37': np.int64(91), 'Bar29': np.int64(79), 'Bar38': np.int64(66), 'Bar45': np.int64(40), 'Bar43': np.int64(32), 'Bar48': np.int64(18)}
+  Drug: {'Valproic Acid': np.int64(641), 'CHIR99021': np.int64(523), 'PD 0325901': np.int64(406), 'Uninhibited_Untreated': np.int64(344), 'Doramapimod': np.int64(317), 'AG-370': np.int64(293), 'ABT-869': np.int64(267), 'Phthalazinone Pyrazole': np.int64(210), 'AG-1296': np.int64(206), 'BIBF 1120': np.int64(202), 'Y-27632 2HCl': np.int64(200), 'LY364947': np.int64(175), 'Necrostatin-5': np.int64(172), 'Ruxolitinib': np.int64(159), 'Erlotinib': np.int64(154), 'Uninhibited_EGF': np.int64(140), 'Gefitinib': np.int64(132), 'PD 173074': np.int64(91), 'SP 600125': np.int64(79), 'SB-431542': np.int64(66), 'NVP-BEZ235': np.int64(40), 'Torin 1': np.int64(32), 'PKC 412': np.int64(18)}
+  Target: {'GSK3B': np.int64(1164), 'PDGFR': np.int64(499), 'VEGFR': np.int64(469), 'MEK': np.int64(406), 'Uninhibited_Untreated': np.int64(344), 'MAPK': np.int64(317), 'EGFR': np.int64(286), 'TGFB1': np.int64(241), 'Aurora-A Kinase': np.int64(210), 'ROCK': np.int64(200), 'RIP1': np.int64(172), 'JAK1-2': np.int64(159), 'Uninhibited_EGF': np.int64(140), 'FGFR': np.int64(91), 'JNK': np.int64(79), 'PI3K': np.int64(40), 'mTOR': np.int64(32), 'PKC': np.int64(18)}
+  CellLine: {'DU145': np.int64(4867)}
+  Treatment: {'EGF': np.int64(4523), 'Untreated': np.int64(344)}
+  Doublet: {'Singlet': np.int64(4867)}
+  Condition: {'EGF_Valproic Acid': np.int64(641), 'EGF_CHIR99021': np.int64(523), 'EGF_PD 0325901': np.int64(406), 'Untreated_Control': np.int64(344), 'EGF_Doramapimod': np.int64(317), 'EGF_AG-370': np.int64(293), 'EGF_ABT-869': np.int64(267), 'EGF_Phthalazinone Pyrazole': np.int64(210), 'EGF_AG-1296': np.int64(206), 'EGF_BIBF 1120': np.int64(202), 'EGF_Y-27632 2HCl': np.int64(200), 'EGF_LY364947': np.int64(175), 'EGF_Necrostatin-5': np.int64(172), 'EGF_Ruxolitinib': np.int64(159), 'EGF_Erlotinib': np.int64(154), 'EGF_Control': np.int64(140), 'EGF_Gefitinib': np.int64(132), 'EGF_PD 173074': np.int64(91), 'EGF_SP 600125': np.int64(79), 'EGF_SB-431542': np.int64(66), 'EGF_NVP-BEZ235': np.int64(40), 'EGF_Torin 1': np.int64(32), 'EGF_PKC 412': np.int64(18)}
+  DrugBroad: {'Inhibited': np.int64(4383), 'Uninhibited': np.int64(484)}
+  ConditionBroad: {'EGF_Inhibited': np.int64(4383), 'Untreated_Uninhibited': np.int64(344), 'EGF_Uninhibited': np.int64(140)}
+  Phase: {'S': np.int64(1877), 'G2M': np.int64(1578), 'G1': np.int64(1412)}
+  RNA_snn_res.0.1: {'0': np.int64(4267), '2': np.int64(367), '4': np.int64(104), '3': np.int64(94), '1': np.int64(35)}
+  seurat_clusters: {'0': np.int64(4125), '1': np.int64(441), '2': np.int64(140), '3': np.int64(92), '4': np.int64(69)}
+  RNA_snn_res.0.25: {'0': np.int64(4125), '1': np.int64(441), '2': np.int64(140), '3': np.int64(92), '4': np.int64(69)}
+==========================================================================================
+DU145_EGF_TimeCourse {'shape': (13811, 4663), 'integer': True, 'genes_first': True, 'med_total': 18666.0, 'med_total_row': 921.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAAGATGCACTATCTT', 'Mix1_AAAGCAAAGCCAGTAG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(1044), 'Mix4b': np.int64(1014), 'Mix3a': np.int64(947), 'Mix3b': np.int64(858), 'Mix1': np.int64(405), 'Mix2': np.int64(395)}
+  Sample: {'DU145_EGF_1d_rm': np.int64(776), 'DU145_EGF_7d': np.int64(748), 'DU145_EGF_3d': np.int64(694), 'DU145_EGF_8h_rm': np.int64(577), 'DU145_EGF_1d': np.int64(548), 'DU145_EGF_3d_rm': np.int64(506), 'DU145_EGF_8h': np.int64(471), 'DU145_EGF_0d': np.int64(343)}
+  CellLine: {'DU145': np.int64(4663)}
+  Treatment: {'EGF': np.int64(4663)}
+  Time: {'1d_rm': np.int64(776), '7d': np.int64(748), '3d': np.int64(694), '8h_rm': np.int64(577), '1d': np.int64(548), '3d_rm': np.int64(506), '8h': np.int64(471), '0d': np.int64(343)}
+  Doublet: {'Singlet': np.int64(4663)}
+  Phase: {'G1': np.int64(3090), 'S': np.int64(881), 'G2M': np.int64(692)}
+  Mix: {'Mix4a': np.int64(1044), 'Mix4b': np.int64(1014), 'Mix3a': np.int64(947), 'Mix3b': np.int64(858), 'Mix1': np.int64(405), 'Mix2': np.int64(395)}
+  SCT_snn_res.0.8: {'0': np.int64(3649), '14': np.int64(728), '10': np.int64(149), '19': np.int64(124), '15': np.int64(9), '17': np.int64(2), '16': np.int64(1), '13': np.int64(1)}
+  SCT_snn_res.0.1: {'1': np.int64(4659), '3': np.int64(2), '2': np.int64(1), '4': np.int64(1)}
+  RNA_snn_res.0.1: {'1': np.int64(4663)}
+  seurat_clusters: {'0': np.int64(1751), '1': np.int64(1461), '2': np.int64(793), '3': np.int64(650), '4': np.int64(8)}
+  RNA_snn_res.0.05: {'1': np.int64(4663)}
+  Cluster: {'1': np.int64(4663)}
+  RNA_snn_res.0.5: {'0': np.int64(1751), '1': np.int64(1461), '2': np.int64(793), '3': np.int64(650), '4': np.int64(8)}
+==========================================================================================
+DU145_TGFB1_KinaseScreen {'shape': (13018, 4184), 'integer': True, 'genes_first': True, 'med_total': 7216.0, 'med_total_row': 640.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAAGGATAGAGCTGCA', 'AAAGGATAGAGTGAAG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate2': np.int64(4184)}
+  Barcode: {'Bar66': np.int64(430), 'Bar56': np.int64(308), 'Bar49': np.int64(267), 'Bar51': np.int64(231), 'Bar52': np.int64(225), 'Bar68': np.int64(221), 'Bar62': np.int64(209), 'Bar71': np.int64(195), 'Bar73': np.int64(194), 'Bar50': np.int64(179), 'Bar54': np.int64(173), 'Bar59': np.int64(173), 'Bar64': np.int64(172), 'Bar60': np.int64(156), 'Bar87': np.int64(150), 'Bar55': np.int64(139), 'Bar57': np.int64(133), 'Bar53': np.int64(118), 'Bar61': np.int64(113), 'Bar58': np.int64(105), 'Bar70': np.int64(102), 'Bar67': np.int64(60), 'Bar69': np.int64(50), 'Bar63': np.int64(37), 'Bar72': np.int64(31), 'Bar65': np.int64(13)}
+  Drug: {'BIBF 1120': np.int64(430), 'Uninhibited_Untreated': np.int64(344), 'LY364947': np.int64(308), 'Uninhibited_TGFB1': np.int64(304), 'AG-1296': np.int64(231), 'AG-370': np.int64(225), 'Phthalazinone Pyrazole': np.int64(221), 'SB-431542': np.int64(209), 'Doramapimod': np.int64(195), 'Necrostatin-5': np.int64(179), 'PD 0325901': np.int64(173), 'Y-27632 2HCl': np.int64(173), 'Ruxolitinib': np.int64(172), 'Valproic Acid': np.int64(156), 'ABT-869': np.int64(139), 'Gefitinib': np.int64(133), 'SP 600125': np.int64(118), 'PD 173074': np.int64(113), 'CHIR99021': np.int64(105), 'Erlotinib': np.int64(102), 'Torin 1': np.int64(60), 'NVP-BEZ235': np.int64(50), 'PKC 412': np.int64(31), 'CAY10657': np.int64(13)}
+  Target: {'VEGFR': np.int64(569), 'TGFB1': np.int64(517), 'PDGFR': np.int64(456), 'Uninhibited_Untreated': np.int64(344), 'Uninhibited_TGFB1': np.int64(304), 'GSK3B': np.int64(261), 'EGFR': np.int64(235), 'Aurora-A Kinase': np.int64(221), 'MAPK': np.int64(195), 'RIP1': np.int64(179), 'MEK': np.int64(173), 'ROCK': np.int64(173), 'JAK1-2': np.int64(172), 'JNK': np.int64(118), 'FGFR': np.int64(113), 'mTOR': np.int64(60), 'PI3K': np.int64(50), 'PKC': np.int64(31), 'IKK2': np.int64(13)}
+  CellLine: {'DU145': np.int64(4184)}
+  Treatment: {'TGFB1': np.int64(3840), 'Untreated': np.int64(344)}
+  Doublet: {'Singlet': np.int64(4184)}
+  Condition: {'TGFB1_BIBF 1120': np.int64(430), 'Untreated_Control': np.int64(344), 'TGFB1_LY364947': np.int64(308), 'TGFB1_Control': np.int64(304), 'TGFB1_AG-1296': np.int64(231), 'TGFB1_AG-370': np.int64(225), 'TGFB1_Phthalazinone Pyrazole': np.int64(221), 'TGFB1_SB-431542': np.int64(209), 'TGFB1_Doramapimod': np.int64(195), 'TGFB1_Necrostatin-5': np.int64(179), 'TGFB1_PD 0325901': np.int64(173), 'TGFB1_Y-27632 2HCl': np.int64(173), 'TGFB1_Ruxolitinib': np.int64(172), 'TGFB1_Valproic Acid': np.int64(156), 'TGFB1_ABT-869': np.int64(139), 'TGFB1_Gefitinib': np.int64(133), 'TGFB1_SP 600125': np.int64(118), 'TGFB1_PD 173074': np.int64(113), 'TGFB1_CHIR99021': np.int64(105), 'TGFB1_Erlotinib': np.int64(102), 'TGFB1_Torin 1': np.int64(60), 'TGFB1_NVP-BEZ235': np.int64(50), 'TGFB1_PKC 412': np.int64(31), 'TGFB1_CAY10657': np.int64(13)}
+  DrugBroad: {'Inhibited': np.int64(3536), 'Uninhibited': np.int64(648)}
+  ConditionBroad: {'TGFB1_Inhibited': np.int64(3536), 'Untreated_Uninhibited': np.int64(344), 'TGFB1_Uninhibited': np.int64(304)}
+  Phase: {'G1': np.int64(1495), 'S': np.int64(1358), 'G2M': np.int64(1331)}
+  RNA_snn_res.0.1: {'1': np.int64(2838), '0': np.int64(1064), '3': np.int64(139), '4': np.int64(106), '2': np.int64(37)}
+  seurat_clusters: {'0': np.int64(2709), '1': np.int64(1164), '2': np.int64(216), '3': np.int64(95)}
+  RNA_snn_res.0.25: {'0': np.int64(2709), '1': np.int64(1164), '2': np.int64(216), '3': np.int64(95)}
+==========================================================================================
+DU145_TGFB1_TimeCourse {'shape': (14018, 2853), 'integer': True, 'genes_first': True, 'med_total': 18922.0, 'med_total_row': 590.5, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAATGCCGTCCAGTGC', 'Mix1_AAGCCGCTCTGAGTGT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(567), 'Mix3a': np.int64(526), 'Mix4b': np.int64(518), 'Mix3b': np.int64(510), 'Mix2': np.int64(416), 'Mix1': np.int64(316)}
+  Sample: {'DU145_TGFB1_1d': np.int64(538), 'DU145_TGFB1_8h': np.int64(464), 'DU145_TGFB1_3d': np.int64(426), 'DU145_TGFB1_1d_rm': np.int64(395), 'DU145_TGFB1_7d': np.int64(335), 'DU145_TGFB1_8h_rm': np.int64(286), 'DU145_TGFB1_0d': np.int64(249), 'DU145_TGFB1_3d_rm': np.int64(160)}
+  CellLine: {'DU145': np.int64(2853)}
+  Treatment: {'TGFB1': np.int64(2853)}
+  Time: {'1d': np.int64(538), '8h': np.int64(464), '3d': np.int64(426), '1d_rm': np.int64(395), '7d': np.int64(335), '8h_rm': np.int64(286), '0d': np.int64(249), '3d_rm': np.int64(160)}
+  Doublet: {'Singlet': np.int64(2853)}
+  Phase: {'G1': np.int64(1686), 'G2M': np.int64(771), 'S': np.int64(396)}
+  Mix: {'Mix4a': np.int64(567), 'Mix3a': np.int64(526), 'Mix4b': np.int64(518), 'Mix3b': np.int64(510), 'Mix2': np.int64(416), 'Mix1': np.int64(316)}
+  SCT_snn_res.0.8: {'10': np.int64(1947), '0': np.int64(728), '14': np.int64(131), '19': np.int64(43), '15': np.int64(3), '16': np.int64(1)}
+  SCT_snn_res.0.1: {'1': np.int64(2852), '2': np.int64(1)}
+  RNA_snn_res.0.1: {'1': np.int64(2853)}
+  seurat_clusters: {'0': np.int64(770), '1': np.int64(690), '2': np.int64(641), '3': np.int64(481), '4': np.int64(271)}
+  RNA_snn_res.0.05: {'1': np.int64(2853)}
+  Cluster: {'1': np.int64(2853)}
+  RNA_snn_res.0.5: {'0': np.int64(770), '1': np.int64(690), '2': np.int64(641), '3': np.int64(481), '4': np.int64(271)}
+==========================================================================================
+DU145_TNF_KinaseScreen {'shape': (13018, 3170), 'integer': True, 'genes_first': True, 'med_total': 8129.5, 'med_total_row': 517.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAACCCACACCGAATT', 'AAACCCACATCTGGGC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate2': np.int64(3170)}
+  Barcode: {'Bar15': np.int64(265), 'Bar23': np.int64(228), 'Bar73': np.int64(194), 'Bar2': np.int64(186), 'Bar8': np.int64(185), 'Bar6': np.int64(165), 'Bar18': np.int64(156), 'Bar87': np.int64(150), 'Bar11': np.int64(143), 'Bar16': np.int64(126), 'Bar3': np.int64(122), 'Bar20': np.int64(120), 'Bar4': np.int64(115), 'Bar12': np.int64(115), 'Bar10': np.int64(113), 'Bar13': np.int64(113), 'Bar5': np.int64(111), 'Bar7': np.int64(101), 'Bar1': np.int64(99), 'Bar22': np.int64(92), 'Bar14': np.int64(92), 'Bar9': np.int64(70), 'Bar19': np.int64(70), 'Bar21': np.int64(21), 'Bar17': np.int64(10), 'Bar24': np.int64(8)}
+  Drug: {'Uninhibited_TNF': np.int64(364), 'Uninhibited_Untreated': np.int64(344), 'Doramapimod': np.int64(228), 'Necrostatin-5': np.int64(186), 'LY364947': np.int64(185), 'Y-27632 2HCl': np.int64(165), 'BIBF 1120': np.int64(156), 'PD 0325901': np.int64(143), 'Ruxolitinib': np.int64(126), 'AG-1296': np.int64(122), 'Phthalazinone Pyrazole': np.int64(120), 'AG-370': np.int64(115), 'Valproic Acid': np.int64(115), 'PD 173074': np.int64(113), 'CHIR99021': np.int64(113), 'SP 600125': np.int64(111), 'ABT-869': np.int64(101), 'SB-431542': np.int64(92), 'Erlotinib': np.int64(92), 'Gefitinib': np.int64(70), 'Torin 1': np.int64(70), 'NVP-BEZ235': np.int64(21), 'CAY10657': np.int64(10), 'PKC 412': np.int64(8)}
+  Target: {'Uninhibited_TNF': np.int64(364), 'Uninhibited_Untreated': np.int64(344), 'TGFB1': np.int64(277), 'VEGFR': np.int64(257), 'PDGFR': np.int64(237), 'GSK3B': np.int64(228), 'MAPK': np.int64(228), 'RIP1': np.int64(186), 'ROCK': np.int64(165), 'EGFR': np.int64(162), 'MEK': np.int64(143), 'JAK1-2': np.int64(126), 'Aurora-A Kinase': np.int64(120), 'FGFR': np.int64(113), 'JNK': np.int64(111), 'mTOR': np.int64(70), 'PI3K': np.int64(21), 'IKK2': np.int64(10), 'PKC': np.int64(8)}
+  CellLine: {'DU145': np.int64(3170)}
+  Treatment: {'TNF': np.int64(2826), 'Untreated': np.int64(344)}
+  Doublet: {'Singlet': np.int64(3170)}
+  Condition: {'TNF_Control': np.int64(364), 'Untreated_Control': np.int64(344), 'TNF_Doramapimod': np.int64(228), 'TNF_Necrostatin-5': np.int64(186), 'TNF_LY364947': np.int64(185), 'TNF_Y-27632 2HCl': np.int64(165), 'TNF_BIBF 1120': np.int64(156), 'TNF_PD 0325901': np.int64(143), 'TNF_Ruxolitinib': np.int64(126), 'TNF_AG-1296': np.int64(122), 'TNF_Phthalazinone Pyrazole': np.int64(120), 'TNF_AG-370': np.int64(115), 'TNF_Valproic Acid': np.int64(115), 'TNF_PD 173074': np.int64(113), 'TNF_CHIR99021': np.int64(113), 'TNF_SP 600125': np.int64(111), 'TNF_ABT-869': np.int64(101), 'TNF_SB-431542': np.int64(92), 'TNF_Erlotinib': np.int64(92), 'TNF_Gefitinib': np.int64(70), 'TNF_Torin 1': np.int64(70), 'TNF_NVP-BEZ235': np.int64(21), 'TNF_CAY10657': np.int64(10), 'TNF_PKC 412': np.int64(8)}
+  DrugBroad: {'Inhibited': np.int64(2462), 'Uninhibited': np.int64(708)}
+  ConditionBroad: {'TNF_Inhibited': np.int64(2462), 'TNF_Uninhibited': np.int64(364), 'Untreated_Uninhibited': np.int64(344)}
+  Phase: {'S': np.int64(1111), 'G2M': np.int64(1072), 'G1': np.int64(987)}
+  RNA_snn_res.0.1: {'0': np.int64(2766), '2': np.int64(206), '3': np.int64(104), '4': np.int64(80), '1': np.int64(14)}
+  seurat_clusters: {'0': np.int64(2742), '1': np.int64(184), '2': np.int64(86), '3': np.int64(84), '4': np.int64(74)}
+  RNA_snn_res.0.25: {'0': np.int64(2742), '1': np.int64(184), '2': np.int64(86), '3': np.int64(84), '4': np.int64(74)}
+==========================================================================================
+DU145_TNF_TimeCourse {'shape': (13855, 4172), 'integer': True, 'genes_first': True, 'med_total': 18925.0, 'med_total_row': 835.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAATGCCTCAACACAC', 'Mix1_AACCATGAGAGTGAGA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4b': np.int64(866), 'Mix4a': np.int64(848), 'Mix3a': np.int64(834), 'Mix3b': np.int64(766), 'Mix1': np.int64(493), 'Mix2': np.int64(365)}
+  Sample: {'DU145_TNF_7d': np.int64(708), 'DU145_TNF_3d': np.int64(645), 'DU145_TNF_1d': np.int64(634), 'DU145_TNF_1d_rm': np.int64(486), 'DU145_TNF_0d': np.int64(464), 'DU145_TNF_8h': np.int64(427), 'DU145_TNF_8h_rm': np.int64(408), 'DU145_TNF_3d_rm': np.int64(400)}
+  CellLine: {'DU145': np.int64(4172)}
+  Treatment: {'TNF': np.int64(4172)}
+  Time: {'7d': np.int64(708), '3d': np.int64(645), '1d': np.int64(634), '1d_rm': np.int64(486), '0d': np.int64(464), '8h': np.int64(427), '8h_rm': np.int64(408), '3d_rm': np.int64(400)}
+  Doublet: {'Singlet': np.int64(4172)}
+  Phase: {'S': np.int64(1862), 'G1': np.int64(1641), 'G2M': np.int64(669)}
+  Mix: {'Mix4b': np.int64(866), 'Mix4a': np.int64(848), 'Mix3a': np.int64(834), 'Mix3b': np.int64(766), 'Mix1': np.int64(493), 'Mix2': np.int64(365)}
+  SCT_snn_res.0.8: {'0': np.int64(3337), '14': np.int64(501), '19': np.int64(171), '10': np.int64(160), '15': np.int64(2), '17': np.int64(1)}
+  SCT_snn_res.0.1: {'1': np.int64(4171), '3': np.int64(1)}
+  RNA_snn_res.0.1: {'1': np.int64(4172)}
+  seurat_clusters: {'0': np.int64(1390), '1': np.int64(1239), '2': np.int64(752), '3': np.int64(487), '4': np.int64(304)}
+  RNA_snn_res.0.05: {'1': np.int64(4172)}
+  Cluster: {'1': np.int64(4172)}
+  RNA_snn_res.0.5: {'0': np.int64(1390), '1': np.int64(1239), '2': np.int64(752), '3': np.int64(487), '4': np.int64(304)}
+==========================================================================================
+DU145_Untreated_KinaseScreen {'shape': (13018, 4945), 'integer': True, 'genes_first': True, 'med_total': 7821.0, 'med_total_row': 776.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAACCCAAGGAACTAT', 'AAACCCACACGAGAAC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate2': np.int64(4945)}
+  Barcode: {'Bar86': np.int64(968), 'Bar84': np.int64(494), 'Bar76': np.int64(354), 'Bar82': np.int64(340), 'Bar83': np.int64(287), 'Bar75': np.int64(246), 'Bar80': np.int64(244), 'Bar95': np.int64(241), 'Bar74': np.int64(194), 'Bar73': np.int64(194), 'Bar78': np.int64(165), 'Bar77': np.int64(158), 'Bar87': np.int64(150), 'Bar79': np.int64(141), 'Bar92': np.int64(126), 'Bar88': np.int64(117), 'Bar94': np.int64(108), 'Bar81': np.int64(99), 'Bar90': np.int64(96), 'Bar91': np.int64(71), 'Bar93': np.int64(60), 'Bar85': np.int64(54), 'Bar96': np.int64(27), 'Bar89': np.int64(11)}
+  Drug: {'SB-431542': np.int64(968), 'Valproic Acid': np.int64(494), 'AG-370': np.int64(354), 'Uninhibited_Untreated': np.int64(344), 'CHIR99021': np.int64(340), 'PD 0325901': np.int64(287), 'AG-1296': np.int64(246), 'LY364947': np.int64(244), 'Doramapimod': np.int64(241), 'Necrostatin-5': np.int64(194), 'Y-27632 2HCl': np.int64(165), 'SP 600125': np.int64(158), 'ABT-869': np.int64(141), 'Phthalazinone Pyrazole': np.int64(126), 'Ruxolitinib': np.int64(117), 'Erlotinib': np.int64(108), 'Gefitinib': np.int64(99), 'BIBF 1120': np.int64(96), 'Torin 1': np.int64(71), 'NVP-BEZ235': np.int64(60), 'PD 173074': np.int64(54), 'PKC 412': np.int64(27), 'CAY10657': np.int64(11)}
+  Target: {'TGFB1': np.int64(1212), 'GSK3B': np.int64(834), 'PDGFR': np.int64(600), 'Uninhibited_Untreated': np.int64(344), 'MEK': np.int64(287), 'MAPK': np.int64(241), 'VEGFR': np.int64(237), 'EGFR': np.int64(207), 'RIP1': np.int64(194), 'ROCK': np.int64(165), 'JNK': np.int64(158), 'Aurora-A Kinase': np.int64(126), 'JAK1-2': np.int64(117), 'mTOR': np.int64(71), 'PI3K': np.int64(60), 'FGFR': np.int64(54), 'PKC': np.int64(27), 'IKK2': np.int64(11)}
+  CellLine: {'DU145': np.int64(4945)}
+  Treatment: {'Untreated': np.int64(4945)}
+  Doublet: {'Singlet': np.int64(4945)}
+  Condition: {'Untreated_SB-431542': np.int64(968), 'Untreated_Valproic Acid': np.int64(494), 'Untreated_AG-370': np.int64(354), 'Untreated_Control': np.int64(344), 'Untreated_CHIR99021': np.int64(340), 'Untreated_PD 0325901': np.int64(287), 'Untreated_AG-1296': np.int64(246), 'Untreated_LY364947': np.int64(244), 'Untreated_Doramapimod': np.int64(241), 'Untreated_Necrostatin-5': np.int64(194), 'Untreated_Y-27632 2HCl': np.int64(165), 'Untreated_SP 600125': np.int64(158), 'Untreated_ABT-869': np.int64(141), 'Untreated_Phthalazinone Pyrazole': np.int64(126), 'Untreated_Ruxolitinib': np.int64(117), 'Untreated_Erlotinib': np.int64(108), 'Untreated_Gefitinib': np.int64(99), 'Untreated_BIBF 1120': np.int64(96), 'Untreated_Torin 1': np.int64(71), 'Untreated_NVP-BEZ235': np.int64(60), 'Untreated_PD 173074': np.int64(54), 'Untreated_PKC 412': np.int64(27), 'Untreated_CAY10657': np.int64(11)}
+  DrugBroad: {'Inhibited': np.int64(4601), 'Uninhibited': np.int64(344)}
+  ConditionBroad: {'Untreated_Inhibited': np.int64(4601), 'Untreated_Uninhibited': np.int64(344)}
+  Phase: {'S': np.int64(1860), 'G2M': np.int64(1558), 'G1': np.int64(1527)}
+  RNA_snn_res.0.1: {'0': np.int64(4257), '2': np.int64(419), '3': np.int64(156), '4': np.int64(99), '1': np.int64(14)}
+  seurat_clusters: {'0': np.int64(3926), '1': np.int64(446), '2': np.int64(359), '3': np.int64(127), '4': np.int64(87)}
+  RNA_snn_res.0.25: {'0': np.int64(3926), '1': np.int64(446), '2': np.int64(359), '3': np.int64(127), '4': np.int64(87)}
+==========================================================================================
+MCF7_EGF_KinaseScreen {'shape': (13379, 2049), 'integer': True, 'genes_first': True, 'med_total': 11651.0, 'med_total_row': 358.0, 'idx0': ['AL669831.5', 'LINC00115', 'FAM41C'], 'col0': ['AAACGCTGTTGTTTGG', 'AAACGCTTCATGTCTT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate3': np.int64(2049)}
+  Barcode: {'Bar62': np.int64(190), 'Bar65': np.int64(185), 'Bar57': np.int64(161), 'Bar10': np.int64(148), 'Bar69': np.int64(147), 'Bar71': np.int64(131), 'Bar24': np.int64(126), 'Bar59': np.int64(121), 'Bar72': np.int64(113), 'Bar70': np.int64(111), 'Bar50': np.int64(103), 'Bar51': np.int64(80), 'Bar67': np.int64(75), 'Bar58': np.int64(75), 'Bar60': np.int64(67), 'Bar61': np.int64(38), 'Bar63': np.int64(37), 'Bar66': np.int64(33), 'Bar53': np.int64(30), 'Bar55': np.int64(23), 'Bar64': np.int64(15), 'Bar54': np.int64(13), 'Bar68': np.int64(13), 'Bar52': np.int64(6), 'Bar49': np.int64(4), 'Bar56': np.int64(4)}
+  Drug: {'Uninhibited_Untreated': np.int64(274), 'PD 0325901': np.int64(190), 'Uninhibited_EGF': np.int64(188), 'LY364947': np.int64(185), 'Ruxolitinib': np.int64(161), 'AG-370': np.int64(147), 'Necrostatin-5': np.int64(131), 'SB-431542': np.int64(121), 'AG-1296': np.int64(111), 'Doramapimod': np.int64(103), 'Erlotinib': np.int64(80), 'Y-27632 2HCl': np.int64(75), 'PD 173074': np.int64(67), 'Valproic Acid': np.int64(38), 'CHIR99021': np.int64(37), 'ABT-869': np.int64(33), 'Phthalazinone Pyrazole': np.int64(30), 'BIBF 1120': np.int64(23), 'Gefitinib': np.int64(15), 'Torin 1': np.int64(13), 'SP 600125': np.int64(13), 'NVP-BEZ235': np.int64(6), 'CAY10657': np.int64(4), 'PKC 412': np.int64(4)}
+  Target: {'TGFB1': np.int64(306), 'Uninhibited_Untreated': np.int64(274), 'PDGFR': np.int64(258), 'MEK': np.int64(190), 'Uninhibited_EGF': np.int64(188), 'JAK1-2': np.int64(161), 'RIP1': np.int64(131), 'MAPK': np.int64(103), 'EGFR': np.int64(95), 'ROCK': np.int64(75), 'GSK3B': np.int64(75), 'FGFR': np.int64(67), 'VEGFR': np.int64(56), 'Aurora-A Kinase': np.int64(30), 'mTOR': np.int64(13), 'JNK': np.int64(13), 'PI3K': np.int64(6), 'PKC': np.int64(4), 'IKK2': np.int64(4)}
+  CellLine: {'MCF7': np.int64(2049)}
+  Treatment: {'EGF': np.int64(1775), 'Untreated': np.int64(274)}
+  Doublet: {'Singlet': np.int64(2049)}
+  Condition: {'Untreated_Control': np.int64(274), 'EGF_PD 0325901': np.int64(190), 'EGF_Control': np.int64(188), 'EGF_LY364947': np.int64(185), 'EGF_Ruxolitinib': np.int64(161), 'EGF_AG-370': np.int64(147), 'EGF_Necrostatin-5': np.int64(131), 'EGF_SB-431542': np.int64(121), 'EGF_AG-1296': np.int64(111), 'EGF_Doramapimod': np.int64(103), 'EGF_Erlotinib': np.int64(80), 'EGF_Y-27632 2HCl': np.int64(75), 'EGF_PD 173074': np.int64(67), 'EGF_Valproic Acid': np.int64(38), 'EGF_CHIR99021': np.int64(37), 'EGF_ABT-869': np.int64(33), 'EGF_Phthalazinone Pyrazole': np.int64(30), 'EGF_BIBF 1120': np.int64(23), 'EGF_Gefitinib': np.int64(15), 'EGF_Torin 1': np.int64(13), 'EGF_SP 600125': np.int64(13), 'EGF_NVP-BEZ235': np.int64(6), 'EGF_CAY10657': np.int64(4), 'EGF_PKC 412': np.int64(4)}
+  DrugBroad: {'Inhibited': np.int64(1587), 'Uninhibited': np.int64(462)}
+  ConditionBroad: {'EGF_Inhibited': np.int64(1587), 'Untreated_Uninhibited': np.int64(274), 'EGF_Uninhibited': np.int64(188)}
+  Phase: {'G1': np.int64(871), 'S': np.int64(685), 'G2M': np.int64(493)}
+  RNA_snn_res.0.1: {'0': np.int64(1880), '2': np.int64(102), '3': np.int64(58), '4': np.int64(7), '1': np.int64(1), '5': np.int64(1)}
+  seurat_clusters: {'0': np.int64(1727), '1': np.int64(169), '2': np.int64(74), '3': np.int64(59), '4': np.int64(20)}
+  RNA_snn_res.0.25: {'0': np.int64(1727), '1': np.int64(169), '2': np.int64(74), '3': np.int64(59), '4': np.int64(20)}
+==========================================================================================
+MCF7_EGF_TimeCourse {'shape': (13901, 3177), 'integer': True, 'genes_first': True, 'med_total': 19463.0, 'med_total_row': 580.0, 'idx0': ['RP11-34P13.7', 'FO538757.2', 'AP006222.2'], 'col0': ['Mix1_AAACGGGGTGGCAAAC', 'Mix1_AAACGGGGTTCGAATC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix1': np.int64(898), 'Mix2': np.int64(756), 'Mix3a': np.int64(428), 'Mix4b': np.int64(386), 'Mix4a': np.int64(368), 'Mix3b': np.int64(341)}
+  Sample: {'MCF7_EGF_3d': np.int64(441), 'MCF7_EGF_1d_rm': np.int64(427), 'MCF7_EGF_8h_rm': np.int64(415), 'MCF7_EGF_1d': np.int64(413), 'MCF7_EGF_0d': np.int64(400), 'MCF7_EGF_3d_rm': np.int64(398), 'MCF7_EGF_8h': np.int64(391), 'MCF7_EGF_7d': np.int64(292)}
+  CellLine: {'MCF7': np.int64(3177)}
+  Treatment: {'EGF': np.int64(3177)}
+  Time: {'3d': np.int64(441), '1d_rm': np.int64(427), '8h_rm': np.int64(415), '1d': np.int64(413), '0d': np.int64(400), '3d_rm': np.int64(398), '8h': np.int64(391), '7d': np.int64(292)}
+  Doublet: {'Singlet': np.int64(3177)}
+  Phase: {'G1': np.int64(1839), 'S': np.int64(1161), 'G2M': np.int64(177)}
+  Mix: {'Mix1': np.int64(898), 'Mix2': np.int64(756), 'Mix3a': np.int64(428), 'Mix4b': np.int64(386), 'Mix4a': np.int64(368), 'Mix3b': np.int64(341)}
+  SCT_snn_res.0.8: {'4': np.int64(1564), '7': np.int64(1038), '11': np.int64(572), '20': np.int64(1), '16': np.int64(1), '13': np.int64(1)}
+  SCT_snn_res.0.1: {'2': np.int64(3175), '0': np.int64(1), '4': np.int64(1)}
+  RNA_snn_res.0.1: {'2': np.int64(3177)}
+  seurat_clusters: {'0': np.int64(1245), '1': np.int64(808), '2': np.int64(571), '3': np.int64(553)}
+  RNA_snn_res.0.05: {'2': np.int64(3177)}
+  Cluster: {'2': np.int64(3177)}
+  RNA_snn_res.0.5: {'0': np.int64(1245), '1': np.int64(808), '2': np.int64(571), '3': np.int64(553)}
+==========================================================================================
+MCF7_TGFB1_KinaseScreen {'shape': (13379, 1447), 'integer': True, 'genes_first': True, 'med_total': 11423.0, 'med_total_row': 249.0, 'idx0': ['AL669831.5', 'LINC00115', 'FAM41C'], 'col0': ['AAACCCATCTTCCTAA', 'AAACGAATCCATTTAC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate3': np.int64(1447)}
+  Barcode: {'Bar41': np.int64(152), 'Bar10': np.int64(148), 'Bar24': np.int64(126), 'Bar47': np.int64(119), 'Bar35': np.int64(79), 'Bar33': np.int64(74), 'Bar34': np.int64(71), 'Bar27': np.int64(69), 'Bar45': np.int64(68), 'Bar36': np.int64(62), 'Bar48': np.int64(61), 'Bar38': np.int64(56), 'Bar37': np.int64(54), 'Bar26': np.int64(51), 'Bar44': np.int64(50), 'Bar43': np.int64(49), 'Bar46': np.int64(39), 'Bar40': np.int64(36), 'Bar25': np.int64(31), 'Bar42': np.int64(27), 'Bar39': np.int64(21), 'Bar31': np.int64(4)}
+  Drug: {'Uninhibited_Untreated': np.int64(274), 'LY364947': np.int64(152), 'Uninhibited_TGFB1': np.int64(132), 'Necrostatin-5': np.int64(119), 'SB-431542': np.int64(79), 'Ruxolitinib': np.int64(74), 'Erlotinib': np.int64(69), 'AG-370': np.int64(68), 'PD 173074': np.int64(62), 'PD 0325901': np.int64(56), 'Valproic Acid': np.int64(54), 'Doramapimod': np.int64(51), 'SP 600125': np.int64(50), 'Y-27632 2HCl': np.int64(49), 'AG-1296': np.int64(39), 'Gefitinib': np.int64(36), 'PKC 412': np.int64(31), 'ABT-869': np.int64(27), 'CHIR99021': np.int64(21), 'BIBF 1120': np.int64(4)}
+  Target: {'Uninhibited_Untreated': np.int64(274), 'TGFB1': np.int64(231), 'Uninhibited_TGFB1': np.int64(132), 'RIP1': np.int64(119), 'PDGFR': np.int64(107), 'EGFR': np.int64(105), 'GSK3B': np.int64(75), 'JAK1-2': np.int64(74), 'FGFR': np.int64(62), 'MEK': np.int64(56), 'MAPK': np.int64(51), 'JNK': np.int64(50), 'ROCK': np.int64(49), 'VEGFR': np.int64(31), 'PKC': np.int64(31)}
+  CellLine: {'MCF7': np.int64(1447)}
+  Treatment: {'TGFB1': np.int64(1173), 'Untreated': np.int64(274)}
+  Doublet: {'Singlet': np.int64(1447)}
+  Condition: {'Untreated_Control': np.int64(274), 'TGFB1_LY364947': np.int64(152), 'TGFB1_Control': np.int64(132), 'TGFB1_Necrostatin-5': np.int64(119), 'TGFB1_SB-431542': np.int64(79), 'TGFB1_Ruxolitinib': np.int64(74), 'TGFB1_Erlotinib': np.int64(69), 'TGFB1_AG-370': np.int64(68), 'TGFB1_PD 173074': np.int64(62), 'TGFB1_PD 0325901': np.int64(56), 'TGFB1_Valproic Acid': np.int64(54), 'TGFB1_Doramapimod': np.int64(51), 'TGFB1_SP 600125': np.int64(50), 'TGFB1_Y-27632 2HCl': np.int64(49), 'TGFB1_AG-1296': np.int64(39), 'TGFB1_Gefitinib': np.int64(36), 'TGFB1_PKC 412': np.int64(31), 'TGFB1_ABT-869': np.int64(27), 'TGFB1_CHIR99021': np.int64(21), 'TGFB1_BIBF 1120': np.int64(4)}
+  DrugBroad: {'Inhibited': np.int64(1041), 'Uninhibited': np.int64(406)}
+  ConditionBroad: {'TGFB1_Inhibited': np.int64(1041), 'Untreated_Uninhibited': np.int64(274), 'TGFB1_Uninhibited': np.int64(132)}
+  Phase: {'G1': np.int64(704), 'S': np.int64(447), 'G2M': np.int64(296)}
+  RNA_snn_res.0.1: {'0': np.int64(1326), '2': np.int64(90), '4': np.int64(18), '3': np.int64(10), '1': np.int64(2), '5': np.int64(1)}
+  seurat_clusters: {'0': np.int64(854), '1': np.int64(491), '2': np.int64(86), '3': np.int64(16)}
+  RNA_snn_res.0.25: {'0': np.int64(854), '1': np.int64(491), '2': np.int64(86), '3': np.int64(16)}
+==========================================================================================
+MCF7_TGFB1_TimeCourse {'shape': (13874, 1998), 'integer': True, 'genes_first': True, 'med_total': 18856.0, 'med_total_row': 356.5, 'idx0': ['RP11-34P13.7', 'FO538757.2', 'AP006222.2'], 'col0': ['Mix1_AAACCTGTCGCTTGTC', 'Mix1_AAACCTGTCTATCGCC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix1': np.int64(904), 'Mix2': np.int64(441), 'Mix4a': np.int64(185), 'Mix4b': np.int64(180), 'Mix3a': np.int64(165), 'Mix3b': np.int64(123)}
+  Sample: {'MCF7_TGFB1_0d': np.int64(523), 'MCF7_TGFB1_8h': np.int64(477), 'MCF7_TGFB1_3d': np.int64(422), 'MCF7_TGFB1_1d': np.int64(205), 'MCF7_TGFB1_1d_rm': np.int64(158), 'MCF7_TGFB1_8h_rm': np.int64(142), 'MCF7_TGFB1_3d_rm': np.int64(49), 'MCF7_TGFB1_7d': np.int64(22)}
+  CellLine: {'MCF7': np.int64(1998)}
+  Treatment: {'TGFB1': np.int64(1998)}
+  Time: {'0d': np.int64(523), '8h': np.int64(477), '3d': np.int64(422), '1d': np.int64(205), '1d_rm': np.int64(158), '8h_rm': np.int64(142), '3d_rm': np.int64(49), '7d': np.int64(22)}
+  Doublet: {'Singlet': np.int64(1998)}
+  Phase: {'G1': np.int64(1118), 'S': np.int64(719), 'G2M': np.int64(161)}
+  Mix: {'Mix1': np.int64(904), 'Mix2': np.int64(441), 'Mix4a': np.int64(185), 'Mix4b': np.int64(180), 'Mix3a': np.int64(165), 'Mix3b': np.int64(123)}
+  SCT_snn_res.0.8: {'4': np.int64(1162), '7': np.int64(461), '11': np.int64(375)}
+  SCT_snn_res.0.1: {'2': np.int64(1998)}
+  RNA_snn_res.0.1: {'2': np.int64(1998)}
+  seurat_clusters: {'0': np.int64(839), '1': np.int64(404), '2': np.int64(379), '3': np.int64(376)}
+  RNA_snn_res.0.05: {'2': np.int64(1998)}
+  Cluster: {'2': np.int64(1998)}
+  RNA_snn_res.0.5: {'0': np.int64(839), '1': np.int64(404), '2': np.int64(379), '3': np.int64(376)}
+==========================================================================================
+MCF7_TNF_KinaseScreen {'shape': (13379, 1076), 'integer': True, 'genes_first': True, 'med_total': 12360.5, 'med_total_row': 192.0, 'idx0': ['AL669831.5', 'LINC00115', 'FAM41C'], 'col0': ['AACAAGAAGAGTCTTC', 'AACACACTCATTTGTC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate3': np.int64(1076)}
+  Barcode: {'Bar10': np.int64(148), 'Bar24': np.int64(126), 'Bar89': np.int64(78), 'Bar82': np.int64(71), 'Bar86': np.int64(69), 'Bar81': np.int64(65), 'Bar75': np.int64(62), 'Bar83': np.int64(59), 'Bar85': np.int64(49), 'Bar95': np.int64(48), 'Bar88': np.int64(41), 'Bar94': np.int64(38), 'Bar92': np.int64(37), 'Bar93': np.int64(34), 'Bar91': np.int64(32), 'Bar74': np.int64(30), 'Bar84': np.int64(24), 'Bar96': np.int64(16), 'Bar90': np.int64(15), 'Bar87': np.int64(15), 'Bar77': np.int64(12), 'Bar79': np.int64(4), 'Bar80': np.int64(3)}
+  Drug: {'Uninhibited_Untreated': np.int64(274), 'Uninhibited_TNF': np.int64(87), 'LY364947': np.int64(78), 'PD 0325901': np.int64(69), 'Ruxolitinib': np.int64(65), 'Erlotinib': np.int64(62), 'SB-431542': np.int64(59), 'Valproic Acid': np.int64(49), 'Necrostatin-5': np.int64(48), 'Gefitinib': np.int64(41), 'AG-1296': np.int64(38), 'SP 600125': np.int64(37), 'AG-370': np.int64(34), 'Y-27632 2HCl': np.int64(32), 'Doramapimod': np.int64(30), 'PD 173074': np.int64(24), 'ABT-869': np.int64(15), 'CHIR99021': np.int64(15), 'Phthalazinone Pyrazole': np.int64(12), 'BIBF 1120': np.int64(4), 'CAY10657': np.int64(3)}
+  Target: {'Uninhibited_Untreated': np.int64(274), 'TGFB1': np.int64(137), 'EGFR': np.int64(103), 'Uninhibited_TNF': np.int64(87), 'PDGFR': np.int64(72), 'MEK': np.int64(69), 'JAK1-2': np.int64(65), 'GSK3B': np.int64(64), 'RIP1': np.int64(48), 'JNK': np.int64(37), 'ROCK': np.int64(32), 'MAPK': np.int64(30), 'FGFR': np.int64(24), 'VEGFR': np.int64(19), 'Aurora-A Kinase': np.int64(12), 'IKK2': np.int64(3)}
+  CellLine: {'MCF7': np.int64(1076)}
+  Treatment: {'TNF': np.int64(802), 'Untreated': np.int64(274)}
+  Doublet: {'Singlet': np.int64(1076)}
+  Condition: {'Untreated_Control': np.int64(274), 'TNF_Control': np.int64(87), 'TNF_LY364947': np.int64(78), 'TNF_PD 0325901': np.int64(69), 'TNF_Ruxolitinib': np.int64(65), 'TNF_Erlotinib': np.int64(62), 'TNF_SB-431542': np.int64(59), 'TNF_Valproic Acid': np.int64(49), 'TNF_Necrostatin-5': np.int64(48), 'TNF_Gefitinib': np.int64(41), 'TNF_AG-1296': np.int64(38), 'TNF_SP 600125': np.int64(37), 'TNF_AG-370': np.int64(34), 'TNF_Y-27632 2HCl': np.int64(32), 'TNF_Doramapimod': np.int64(30), 'TNF_PD 173074': np.int64(24), 'TNF_ABT-869': np.int64(15), 'TNF_CHIR99021': np.int64(15), 'TNF_Phthalazinone Pyrazole': np.int64(12), 'TNF_BIBF 1120': np.int64(4), 'TNF_CAY10657': np.int64(3)}
+  DrugBroad: {'Inhibited': np.int64(715), 'Uninhibited': np.int64(361)}
+  ConditionBroad: {'TNF_Inhibited': np.int64(715), 'Untreated_Uninhibited': np.int64(274), 'TNF_Uninhibited': np.int64(87)}
+  Phase: {'G1': np.int64(553), 'S': np.int64(322), 'G2M': np.int64(201)}
+  RNA_snn_res.0.1: {'1': np.int64(596), '0': np.int64(411), '2': np.int64(37), '3': np.int64(24), '4': np.int64(4), '5': np.int64(4)}
+  seurat_clusters: {'0': np.int64(1056), '1': np.int64(20)}
+  RNA_snn_res.0.25: {'0': np.int64(1056), '1': np.int64(20)}
+==========================================================================================
+MCF7_TNF_TimeCourse {'shape': (13858, 2282), 'integer': True, 'genes_first': True, 'med_total': 18322.5, 'med_total_row': 408.0, 'idx0': ['RP11-34P13.7', 'FO538757.2', 'AP006222.2'], 'col0': ['Mix1_AAAGATGAGTGTCTCA', 'Mix1_AAAGCAAAGTGGACGT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix1': np.int64(819), 'Mix2': np.int64(474), 'Mix4b': np.int64(269), 'Mix3b': np.int64(248), 'Mix4a': np.int64(239), 'Mix3a': np.int64(233)}
+  Sample: {'MCF7_TNF_3d': np.int64(526), 'MCF7_TNF_8h': np.int64(497), 'MCF7_TNF_1d': np.int64(434), 'MCF7_TNF_0d': np.int64(319), 'MCF7_TNF_8h_rm': np.int64(230), 'MCF7_TNF_1d_rm': np.int64(127), 'MCF7_TNF_7d': np.int64(76), 'MCF7_TNF_3d_rm': np.int64(73)}
+  CellLine: {'MCF7': np.int64(2282)}
+  Treatment: {'TNF': np.int64(2282)}
+  Time: {'3d': np.int64(526), '8h': np.int64(497), '1d': np.int64(434), '0d': np.int64(319), '8h_rm': np.int64(230), '1d_rm': np.int64(127), '7d': np.int64(76), '3d_rm': np.int64(73)}
+  Doublet: {'Singlet': np.int64(2282)}
+  Phase: {'G1': np.int64(1367), 'S': np.int64(730), 'G2M': np.int64(185)}
+  Mix: {'Mix1': np.int64(819), 'Mix2': np.int64(474), 'Mix4b': np.int64(269), 'Mix3b': np.int64(248), 'Mix4a': np.int64(239), 'Mix3a': np.int64(233)}
+  SCT_snn_res.0.8: {'4': np.int64(1184), '7': np.int64(700), '11': np.int64(394), '16': np.int64(4)}
+  SCT_snn_res.0.1: {'2': np.int64(2282)}
+  RNA_snn_res.0.1: {'2': np.int64(2282)}
+  seurat_clusters: {'0': np.int64(800), '1': np.int64(549), '2': np.int64(437), '3': np.int64(411), '4': np.int64(85)}
+  RNA_snn_res.0.05: {'2': np.int64(2282)}
+  Cluster: {'2': np.int64(2282)}
+  RNA_snn_res.0.5: {'0': np.int64(800), '1': np.int64(549), '2': np.int64(437), '3': np.int64(411), '4': np.int64(85)}
+==========================================================================================
+MCF7_Untreated_KinaseScreen {'shape': (13379, 2479), 'integer': True, 'genes_first': True, 'med_total': 11084.0, 'med_total_row': 412.0, 'idx0': ['AL669831.5', 'LINC00115', 'FAM41C'], 'col0': ['AAACGAAAGTCACGCC', 'AAACGAATCTCGGGAC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate3': np.int64(2479)}
+  Barcode: {'Bar11': np.int64(196), 'Bar14': np.int64(193), 'Bar9': np.int64(173), 'Bar13': np.int64(169), 'Bar12': np.int64(164), 'Bar19': np.int64(158), 'Bar2': np.int64(153), 'Bar10': np.int64(148), 'Bar17': np.int64(138), 'Bar23': np.int64(134), 'Bar21': np.int64(132), 'Bar24': np.int64(126), 'Bar22': np.int64(119), 'Bar16': np.int64(117), 'Bar3': np.int64(108), 'Bar20': np.int64(92), 'Bar18': np.int64(73), 'Bar15': np.int64(48), 'Bar1': np.int64(11), 'Bar7': np.int64(9), 'Bar5': np.int64(8), 'Bar6': np.int64(4), 'Bar8': np.int64(3), 'Bar4': np.int64(3)}
+  Drug: {'Uninhibited_Untreated': np.int64(274), 'SB-431542': np.int64(196), 'PD 0325901': np.int64(193), 'Ruxolitinib': np.int64(173), 'Valproic Acid': np.int64(169), 'PD 173074': np.int64(164), 'Y-27632 2HCl': np.int64(158), 'Doramapimod': np.int64(153), 'LY364947': np.int64(138), 'Necrostatin-5': np.int64(134), 'AG-370': np.int64(132), 'AG-1296': np.int64(119), 'Gefitinib': np.int64(117), 'Erlotinib': np.int64(108), 'SP 600125': np.int64(92), 'ABT-869': np.int64(73), 'CHIR99021': np.int64(48), 'PKC 412': np.int64(11), 'BIBF 1120': np.int64(9), 'Phthalazinone Pyrazole': np.int64(8), 'Torin 1': np.int64(4), 'CAY10657': np.int64(3), 'NVP-BEZ235': np.int64(3)}
+  Target: {'TGFB1': np.int64(334), 'Uninhibited_Untreated': np.int64(274), 'PDGFR': np.int64(251), 'EGFR': np.int64(225), 'GSK3B': np.int64(217), 'MEK': np.int64(193), 'JAK1-2': np.int64(173), 'FGFR': np.int64(164), 'ROCK': np.int64(158), 'MAPK': np.int64(153), 'RIP1': np.int64(134), 'JNK': np.int64(92), 'VEGFR': np.int64(82), 'PKC': np.int64(11), 'Aurora-A Kinase': np.int64(8), 'mTOR': np.int64(4), 'IKK2': np.int64(3), 'PI3K': np.int64(3)}
+  CellLine: {'MCF7': np.int64(2479)}
+  Treatment: {'Untreated': np.int64(2479)}
+  Doublet: {'Singlet': np.int64(2479)}
+  Condition: {'Untreated_Control': np.int64(274), 'Untreated_SB-431542': np.int64(196), 'Untreated_PD 0325901': np.int64(193), 'Untreated_Ruxolitinib': np.int64(173), 'Untreated_Valproic Acid': np.int64(169), 'Untreated_PD 173074': np.int64(164), 'Untreated_Y-27632 2HCl': np.int64(158), 'Untreated_Doramapimod': np.int64(153), 'Untreated_LY364947': np.int64(138), 'Untreated_Necrostatin-5': np.int64(134), 'Untreated_AG-370': np.int64(132), 'Untreated_AG-1296': np.int64(119), 'Untreated_Gefitinib': np.int64(117), 'Untreated_Erlotinib': np.int64(108), 'Untreated_SP 600125': np.int64(92), 'Untreated_ABT-869': np.int64(73), 'Untreated_CHIR99021': np.int64(48), 'Untreated_PKC 412': np.int64(11), 'Untreated_BIBF 1120': np.int64(9), 'Untreated_Phthalazinone Pyrazole': np.int64(8), 'Untreated_Torin 1': np.int64(4), 'Untreated_CAY10657': np.int64(3), 'Untreated_NVP-BEZ235': np.int64(3)}
+  DrugBroad: {'Inhibited': np.int64(2205), 'Uninhibited': np.int64(274)}
+  ConditionBroad: {'Untreated_Inhibited': np.int64(2205), 'Untreated_Uninhibited': np.int64(274)}
+  Phase: {'G1': np.int64(956), 'S': np.int64(915), 'G2M': np.int64(608)}
+  RNA_snn_res.0.1: {'0': np.int64(2262), '2': np.int64(161), '3': np.int64(50), '5': np.int64(4), '1': np.int64(1), '4': np.int64(1)}
+  seurat_clusters: {'0': np.int64(2101), '1': np.int64(178), '2': np.int64(148), '3': np.int64(52)}
+  RNA_snn_res.0.25: {'0': np.int64(2101), '1': np.int64(178), '2': np.int64(148), '3': np.int64(52)}
+==========================================================================================
+OVCA420_EGF_KinaseScreen {'shape': (13688, 1703), 'integer': True, 'genes_first': True, 'med_total': 14189.0, 'med_total_row': 368.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAACCCAAGAGGCCAT', 'AAACCCACAAACACGG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.075', 'seurat_clusters', 'RNA_snn_res.0.15', 'RNA_snn_res.0.3', 'RNA_snn_res.0.2', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate4': np.int64(1703)}
+  Barcode: {'Bar47': np.int64(286), 'Bar44': np.int64(126), 'Bar34': np.int64(112), 'Bar31': np.int64(103), 'Bar40': np.int64(101), 'Bar29': np.int64(93), 'Bar73': np.int64(90), 'Bar28': np.int64(86), 'Bar35': np.int64(80), 'Bar38': np.int64(79), 'Bar39': np.int64(73), 'Bar42': np.int64(73), 'Bar30': np.int64(69), 'Bar27': np.int64(63), 'Bar87': np.int64(55), 'Bar26': np.int64(39), 'Bar25': np.int64(36), 'Bar37': np.int64(36), 'Bar46': np.int64(31), 'Bar33': np.int64(27), 'Bar36': np.int64(17), 'Bar45': np.int64(11), 'Bar32': np.int64(10), 'Bar43': np.int64(5), 'Bar41': np.int64(2)}
+  Drug: {'Doramapimod': np.int64(286), 'Uninhibited_Untreated': np.int64(145), 'Phthalazinone Pyrazole': np.int64(126), 'CHIR99021': np.int64(112), 'Uninhibited_EGF': np.int64(109), 'ABT-869': np.int64(103), 'Ruxolitinib': np.int64(101), 'SP 600125': np.int64(93), 'AG-370': np.int64(86), 'PD 0325901': np.int64(80), 'SB-431542': np.int64(79), 'BIBF 1120': np.int64(73), 'Y-27632 2HCl': np.int64(69), 'AG-1296': np.int64(63), 'Necrostatin-5': np.int64(39), 'PD 173074': np.int64(36), 'Erlotinib': np.int64(31), 'Gefitinib': np.int64(27), 'Valproic Acid': np.int64(17), 'NVP-BEZ235': np.int64(11), 'LY364947': np.int64(10), 'Torin 1': np.int64(5), 'CAY10657': np.int64(2)}
+  Target: {'MAPK': np.int64(286), 'VEGFR': np.int64(176), 'PDGFR': np.int64(149), 'Uninhibited_Untreated': np.int64(145), 'GSK3B': np.int64(129), 'Aurora-A Kinase': np.int64(126), 'Uninhibited_EGF': np.int64(109), 'JAK1-2': np.int64(101), 'JNK': np.int64(93), 'TGFB1': np.int64(89), 'MEK': np.int64(80), 'ROCK': np.int64(69), 'EGFR': np.int64(58), 'RIP1': np.int64(39), 'FGFR': np.int64(36), 'PI3K': np.int64(11), 'mTOR': np.int64(5), 'IKK2': np.int64(2)}
+  CellLine: {'OVCA420': np.int64(1703)}
+  Treatment: {'EGF': np.int64(1558), 'Untreated': np.int64(145)}
+  Doublet: {'Singlet': np.int64(1703)}
+  Condition: {'EGF_Doramapimod': np.int64(286), 'Untreated_Control': np.int64(145), 'EGF_Phthalazinone Pyrazole': np.int64(126), 'EGF_CHIR99021': np.int64(112), 'EGF_Control': np.int64(109), 'EGF_ABT-869': np.int64(103), 'EGF_Ruxolitinib': np.int64(101), 'EGF_SP 600125': np.int64(93), 'EGF_AG-370': np.int64(86), 'EGF_PD 0325901': np.int64(80), 'EGF_SB-431542': np.int64(79), 'EGF_BIBF 1120': np.int64(73), 'EGF_Y-27632 2HCl': np.int64(69), 'EGF_AG-1296': np.int64(63), 'EGF_Necrostatin-5': np.int64(39), 'EGF_PD 173074': np.int64(36), 'EGF_Erlotinib': np.int64(31), 'EGF_Gefitinib': np.int64(27), 'EGF_Valproic Acid': np.int64(17), 'EGF_NVP-BEZ235': np.int64(11), 'EGF_LY364947': np.int64(10), 'EGF_Torin 1': np.int64(5), 'EGF_CAY10657': np.int64(2)}
+  DrugBroad: {'Inhibited': np.int64(1449), 'Uninhibited': np.int64(254)}
+  ConditionBroad: {'EGF_Inhibited': np.int64(1449), 'Untreated_Uninhibited': np.int64(145), 'EGF_Uninhibited': np.int64(109)}
+  Phase: {'S': np.int64(684), 'G2M': np.int64(548), 'G1': np.int64(471)}
+  RNA_snn_res.0.075: {'0': np.int64(1703)}
+  seurat_clusters: {'0': np.int64(950), '1': np.int64(626), '2': np.int64(127)}
+  RNA_snn_res.0.15: {'0': np.int64(1700), '3': np.int64(3)}
+  RNA_snn_res.0.3: {'0': np.int64(1165), '3': np.int64(526), '4': np.int64(12)}
+  RNA_snn_res.0.2: {'0': np.int64(1090), '1': np.int64(585), '4': np.int64(15), '2': np.int64(10), '3': np.int64(3)}
+  RNA_snn_res.0.25: {'0': np.int64(950), '1': np.int64(626), '2': np.int64(127)}
+==========================================================================================
+OVCA420_EGF_TimeCourse {'shape': (13122, 1772), 'integer': True, 'genes_first': True, 'med_total': 14516.0, 'med_total_row': 311.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_AAAGCAAGTCCATCCT', 'Mix1_AAATGCCGTCGTGGCT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4a': np.int64(372), 'Mix4b': np.int64(367), 'Mix3a': np.int64(328), 'Mix2': np.int64(316), 'Mix3b': np.int64(242), 'Mix1': np.int64(147)}
+  Sample: {'OVCA420_EGF_1d': np.int64(261), 'OVCA420_EGF_1d_rm': np.int64(245), 'OVCA420_EGF_0d': np.int64(238), 'OVCA420_EGF_8h': np.int64(231), 'OVCA420_EGF_7d': np.int64(224), 'OVCA420_EGF_8h_rm': np.int64(200), 'OVCA420_EGF_3d_rm': np.int64(190), 'OVCA420_EGF_3d': np.int64(183)}
+  CellLine: {'OVCA420': np.int64(1772)}
+  Treatment: {'EGF': np.int64(1772)}
+  Time: {'1d': np.int64(261), '1d_rm': np.int64(245), '0d': np.int64(238), '8h': np.int64(231), '7d': np.int64(224), '8h_rm': np.int64(200), '3d_rm': np.int64(190), '3d': np.int64(183)}
+  Doublet: {'Singlet': np.int64(1772)}
+  Phase: {'G1': np.int64(815), 'S': np.int64(705), 'G2M': np.int64(252)}
+  Mix: {'Mix4a': np.int64(372), 'Mix4b': np.int64(367), 'Mix3a': np.int64(328), 'Mix2': np.int64(316), 'Mix3b': np.int64(242), 'Mix1': np.int64(147)}
+  SCT_snn_res.0.8: {'8': np.int64(1012), '12': np.int64(741), '17': np.int64(18), '13': np.int64(1)}
+  SCT_snn_res.0.1: {'3': np.int64(1771), '4': np.int64(1)}
+  RNA_snn_res.0.1: {'3': np.int64(1772)}
+  seurat_clusters: {'0': np.int64(774), '1': np.int64(629), '2': np.int64(259), '3': np.int64(110)}
+  RNA_snn_res.0.05: {'3': np.int64(1772)}
+  Cluster: {'3': np.int64(1772)}
+  RNA_snn_res.0.5: {'0': np.int64(774), '1': np.int64(629), '2': np.int64(259), '3': np.int64(110)}
+==========================================================================================
+OVCA420_TGFB1_KinaseScreen {'shape': (13688, 641), 'integer': True, 'genes_first': True, 'med_total': 14854.0, 'med_total_row': 143.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AACAACCTCCAGCCTT', 'AAGACAACACGGCCAT']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.075', 'seurat_clusters', 'RNA_snn_res.0.15', 'RNA_snn_res.0.3', 'RNA_snn_res.0.2', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate4': np.int64(641)}
+  Barcode: {'Bar56': np.int64(127), 'Bar73': np.int64(90), 'Bar68': np.int64(64), 'Bar87': np.int64(55), 'Bar50': np.int64(46), 'Bar58': np.int64(44), 'Bar71': np.int64(33), 'Bar60': np.int64(27), 'Bar61': np.int64(19), 'Bar69': np.int64(15), 'Bar53': np.int64(14), 'Bar66': np.int64(13), 'Bar64': np.int64(12), 'Bar51': np.int64(11), 'Bar67': np.int64(9), 'Bar62': np.int64(9), 'Bar70': np.int64(8), 'Bar55': np.int64(8), 'Bar54': np.int64(7), 'Bar65': np.int64(7), 'Bar63': np.int64(5), 'Bar49': np.int64(5), 'Bar52': np.int64(4), 'Bar57': np.int64(3), 'Bar59': np.int64(3), 'Bar72': np.int64(3)}
+  Drug: {'Uninhibited_Untreated': np.int64(145), 'LY364947': np.int64(127), 'Phthalazinone Pyrazole': np.int64(64), 'Necrostatin-5': np.int64(46), 'CHIR99021': np.int64(44), 'Doramapimod': np.int64(33), 'Valproic Acid': np.int64(27), 'PD 173074': np.int64(19), 'NVP-BEZ235': np.int64(15), 'SP 600125': np.int64(14), 'BIBF 1120': np.int64(13), 'Ruxolitinib': np.int64(12), 'AG-1296': np.int64(11), 'Uninhibited_TGFB1': np.int64(10), 'Torin 1': np.int64(9), 'SB-431542': np.int64(9), 'Erlotinib': np.int64(8), 'ABT-869': np.int64(8), 'Y-27632 2HCl': np.int64(7), 'CAY10657': np.int64(7), 'AG-370': np.int64(4), 'Gefitinib': np.int64(3), 'PD 0325901': np.int64(3), 'PKC 412': np.int64(3)}
+  Target: {'Uninhibited_Untreated': np.int64(145), 'TGFB1': np.int64(136), 'GSK3B': np.int64(71), 'Aurora-A Kinase': np.int64(64), 'RIP1': np.int64(46), 'MAPK': np.int64(33), 'VEGFR': np.int64(21), 'FGFR': np.int64(19), 'PI3K': np.int64(15), 'PDGFR': np.int64(15), 'JNK': np.int64(14), 'JAK1-2': np.int64(12), 'EGFR': np.int64(11), 'Uninhibited_TGFB1': np.int64(10), 'mTOR': np.int64(9), 'IKK2': np.int64(7), 'ROCK': np.int64(7), 'MEK': np.int64(3), 'PKC': np.int64(3)}
+  CellLine: {'OVCA420': np.int64(641)}
+  Treatment: {'TGFB1': np.int64(496), 'Untreated': np.int64(145)}
+  Doublet: {'Singlet': np.int64(641)}
+  Condition: {'Untreated_Control': np.int64(145), 'TGFB1_LY364947': np.int64(127), 'TGFB1_Phthalazinone Pyrazole': np.int64(64), 'TGFB1_Necrostatin-5': np.int64(46), 'TGFB1_CHIR99021': np.int64(44), 'TGFB1_Doramapimod': np.int64(33), 'TGFB1_Valproic Acid': np.int64(27), 'TGFB1_PD 173074': np.int64(19), 'TGFB1_NVP-BEZ235': np.int64(15), 'TGFB1_SP 600125': np.int64(14), 'TGFB1_BIBF 1120': np.int64(13), 'TGFB1_Ruxolitinib': np.int64(12), 'TGFB1_AG-1296': np.int64(11), 'TGFB1_Control': np.int64(10), 'TGFB1_Torin 1': np.int64(9), 'TGFB1_SB-431542': np.int64(9), 'TGFB1_Erlotinib': np.int64(8), 'TGFB1_ABT-869': np.int64(8), 'TGFB1_Y-27632 2HCl': np.int64(7), 'TGFB1_CAY10657': np.int64(7), 'TGFB1_AG-370': np.int64(4), 'TGFB1_Gefitinib': np.int64(3), 'TGFB1_PD 0325901': np.int64(3), 'TGFB1_PKC 412': np.int64(3)}
+  DrugBroad: {'Inhibited': np.int64(486), 'Uninhibited': np.int64(155)}
+  ConditionBroad: {'TGFB1_Inhibited': np.int64(486), 'Untreated_Uninhibited': np.int64(145), 'TGFB1_Uninhibited': np.int64(10)}
+  Phase: {'G1': np.int64(302), 'S': np.int64(177), 'G2M': np.int64(162)}
+  RNA_snn_res.0.075: {'0': np.int64(641)}
+  seurat_clusters: {'0': np.int64(336), '1': np.int64(305)}
+  RNA_snn_res.0.15: {'0': np.int64(339), '3': np.int64(300), '2': np.int64(2)}
+  RNA_snn_res.0.3: {'3': np.int64(457), '0': np.int64(180), '4': np.int64(4)}
+  RNA_snn_res.0.2: {'3': np.int64(266), '1': np.int64(181), '0': np.int64(169), '4': np.int64(24), '2': np.int64(1)}
+  RNA_snn_res.0.25: {'0': np.int64(336), '1': np.int64(305)}
+==========================================================================================
+OVCA420_TGFB1_TimeCourse {'shape': (13208, 665), 'integer': True, 'genes_first': True, 'med_total': 15371.0, 'med_total_row': 120.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP4-669L17.10'], 'col0': ['Mix1_AAAGATGCACCCATGG', 'Mix1_AAATGCCAGAGCTATA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix1': np.int64(133), 'Mix4a': np.int64(127), 'Mix4b': np.int64(116), 'Mix3a': np.int64(102), 'Mix2': np.int64(99), 'Mix3b': np.int64(88)}
+  Sample: {'OVCA420_TGFB1_1d': np.int64(216), 'OVCA420_TGFB1_8h': np.int64(155), 'OVCA420_TGFB1_3d': np.int64(101), 'OVCA420_TGFB1_0d': np.int64(68), 'OVCA420_TGFB1_3d_rm': np.int64(46), 'OVCA420_TGFB1_8h_rm': np.int64(43), 'OVCA420_TGFB1_1d_rm': np.int64(18), 'OVCA420_TGFB1_7d': np.int64(18)}
+  CellLine: {'OVCA420': np.int64(665)}
+  Treatment: {'TGFB1': np.int64(665)}
+  Time: {'1d': np.int64(216), '8h': np.int64(155), '3d': np.int64(101), '0d': np.int64(68), '3d_rm': np.int64(46), '8h_rm': np.int64(43), '1d_rm': np.int64(18), '7d': np.int64(18)}
+  Doublet: {'Singlet': np.int64(665)}
+  Phase: {'G1': np.int64(314), 'S': np.int64(201), 'G2M': np.int64(150)}
+  Mix: {'Mix1': np.int64(133), 'Mix4a': np.int64(127), 'Mix4b': np.int64(116), 'Mix3a': np.int64(102), 'Mix2': np.int64(99), 'Mix3b': np.int64(88)}
+  SCT_snn_res.0.8: {'12': np.int64(441), '8': np.int64(207), '17': np.int64(16), '4': np.int64(1)}
+  SCT_snn_res.0.1: {'3': np.int64(664), '2': np.int64(1)}
+  RNA_snn_res.0.1: {'3': np.int64(665)}
+  seurat_clusters: {'0': np.int64(234), '1': np.int64(219), '2': np.int64(172), '3': np.int64(40)}
+  RNA_snn_res.0.05: {'3': np.int64(665)}
+  Cluster: {'3': np.int64(665)}
+  RNA_snn_res.0.5: {'0': np.int64(234), '1': np.int64(219), '2': np.int64(172), '3': np.int64(40)}
+==========================================================================================
+OVCA420_TNF_KinaseScreen {'shape': (13688, 1462), 'integer': True, 'genes_first': True, 'med_total': 14540.0, 'med_total_row': 322.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['ACCATTTGTGAGTTGG', 'ACGGGTCAGAACAAGG']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.075', 'seurat_clusters', 'RNA_snn_res.0.15', 'RNA_snn_res.0.3', 'RNA_snn_res.0.2', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate4': np.int64(1462)}
+  Barcode: {'Bar7': np.int64(153), 'Bar16': np.int64(138), 'Bar23': np.int64(124), 'Bar12': np.int64(105), 'Bar10': np.int64(98), 'Bar73': np.int64(90), 'Bar5': np.int64(84), 'Bar18': np.int64(71), 'Bar6': np.int64(60), 'Bar3': np.int64(58), 'Bar8': np.int64(56), 'Bar14': np.int64(56), 'Bar87': np.int64(55), 'Bar4': np.int64(53), 'Bar20': np.int64(46), 'Bar15': np.int64(41), 'Bar9': np.int64(30), 'Bar13': np.int64(30), 'Bar1': np.int64(29), 'Bar11': np.int64(29), 'Bar22': np.int64(23), 'Bar2': np.int64(18), 'Bar19': np.int64(5), 'Bar17': np.int64(5), 'Bar21': np.int64(3), 'Bar24': np.int64(2)}
+  Drug: {'ABT-869': np.int64(153), 'Uninhibited_Untreated': np.int64(145), 'Ruxolitinib': np.int64(138), 'Doramapimod': np.int64(124), 'Valproic Acid': np.int64(105), 'CHIR99021': np.int64(98), 'SP 600125': np.int64(84), 'BIBF 1120': np.int64(71), 'Uninhibited_TNF': np.int64(70), 'Y-27632 2HCl': np.int64(60), 'AG-1296': np.int64(58), 'LY364947': np.int64(56), 'SB-431542': np.int64(56), 'AG-370': np.int64(53), 'Phthalazinone Pyrazole': np.int64(46), 'Gefitinib': np.int64(30), 'PD 173074': np.int64(30), 'PD 0325901': np.int64(29), 'Erlotinib': np.int64(23), 'Necrostatin-5': np.int64(18), 'Torin 1': np.int64(5), 'CAY10657': np.int64(5), 'NVP-BEZ235': np.int64(3), 'PKC 412': np.int64(2)}
+  Target: {'VEGFR': np.int64(224), 'GSK3B': np.int64(203), 'Uninhibited_Untreated': np.int64(145), 'JAK1-2': np.int64(138), 'MAPK': np.int64(124), 'TGFB1': np.int64(112), 'PDGFR': np.int64(111), 'JNK': np.int64(84), 'Uninhibited_TNF': np.int64(70), 'ROCK': np.int64(60), 'EGFR': np.int64(53), 'Aurora-A Kinase': np.int64(46), 'FGFR': np.int64(30), 'MEK': np.int64(29), 'RIP1': np.int64(18), 'mTOR': np.int64(5), 'IKK2': np.int64(5), 'PI3K': np.int64(3), 'PKC': np.int64(2)}
+  CellLine: {'OVCA420': np.int64(1462)}
+  Treatment: {'TNF': np.int64(1317), 'Untreated': np.int64(145)}
+  Doublet: {'Singlet': np.int64(1462)}
+  Condition: {'TNF_ABT-869': np.int64(153), 'Untreated_Control': np.int64(145), 'TNF_Ruxolitinib': np.int64(138), 'TNF_Doramapimod': np.int64(124), 'TNF_Valproic Acid': np.int64(105), 'TNF_CHIR99021': np.int64(98), 'TNF_SP 600125': np.int64(84), 'TNF_BIBF 1120': np.int64(71), 'TNF_Control': np.int64(70), 'TNF_Y-27632 2HCl': np.int64(60), 'TNF_AG-1296': np.int64(58), 'TNF_LY364947': np.int64(56), 'TNF_SB-431542': np.int64(56), 'TNF_AG-370': np.int64(53), 'TNF_Phthalazinone Pyrazole': np.int64(46), 'TNF_Gefitinib': np.int64(30), 'TNF_PD 173074': np.int64(30), 'TNF_PD 0325901': np.int64(29), 'TNF_Erlotinib': np.int64(23), 'TNF_Necrostatin-5': np.int64(18), 'TNF_Torin 1': np.int64(5), 'TNF_CAY10657': np.int64(5), 'TNF_NVP-BEZ235': np.int64(3), 'TNF_PKC 412': np.int64(2)}
+  DrugBroad: {'Inhibited': np.int64(1247), 'Uninhibited': np.int64(215)}
+  ConditionBroad: {'TNF_Inhibited': np.int64(1247), 'Untreated_Uninhibited': np.int64(145), 'TNF_Uninhibited': np.int64(70)}
+  Phase: {'S': np.int64(556), 'G1': np.int64(512), 'G2M': np.int64(394)}
+  RNA_snn_res.0.075: {'0': np.int64(1462)}
+  seurat_clusters: {'0': np.int64(723), '1': np.int64(679), '2': np.int64(60)}
+  RNA_snn_res.0.15: {'0': np.int64(1458), '3': np.int64(4)}
+  RNA_snn_res.0.3: {'4': np.int64(1037), '0': np.int64(257), '3': np.int64(168)}
+  RNA_snn_res.0.2: {'2': np.int64(1047), '0': np.int64(220), '1': np.int64(186), '4': np.int64(6), '3': np.int64(3)}
+  RNA_snn_res.0.25: {'0': np.int64(723), '1': np.int64(679), '2': np.int64(60)}
+==========================================================================================
+OVCA420_TNF_TimeCourse {'shape': (12908, 2794), 'integer': True, 'genes_first': True, 'med_total': 13844.5, 'med_total_row': 478.0, 'idx0': ['FO538757.2', 'AP006222.2', 'RP11-206L10.9'], 'col0': ['Mix1_ACGATGTGTAACGTTC', 'Mix1_ACTTTCATCACATGCA']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Sample', 'CellLine', 'Treatment', 'Time', 'Doublet', 'S.Score', 'G2M.Score', 'Phase', 'Mix', 'SCT_snn_res.0.8', 'SCT_snn_res.0.1', 'RNA_snn_res.0.1', 'seurat_clusters', 'RNA_snn_res.0.05', 'Cluster', 'RNA_snn_res.0.5', 'Pseudotime']
+  orig.ident: {'Mix4b': np.int64(684), 'Mix4a': np.int64(644), 'Mix3a': np.int64(584), 'Mix3b': np.int64(548), 'Mix2': np.int64(267), 'Mix1': np.int64(67)}
+  Sample: {'OVCA420_TNF_7d': np.int64(617), 'OVCA420_TNF_8h_rm': np.int64(474), 'OVCA420_TNF_1d': np.int64(443), 'OVCA420_TNF_3d': np.int64(354), 'OVCA420_TNF_1d_rm': np.int64(282), 'OVCA420_TNF_0d': np.int64(237), 'OVCA420_TNF_8h': np.int64(205), 'OVCA420_TNF_3d_rm': np.int64(182)}
+  CellLine: {'OVCA420': np.int64(2794)}
+  Treatment: {'TNF': np.int64(2794)}
+  Time: {'7d': np.int64(617), '8h_rm': np.int64(474), '1d': np.int64(443), '3d': np.int64(354), '1d_rm': np.int64(282), '0d': np.int64(237), '8h': np.int64(205), '3d_rm': np.int64(182)}
+  Doublet: {'Singlet': np.int64(2794)}
+  Phase: {'G1': np.int64(1412), 'S': np.int64(1056), 'G2M': np.int64(326)}
+  Mix: {'Mix4b': np.int64(684), 'Mix4a': np.int64(644), 'Mix3a': np.int64(584), 'Mix3b': np.int64(548), 'Mix2': np.int64(267), 'Mix1': np.int64(67)}
+  SCT_snn_res.0.8: {'8': np.int64(2008), '12': np.int64(760), '17': np.int64(26)}
+  SCT_snn_res.0.1: {'3': np.int64(2794)}
+  RNA_snn_res.0.1: {'3': np.int64(2794)}
+  seurat_clusters: {'0': np.int64(907), '1': np.int64(884), '2': np.int64(775), '3': np.int64(228)}
+  RNA_snn_res.0.05: {'3': np.int64(2794)}
+  Cluster: {'3': np.int64(2794)}
+  RNA_snn_res.0.5: {'0': np.int64(907), '1': np.int64(884), '2': np.int64(775), '3': np.int64(228)}
+==========================================================================================
+OVCA420_Untreated_KinaseScreen {'shape': (13688, 1512), 'integer': True, 'genes_first': True, 'med_total': 13259.5, 'med_total_row': 308.0, 'idx0': ['AL669831.5', 'FAM41C', 'SAMD11'], 'col0': ['AAACCCAAGTCATGAA', 'AAACCCATCGCACGAC']}
+  meta cols: ['orig.ident', 'nCount_RNA', 'nFeature_RNA', 'percent.mito', 'Barcode', 'Drug', 'Target', 'CellLine', 'Treatment', 'Doublet', 'Condition', 'DrugBroad', 'ConditionBroad', 'S.Score', 'G2M.Score', 'Phase', 'RNA_snn_res.0.075', 'seurat_clusters', 'RNA_snn_res.0.15', 'RNA_snn_res.0.3', 'RNA_snn_res.0.2', 'RNA_snn_res.0.25']
+  orig.ident: {'Plate4': np.int64(1512)}
+  Barcode: {'Bar92': np.int64(159), 'Bar90': np.int64(142), 'Bar82': np.int64(125), 'Bar86': np.int64(109), 'Bar76': np.int64(105), 'Bar78': np.int64(101), 'Bar88': np.int64(99), 'Bar73': np.int64(90), 'Bar95': np.int64(75), 'Bar75': np.int64(73), 'Bar84': np.int64(71), 'Bar80': np.int64(66), 'Bar87': np.int64(55), 'Bar74': np.int64(41), 'Bar85': np.int64(38), 'Bar91': np.int64(38), 'Bar79': np.int64(34), 'Bar77': np.int64(28), 'Bar81': np.int64(18), 'Bar83': np.int64(16), 'Bar94': np.int64(14), 'Bar93': np.int64(10), 'Bar89': np.int64(3), 'Bar96': np.int64(2)}
+  Drug: {'Phthalazinone Pyrazole': np.int64(159), 'Uninhibited_Untreated': np.int64(145), 'BIBF 1120': np.int64(142), 'CHIR99021': np.int64(125), 'SB-431542': np.int64(109), 'AG-370': np.int64(105), 'Y-27632 2HCl': np.int64(101), 'Ruxolitinib': np.int64(99), 'Doramapimod': np.int64(75), 'AG-1296': np.int64(73), 'Valproic Acid': np.int64(71), 'LY364947': np.int64(66), 'Necrostatin-5': np.int64(41), 'PD 173074': np.int64(38), 'Torin 1': np.int64(38), 'ABT-869': np.int64(34), 'SP 600125': np.int64(28), 'Gefitinib': np.int64(18), 'PD 0325901': np.int64(16), 'Erlotinib': np.int64(14), 'NVP-BEZ235': np.int64(10), 'CAY10657': np.int64(3), 'PKC 412': np.int64(2)}
+  Target: {'GSK3B': np.int64(196), 'PDGFR': np.int64(178), 'VEGFR': np.int64(176), 'TGFB1': np.int64(175), 'Aurora-A Kinase': np.int64(159), 'Uninhibited_Untreated': np.int64(145), 'ROCK': np.int64(101), 'JAK1-2': np.int64(99), 'MAPK': np.int64(75), 'RIP1': np.int64(41), 'mTOR': np.int64(38), 'FGFR': np.int64(38), 'EGFR': np.int64(32), 'JNK': np.int64(28), 'MEK': np.int64(16), 'PI3K': np.int64(10), 'IKK2': np.int64(3), 'PKC': np.int64(2)}
+  CellLine: {'OVCA420': np.int64(1512)}
+  Treatment: {'Untreated': np.int64(1512)}
+  Doublet: {'Singlet': np.int64(1512)}
+  Condition: {'Untreated_Phthalazinone Pyrazole': np.int64(159), 'Untreated_Control': np.int64(145), 'Untreated_BIBF 1120': np.int64(142), 'Untreated_CHIR99021': np.int64(125), 'Untreated_SB-431542': np.int64(109), 'Untreated_AG-370': np.int64(105), 'Untreated_Y-27632 2HCl': np.int64(101), 'Untreated_Ruxolitinib': np.int64(99), 'Untreated_Doramapimod': np.int64(75), 'Untreated_AG-1296': np.int64(73), 'Untreated_Valproic Acid': np.int64(71), 'Untreated_LY364947': np.int64(66), 'Untreated_Necrostatin-5': np.int64(41), 'Untreated_PD 173074': np.int64(38), 'Untreated_Torin 1': np.int64(38), 'Untreated_ABT-869': np.int64(34), 'Untreated_SP 600125': np.int64(28), 'Untreated_Gefitinib': np.int64(18), 'Untreated_PD 0325901': np.int64(16), 'Untreated_Erlotinib': np.int64(14), 'Untreated_NVP-BEZ235': np.int64(10), 'Untreated_CAY10657': np.int64(3), 'Untreated_PKC 412': np.int64(2)}
+  DrugBroad: {'Inhibited': np.int64(1367), 'Uninhibited': np.int64(145)}
+  ConditionBroad: {'Untreated_Inhibited': np.int64(1367), 'Untreated_Uninhibited': np.int64(145)}
+  Phase: {'S': np.int64(540), 'G2M': np.int64(490), 'G1': np.int64(482)}
+  RNA_snn_res.0.075: {'0': np.int64(1512)}
+  seurat_clusters: {'0': np.int64(735), '1': np.int64(730), '2': np.int64(47)}
+  RNA_snn_res.0.15: {'0': np.int64(1506), '3': np.int64(6)}
+  RNA_snn_res.0.3: {'0': np.int64(1332), '3': np.int64(175), '4': np.int64(5)}
+  RNA_snn_res.0.2: {'0': np.int64(1241), '1': np.int64(212), '4': np.int64(47), '2': np.int64(8), '3': np.int64(4)}
+  RNA_snn_res.0.25: {'0': np.int64(735), '1': np.int64(730), '2': np.int64(47)}
+==========================================================================================
+RNAmix_celseq2 (14804, 340) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'cell_name', 'p_column', 'p_row', 'mix', 'H2228_prop', 'H1975_prop', 'HCC827_prop', 'mRNA_amount']
+  outliers: {'False': np.int64(340)}
+  p_column: {'F': np.int64(23), 'N': np.int64(23), 'J': np.int64(23), 'G': np.int64(23), 'H': np.int64(22), 'M': np.int64(22), 'D': np.int64(22), 'E': np.int64(22), 'I': np.int64(21), 'O': np.int64(21), 'C': np.int64(21), 'B': np.int64(21), 'K': np.int64(20), 'L': np.int64(20), 'A': np.int64(18), 'P': np.int64(18)}
+  mix: {'7': np.int64(45), '3': np.int64(45), '4': np.int64(45), '5': np.int64(44), '2': np.int64(43), '6': np.int64(40), '1': np.int64(39), '8': np.int64(39)}
+  H2228_prop: {'0.0': np.int64(89), '0.16': np.int64(84), '0.33': np.int64(82), '1.0': np.int64(45), '0.68': np.int64(40)}
+  H1975_prop: {'0.0': np.int64(89), '0.33': np.int64(82), '0.16': np.int64(79), '0.68': np.int64(45), '1.0': np.int64(45)}
+  HCC827_prop: {'0.0': np.int64(90), '0.16': np.int64(85), '0.33': np.int64(82), '1.0': np.int64(44), '0.68': np.int64(39)}
+  mRNA_amount: {'7.5': np.int64(106), '30.0': np.int64(97), '15.0': np.int64(96), '3.75': np.int64(41)}
+  mixture combos: {'0.33/0.33/0.33': np.int64(82), '0.16/0.68/0.16': np.int64(45), '1.0/0.0/0.0': np.int64(45), '0.0/1.0/0.0': np.int64(45), '0.0/0.0/1.0': np.int64(44), '0.68/0.16/0.16': np.int64(40), '0.16/0.16/0.68': np.int64(39)}
+==========================================================================================
+RNAmix_sortseq (15571, 296) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'cell_name', 'p_column', 'p_row', 'mix', 'H2228_prop', 'H1975_prop', 'HCC827_prop', 'mRNA_amount']
+  outliers: {'False': np.int64(296)}
+  p_column: {'N': np.int64(23), 'M': np.int64(22), 'D': np.int64(21), 'C': np.int64(21), 'J': np.int64(21), 'O': np.int64(21), 'I': np.int64(20), 'L': np.int64(20), 'K': np.int64(20), 'E': np.int64(19), 'B': np.int64(18), 'F': np.int64(18), 'P': np.int64(18), 'A': np.int64(14), 'G': np.int64(11), 'H': np.int64(9)}
+  mix: {'7': np.int64(45), '2': np.int64(42), '5': np.int64(41), '6': np.int64(40), '8': np.int64(39), '3': np.int64(37), '1': np.int64(32), '4': np.int64(20)}
+  H2228_prop: {'0.16': np.int64(84), '0.33': np.int64(74), '0.0': np.int64(61), '0.68': np.int64(40), '1.0': np.int64(37)}
+  H1975_prop: {'0.16': np.int64(79), '0.0': np.int64(78), '0.33': np.int64(74), '0.68': np.int64(45), '1.0': np.int64(20)}
+  HCC827_prop: {'0.16': np.int64(85), '0.33': np.int64(74), '0.0': np.int64(57), '1.0': np.int64(41), '0.68': np.int64(39)}
+  mRNA_amount: {'30.0': np.int64(97), '7.5': np.int64(85), '15.0': np.int64(83), '3.75': np.int64(31)}
+  mixture combos: {'0.33/0.33/0.33': np.int64(74), '0.16/0.68/0.16': np.int64(45), '0.0/0.0/1.0': np.int64(41), '0.68/0.16/0.16': np.int64(40), '0.16/0.16/0.68': np.int64(39), '1.0/0.0/0.0': np.int64(37), '0.0/1.0/0.0': np.int64(20)}
+==========================================================================================
+cellmix1 (11798, 266) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'H1975', 'H2228', 'HCC827', 'poor_quality', 'traj']
+  outliers: {'False': np.int64(266)}
+  H1975: {'0': np.int64(56), '2': np.int64(44), '1': np.int64(41), '3': np.int64(37), '7': np.int64(24), '5': np.int64(23), '9': np.int64(19), '8': np.int64(9), '4': np.int64(7), '6': np.int64(6)}
+  H2228: {'0': np.int64(70), '2': np.int64(43), '1': np.int64(43), '3': np.int64(35), '5': np.int64(22), '7': np.int64(21), '9': np.int64(9), '6': np.int64(9), '4': np.int64(8), '8': np.int64(6)}
+  HCC827: {'0': np.int64(60), '1': np.int64(38), '2': np.int64(37), '3': np.int64(36), '5': np.int64(27), '7': np.int64(25), '9': np.int64(18), '6': np.int64(9), '8': np.int64(9), '4': np.int64(7)}
+  poor_quality: {'NO': np.int64(254), 'YES': np.int64(12)}
+  traj: {'YES': np.int64(158), 'NO': np.int64(108)}
+  mixture combos: {'3/3/3': np.int64(28), '2/2/5': np.int64(20), '9/0/0': np.int64(19), '0/0/9': np.int64(18), '1/1/7': np.int64(16), '7/1/1': np.int64(16), '5/2/2': np.int64(15), '2/5/2': np.int64(15), '1/7/1': np.int64(14), '0/9/0': np.int64(9), '0/3/6': np.int64(5), '1/0/8': np.int64(5), '2/0/7': np.int64(5), '8/1/0': np.int64(5), '3/6/0': np.int64(5), '7/2/0': np.int64(4), '7/0/2': np.int64(4), '0/4/5': np.int64(4), '0/1/8': np.int64(4), '8/0/1': np.int64(4), '4/5/0': np.int64(4), '5/0/4': np.int64(4), '1/8/0': np.int64(4), '0/6/3': np.int64(4), '0/2/7': np.int64(4), '3/0/6': np.int64(4), '2/7/0': np.int64(4), '5/4/0': np.int64(4), '6/0/3': np.int64(4), '0/5/4': np.int64(3), '0/7/2': np.int64(3), '4/0/5': np.int64(3), '0/8/1': np.int64(2), '6/3/0': np.int64(2), '1/1/1': np.int64(2)}
+==========================================================================================
+cellmix2 (13747, 268) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'H1975', 'H2228', 'HCC827', 'poor_quality', 'traj']
+  outliers: {'False': np.int64(268)}
+  H1975: {'0': np.int64(55), '1': np.int64(45), '2': np.int64(42), '3': np.int64(37), '7': np.int64(24), '5': np.int64(23), '9': np.int64(19), '8': np.int64(9), '6': np.int64(7), '4': np.int64(7)}
+  H2228: {'0': np.int64(72), '1': np.int64(45), '2': np.int64(43), '3': np.int64(34), '7': np.int64(23), '5': np.int64(19), '9': np.int64(10), '6': np.int64(9), '4': np.int64(7), '8': np.int64(6)}
+  HCC827: {'0': np.int64(61), '1': np.int64(41), '3': np.int64(36), '2': np.int64(35), '5': np.int64(26), '7': np.int64(26), '9': np.int64(18), '6': np.int64(10), '8': np.int64(9), '4': np.int64(6)}
+  poor_quality: {'NO': np.int64(257), 'YES': np.int64(11)}
+  traj: {'YES': np.int64(160), 'NO': np.int64(108)}
+  mixture combos: {'3/3/3': np.int64(27), '2/2/5': np.int64(20), '9/0/0': np.int64(19), '0/0/9': np.int64(18), '1/1/7': np.int64(17), '1/7/1': np.int64(16), '7/1/1': np.int64(16), '5/2/2': np.int64(15), '2/5/2': np.int64(13), '0/9/0': np.int64(10), '3/6/0': np.int64(5), '3/0/6': np.int64(5), '0/3/6': np.int64(5), '8/1/0': np.int64(5), '6/0/3': np.int64(5), '1/0/8': np.int64(5), '2/0/7': np.int64(5), '7/2/0': np.int64(4), '7/0/2': np.int64(4), '8/0/1': np.int64(4), '4/5/0': np.int64(4), '5/0/4': np.int64(4), '2/7/0': np.int64(4), '1/8/0': np.int64(4), '0/2/7': np.int64(4), '0/1/8': np.int64(4), '0/6/3': np.int64(4), '5/4/0': np.int64(4), '4/0/5': np.int64(3), '0/7/2': np.int64(3), '0/4/5': np.int64(3), '1/1/1': np.int64(3), '0/8/1': np.int64(2), '0/5/4': np.int64(2), '6/3/0': np.int64(2)}
+==========================================================================================
+cellmix3 (14053, 285) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'H1975', 'H2228', 'HCC827', 'poor_quality', 'traj']
+  outliers: {'False': np.int64(285)}
+  H1975: {'0': np.int64(60), '1': np.int64(47), '2': np.int64(46), '3': np.int64(40), '5': np.int64(26), '7': np.int64(24), '9': np.int64(19), '8': np.int64(9), '6': np.int64(7), '4': np.int64(7)}
+  H2228: {'0': np.int64(73), '2': np.int64(45), '1': np.int64(45), '3': np.int64(37), '7': np.int64(26), '5': np.int64(25), '9': np.int64(10), '6': np.int64(9), '4': np.int64(8), '8': np.int64(7)}
+  HCC827: {'0': np.int64(61), '1': np.int64(43), '2': np.int64(42), '3': np.int64(39), '5': np.int64(27), '7': np.int64(27), '9': np.int64(18), '6': np.int64(10), '4': np.int64(9), '8': np.int64(9)}
+  poor_quality: {'NO': np.int64(271), 'YES': np.int64(14)}
+  traj: {'YES': np.int64(169), 'NO': np.int64(116)}
+  mixture combos: {'3/3/3': np.int64(30), '2/2/5': np.int64(20), '9/0/0': np.int64(19), '1/1/7': np.int64(18), '1/7/1': np.int64(18), '0/0/9': np.int64(18), '5/2/2': np.int64(17), '2/5/2': np.int64(17), '7/1/1': np.int64(16), '0/9/0': np.int64(10), '3/6/0': np.int64(5), '6/0/3': np.int64(5), '0/3/6': np.int64(5), '8/1/0': np.int64(5), '5/0/4': np.int64(5), '3/0/6': np.int64(5), '2/0/7': np.int64(5), '1/0/8': np.int64(5), '7/0/2': np.int64(4), '7/2/0': np.int64(4), '1/8/0': np.int64(4), '0/2/7': np.int64(4), '0/5/4': np.int64(4), '0/4/5': np.int64(4), '0/7/2': np.int64(4), '0/6/3': np.int64(4), '0/1/8': np.int64(4), '5/4/0': np.int64(4), '8/0/1': np.int64(4), '2/7/0': np.int64(4), '4/5/0': np.int64(4), '0/8/1': np.int64(3), '4/0/5': np.int64(3), '6/3/0': np.int64(2), '1/1/1': np.int64(2)}
+==========================================================================================
+cellmix4 (15149, 288) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'H1975', 'H2228', 'HCC827', 'poor_quality', 'traj']
+  outliers: {'False': np.int64(288)}
+  H1975: {'0': np.int64(60), '1': np.int64(48), '2': np.int64(47), '3': np.int64(40), '5': np.int64(25), '7': np.int64(24), '9': np.int64(19), '8': np.int64(9), '4': np.int64(8), '6': np.int64(8)}
+  H2228: {'0': np.int64(74), '1': np.int64(46), '2': np.int64(44), '3': np.int64(38), '7': np.int64(27), '5': np.int64(25), '9': np.int64(10), '6': np.int64(9), '4': np.int64(8), '8': np.int64(7)}
+  HCC827: {'0': np.int64(63), '1': np.int64(44), '2': np.int64(41), '3': np.int64(39), '5': np.int64(28), '7': np.int64(27), '9': np.int64(18), '6': np.int64(10), '4': np.int64(9), '8': np.int64(9)}
+  poor_quality: {'NO': np.int64(275), 'YES': np.int64(13)}
+  traj: {'YES': np.int64(169), 'NO': np.int64(119)}
+  mixture combos: {'3/3/3': np.int64(30), '2/2/5': np.int64(20), '9/0/0': np.int64(19), '1/1/7': np.int64(18), '1/7/1': np.int64(18), '0/0/9': np.int64(18), '2/5/2': np.int64(17), '5/2/2': np.int64(16), '7/1/1': np.int64(16), '0/9/0': np.int64(10), '6/0/3': np.int64(5), '8/1/0': np.int64(5), '3/0/6': np.int64(5), '3/6/0': np.int64(5), '5/0/4': np.int64(5), '2/7/0': np.int64(5), '0/3/6': np.int64(5), '1/0/8': np.int64(5), '2/0/7': np.int64(5), '7/2/0': np.int64(4), '7/0/2': np.int64(4), '0/2/7': np.int64(4), '0/5/4': np.int64(4), '0/4/5': np.int64(4), '0/7/2': np.int64(4), '0/6/3': np.int64(4), '0/1/8': np.int64(4), '8/0/1': np.int64(4), '1/8/0': np.int64(4), '4/5/0': np.int64(4), '4/0/5': np.int64(4), '5/4/0': np.int64(4), '0/8/1': np.int64(3), '6/3/0': np.int64(3), '1/1/1': np.int64(3)}
+==========================================================================================
+cellmix5 (29858, 21) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'H1975', 'H2228', 'HCC827', 'poor_quality', 'traj']
+  mapped_to_ERCC: {'88': np.int64(3), '84': np.int64(2), '115': np.int64(2), '77': np.int64(1), '168': np.int64(1), '86': np.int64(1), '116': np.int64(1), '80': np.int64(1), '141': np.int64(1), '89': np.int64(1), '40': np.int64(1), '96': np.int64(1), '82': np.int64(1), '140': np.int64(1), '117': np.int64(1), '93': np.int64(1), '123': np.int64(1)}
+  H1975: {'20': np.int64(6), '10': np.int64(5), '30': np.int64(3), '50': np.int64(3), '70': np.int64(3), '0': np.int64(1)}
+  H2228: {'20': np.int64(6), '10': np.int64(5), '50': np.int64(3), '30': np.int64(3), '70': np.int64(3), '0': np.int64(1)}
+  HCC827: {'20': np.int64(6), '10': np.int64(6), '50': np.int64(3), '30': np.int64(3), '70': np.int64(2), '90': np.int64(1)}
+  poor_quality: {'NO': np.int64(21)}
+  traj: {'NO': np.int64(21)}
+  mixture combos: {'20/50/20': np.int64(3), '30/30/30': np.int64(3), '50/20/20': np.int64(3), '70/10/10': np.int64(3), '20/20/50': np.int64(3), '10/70/10': np.int64(3), '10/10/70': np.int64(2), '0/0/90': np.int64(1)}
+==========================================================================================
+sc_10x (16468, 902) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'cell_line', 'cell_line_demuxlet', 'demuxlet_cls']
+  mapped_to_ERCC: {'0': np.int64(902)}
+  outliers: {'False': np.int64(902)}
+  cell_line: {'H2228': np.int64(315), 'H1975': np.int64(313), 'HCC827': np.int64(274)}
+  cell_line_demuxlet: {'H2228': np.int64(314), 'H1975': np.int64(313), 'HCC827': np.int64(275)}
+  demuxlet_cls: {'SNG': np.int64(895), 'DBL': np.int64(7)}
+==========================================================================================
+sc_10x_5cl (11786, 3918) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'is_cell_control', 'total_features_by_counts', 'log10_total_features_by_counts', 'total_counts', 'log10_total_counts', 'pct_counts_in_top_50_features', 'pct_counts_in_top_100_features', 'pct_counts_in_top_200_features', 'pct_counts_in_top_500_features', 'total_features', 'log10_total_features', 'pct_counts_top_50_features', 'pct_counts_top_100_features', 'pct_counts_top_200_features', 'pct_counts_top_500_features', 'cell_line', 'cell_line_demuxlet', 'demuxlet_cls']
+  mapped_to_ERCC: {'0': np.int64(3918)}
+  outliers: {'False': np.int64(3918)}
+  is_cell_control: {'False': np.int64(3918)}
+  cell_line: {'A549': np.int64(1244), 'H838': np.int64(840), 'H2228': np.int64(751), 'HCC827': np.int64(568), 'H1975': np.int64(515)}
+  cell_line_demuxlet: {'A549': np.int64(1256), 'H838': np.int64(876), 'H2228': np.int64(758), 'HCC827': np.int64(588), 'H1975': np.int64(440)}
+  demuxlet_cls: {'SNG': np.int64(3822), 'DBL': np.int64(96)}
+==========================================================================================
+sc_celseq2 (28204, 274) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'cell_line', 'cell_line_demuxlet', 'demuxlet_cls']
+  outliers: {'False': np.int64(274)}
+  cell_line: {'H1975': np.int64(114), 'H2228': np.int64(81), 'HCC827': np.int64(79)}
+  cell_line_demuxlet: {'H1975': np.int64(112), 'H2228': np.int64(81), 'HCC827': np.int64(81)}
+  demuxlet_cls: {'SNG': np.int64(240), 'DBL': np.int64(34)}
+==========================================================================================
+sc_celseq2_5cl_p1 (15564, 297) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'batch', 'outliers', 'cell_number', 'cell_line_demuxlet', 'demuxlet_cls']
+  batch: {'sc_Celseq2_5cl_p1': np.int64(297)}
+  outliers: {'False': np.int64(297)}
+  cell_number: {'1': np.int64(257), '2': np.int64(40)}
+  cell_line_demuxlet: {'A549': np.int64(103), 'H838': np.int64(51), 'H1975': np.int64(50), 'H2228': np.int64(50), 'HCC827': np.int64(43)}
+  demuxlet_cls: {'SNG': np.int64(156), 'DBL': np.int64(141)}
+==========================================================================================
+sc_celseq2_5cl_p2 (14078, 307) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'batch', 'outliers', 'cell_number', 'cell_line_demuxlet', 'demuxlet_cls']
+  batch: {'sc_Celseq2_5cl_p2': np.int64(307)}
+  outliers: {'False': np.int64(307)}
+  cell_number: {'1': np.int64(270), '2': np.int64(37)}
+  cell_line_demuxlet: {'A549': np.int64(107), 'H838': np.int64(71), 'H2228': np.int64(44), 'H1975': np.int64(44), 'HCC827': np.int64(41)}
+  demuxlet_cls: {'SNG': np.int64(163), 'DBL': np.int64(144)}
+==========================================================================================
+sc_celseq2_5cl_p3 (13426, 305) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_ERCC_percent', 'non_mt_percent', 'non_ribo_percent', 'batch', 'outliers', 'cell_number', 'cell_line_demuxlet', 'demuxlet_cls']
+  batch: {'sc_Celseq2_5cl_p3': np.int64(305)}
+  outliers: {'False': np.int64(305)}
+  cell_number: {'1': np.int64(266), '2': np.int64(39)}
+  cell_line_demuxlet: {'A549': np.int64(118), 'H838': np.int64(75), 'H2228': np.int64(41), 'HCC827': np.int64(36), 'H1975': np.int64(35)}
+  demuxlet_cls: {'SNG': np.int64(252), 'DBL': np.int64(53)}
+==========================================================================================
+sc_dropseq (15127, 225) integer True meta cols: ['unaligned', 'aligned_unmapped', 'mapped_to_exon', 'mapped_to_intron', 'ambiguous_mapping', 'mapped_to_ERCC', 'mapped_to_MT', 'number_of_genes', 'total_count_per_cell', 'non_mt_percent', 'non_ribo_percent', 'outliers', 'cell_line', 'cell_line_demuxlet', 'demuxlet_cls']
+  mapped_to_ERCC: {'0': np.int64(225)}
+  outliers: {'False': np.int64(225)}
+  cell_line: {'H1975': np.int64(92), 'HCC827': np.int64(68), 'H2228': np.int64(65)}
+  cell_line_demuxlet: {'H1975': np.int64(86), 'HCC827': np.int64(70), 'H2228': np.int64(69)}
+  demuxlet_cls: {'SNG': np.int64(210), 'DBL': np.int64(15)}

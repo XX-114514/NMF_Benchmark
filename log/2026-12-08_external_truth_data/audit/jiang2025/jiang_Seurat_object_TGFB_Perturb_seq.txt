@@ -1,0 +1,32 @@
+FILE Seurat_object_TGFB_Perturb_seq.rds 
+Seurat 5.3.1 
+class Seurat 
+An object of class Seurat 
+33525 features across 236606 samples within 1 assay 
+Active assay: RNA (33525 features, 2000 variable features)
+ 2 layers present: counts, data
+
+ASSAY RNA Assay 
+  layer counts dim 33525 x 236606 | integer TRUE | max 374.00 | class dgCMatrix
+  UMI/cell median 3873  genes/cell median 2332
+  layer data dim 33525 x 236606 | integer FALSE | max 6.74 | class dgCMatrix
+
+META columns: orig.ident, nCount_RNA, nFeature_RNA, sample, cell_type, pathway, percent.mito, sample_ID, Batch_info, bc1_well, bc2_well, bc3_well, guide, gene, mixscale_score 
+  orig.ident: 24 levels | 92=18682; 91=18558; 83=17308; 82=16942; 94=16074; 84=15079; 93=14530; 95=13787; 96=12981; 80=10328; 79=9950; 89=9920
+  nCount_RNA numeric: min 542 median 3.87e+03 max 8.5e+04 NA 0
+  nFeature_RNA numeric: min 501 median 2.33e+03 max 9.84e+03 NA 0
+  sample: 6 levels | A549_TGFB1=63123; HT29_TGFB1=58808; HAP1_TGFB1=56137; K562_TGFB1=22987; MCF7_TGFB1=20341; BXPC3_TGFB1=15210
+  cell_type: 6 levels | A549=63123; HT29=58808; HAP1=56137; K562=22987; MCF7=20341; BXPC3=15210
+  pathway: 1 levels | TGFB1=236606
+  percent.mito numeric: min 0 median 4.34 max 20 NA 0
+  sample_ID: 16 levels | sample_8=15331; sample_7=15327; sample_2=15222; sample_6=15218; sample_16=15148; sample_4=15008; sample_3=14970; sample_5=14928; sample_15=14866; sample_14=14854; sample_10=14652; sample_9=14564
+  Batch_info: 2 levels | Rep1=129917; Rep2=106689
+  bc1_well: 25 levels | NA=129917; H6=6997; H8=6888; H5=6741; H7=6473; H2=5791; G5=5751; H4=5657; H3=5628; G7=5597; G8=5565; G6=5157
+  bc2_well: 97 levels | NA=129917; H9=1312; H7=1287; D4=1276; H10=1274; D10=1272; H12=1267; B3=1254; E8=1249; B6=1246; A1=1241; H6=1235
+  bc3_well: 97 levels | NA=129917; B3=1285; D6=1272; C12=1258; E11=1241; B1=1234; D7=1233; D9=1233; D8=1228; C7=1227; C6=1215; E10=1215
+  guide: 170 levels | HRASg2=5367; RUNX3g2=5049; SMAD3g1=4800; SMURF1g2=4691; RUNX1g2=4154; HRASg1=4019; SMURF1g1=3981; RUNX1g1=3732; PAK1g3=3684; HDAC5g3=3628; SMAD9g1=3571; RUNX1g3=3440
+  gene: 53 levels | HRAS=12166; SMURF1=12094; RUNX1=11326; NT=9809; HDAC5=7989; PAK1=7933; SMAD2=7592; SMAD3=7284; TGFBR2=6557; AKT1=6501; PRKCA=6469; SMURF2=5968
+  mixscale_score numeric: min -4.81 median 1 max 9.7 NA 0
+
+reductions:  
+DONE
