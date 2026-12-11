@@ -1,0 +1,4 @@
+truth	kind	n_cells	levels
+KD_PERK	main	10000	0:5000;1:5000
+KD_IRE1	main	10000	0:5000;1:5000
+KD_ATF6	main	10000	0:5000;1:5000

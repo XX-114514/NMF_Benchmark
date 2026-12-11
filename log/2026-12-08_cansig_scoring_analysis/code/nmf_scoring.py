@@ -16,6 +16,7 @@ nmf_scoring.py —— 适配 NMF 的评分（计划见 docs/NMF适配评分计�
       · η² 和基因数只作标注，可评标准改为"患者内一致性"（COHERENCE_*）；
       · 真值之间的冗余阈值降到 0.4（REDUNDANT_TRUTH），程序之间仍是 0.5（REDUNDANT_PROGRAM）。
     具体数值（0.4、分半次数、95% 分位数等）仍是 Claude 选的，没有逐项经过用户确认。
+  - v1.3：v1.2 的可评标准没有筛掉任何真值。用户 2026-12-08 说"可以补做筛查"，Claude 加上信度下限 MIN_RELIABILITY = 0.5。
 """
 import numpy as np
 from scipy.optimize import linear_sum_assignment
@@ -31,6 +32,8 @@ SECONDARY_FRAC = 0.5      # "明显命中"的相对门槛：相关值不低于�
                           #   （单元测试中发现：不加这一条，刚过阈值的偶然命中会把"恢复"误判为"拆分"或"被合并"）
 COHERENCE_SPLITS = 20     # 患者内一致性：把真值基因随机分成两半的次数
 COHERENCE_QUANTILE = 0.95 # 真值的一致性要超过随机基因集一致性的这个分位数才算"可评"
+MIN_RELIABILITY = 0.5     # v1.3：真值打分的患者内信度（由分半一致性按 Spearman–Brown 公式换算）不低于它才算"可评"
+                          #   （Claude 选定。v1.2 只用上一条，结果 26 个真值全部可评，不起筛选作用；用户 12-08 同意补做筛查）
 
 
 # ------------------------------------------------------------------ 相关
@@ -206,3 +209,14 @@ def classify(R, tau, PP, TT, assigned=None):
             truth_cls.append("恢复")
     prog_cls = ["已匹配" if strong[:, k].any() else "未匹配" for k in range(K)]
     return truth_cls, prog_cls, hit, strong
+
+
+# ------------------------------------------------------------------ 真值的信度
+def spearman_brown(r_half):
+    """分半相关 → 整个签名打分的信度：2r / (1 + r)。负的分半相关记 0。
+
+    例：两半的相关 0.33 → 信度 0.5；0.5 → 0.67；0.8 → 0.89。
+    含义：信度是"同一个程序再测一次"能得到的相关的上限的平方；信度 0.5 时，任何程序与这个真值的相关最多约 0.71。
+    """
+    r = np.clip(np.asarray(r_half, dtype=float), 0, None)
+    return 2 * r / (1 + r)

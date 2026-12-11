@@ -1,0 +1,5 @@
+scenario	truth	family	n_cells	n_samples	levels	ceiling	ceiling_up
+jiang_tgfb	KO_TGFBR1	response	372	6	0:186;1:186	0.3659063976839967	0.19714313912230633
+jiang_tgfb	KO_TGFBR2	response	372	6	0:186;1:186	0.3015228962000291	0.11015742273587155
+jiang_tgfb	off_vs_NT	response	558	6	0:186;1:372	0.30217798290407577	0.178233555092702
+jiang_tgfb	off_vs_rest	contrast	9834	6	0:9462;1:372	0.11328034332171717	0.06464121816348074

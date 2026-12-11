@@ -1,0 +1,4 @@
+scenario	truth	design	pathway	source	primary	n_genes	n_genes_in_hvg	n_on	n_off	sep	evaluable	null_mean_r	tau_K5	tau_K10	truth_extra_rest_vs_off	note
+jiang_tnfa	TNFA_pathway_intact|de	TNFA_pathway_intact	TNFA	de	True	50	33	174	174	0.6852333283992182	True	0.07175404146536567	0.20149442471183865	0.2122364139780165	0.15151429727776403	相关 0.39–0.16
+jiang_tnfa	TNFA_pathway_intact|HALLMARK_TNFA_SIGNALING_VIA_NFKB	TNFA_pathway_intact	TNFA	db	True	194	83	174	174	0.406127769286711	True	0.05378403882380874	0.1834704514046735	0.19532965608763972	0.09546822433040802	集合共 200 个基因
+jiang_tnfa	TNFA_pathway_intact|TNFA_program1_down	TNFA_pathway_intact	TNFA	jiang	True	50	31	174	174	0.43187551459229284	True	0.08174015684029853	0.21622661592768047	0.22650095526671418	0.1114161143444317	表中共 300 个基因，取数据中存在的前 50 个

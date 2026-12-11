@@ -1,0 +1,4 @@
+scenario	truth	family	n_cells	n_samples	levels	ceiling	ceiling_up
+adamson_upr	KD_PERK	factorial	10000	1	0:5000;1:5000	0.5101662456148521	0.5198159396622054
+adamson_upr	KD_IRE1	factorial	10000	1	0:5000;1:5000	0.34925602035736825	0.15682593389883773
+adamson_upr	KD_ATF6	factorial	10000	1	0:5000;1:5000	0.4726543660394464	0.12162837447246168

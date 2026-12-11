@@ -1,0 +1,18 @@
+{
+  "scenario": "adamson_upr",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/adamson_upr.h5ad",
+  "n_genes": 4000,
+  "n_cells": 10000,
+  "n_samples": 1,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "83437ba72314c06100c7df2acc2adebbc4ac68b7401e6b0aef5cb38d565b9619",
+    "cells.txt": "056a11f1bc856ca6ba902366024820c00e9fe9765a9db13162982b81a0385af4",
+    "counts_genes_x_cells.mtx": "02c9cbfb93168b4d01a48ee90d86824dd84043b247cb0507f13ad0350503623a",
+    "genes.txt": "1fb1dde1088b42e36d058890f5163ee4caa61bc80ab4f34d8ec5484c540d2428"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scenario": "cook_ovca420",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/cook_ovca420.h5ad",
+  "n_genes": 4000,
+  "n_cells": 5231,
+  "n_samples": 1,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "af1ce0b251dba0cc35eb23a2e8e69a7c9f0a545de5415374511e31b2c08818b5",
+    "cells.txt": "e86437912cef8103c893e4785abd5680b4c02e96e566a10fa5cd1e626b44fcbe",
+    "counts_genes_x_cells.mtx": "69009b6bda0a1c5d66b9bbdc180e3d0aaf5c44a0b08ddc68a84cdc0e33f18dd9",
+    "genes.txt": "a8026168037e45dd20165e461e787b9de2fe176da294cafac66a1e9075f97d43"
+  }
+}

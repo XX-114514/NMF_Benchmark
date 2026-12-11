@@ -1,0 +1,18 @@
+{
+  "scenario": "norman2019",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/norman2019.h5ad",
+  "n_genes": 4000,
+  "n_cells": 9954,
+  "n_samples": 8,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "befaa461554c370836c3151198552147783b08f6012818d60f181bb324f9af21",
+    "cells.txt": "fe7036b560100647f0f137aa464f7a881ea65e74179bcec2232af2943a09b32b",
+    "counts_genes_x_cells.mtx": "dbbafbb7a3524c2c072ff61c273e756c00113e069152370774cc68bcf0800f78",
+    "genes.txt": "d6824f5e3378e0c94314daafe5e7a24053a786a9c6d41f19a70d7c68a2cb9867"
+  }
+}

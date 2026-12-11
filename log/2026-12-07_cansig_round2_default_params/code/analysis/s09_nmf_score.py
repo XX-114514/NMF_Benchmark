@@ -1,5 +1,5 @@
 """
-s09_nmf_score.py —— 适配 NMF 的评分（v1.2），对一个"签名集 × 发现场景"的全部运行打分
+s09_nmf_score.py —— 适配 NMF 的评分（v1.3），对一个"签名集 × 发现场景"的全部运行打分
 
 与 s05（CanSig 评分）的关系：打分数据、真值、签名的取法（前 50 基因、scanpy score_genes）完全相同，
 读取运行的代码直接复用 s05.iter_signatures；不同的只是"活性向量 → 得分"这一步（公式在 scoring/nmf_scoring.py）。
@@ -22,13 +22,14 @@ s09_nmf_score.py —— 适配 NMF 的评分（v1.2），对一个"签名集 × 
    每种 mode 都用同一种相关去算：真值–程序、真值–随机集（零分布）、真值–真值、程序–程序。
  5 真值筛查：η²、可用基因数只作标注；"可评"的标准是患者内一致性 ——
    把真值基因随机分成两半各打一次分，算两半之间的 within_noaxis 相关（20 次取平均）；
-   它要超过"随机基因集同样分两半"的 95% 分位数。
+   它要超过"随机基因集同样分两半"的 95% 分位数（v1.2）；并且换算成的信度（Spearman–Brown：2r/(1+r)）不低于 0.5（v1.3 补加，
+   因为只用前一条时 26 个真值全部可评）。信度分三档：低 < 0.5 ≤ 中 < 0.7 ≤ 高。一个组合里没有可评真值时，只输出"全部真值"的结果。
  6 每个运行、每种视图、每种 mode、每个真值集合（全部 / 可评）：全局匹配 → 原始得分 S → 用同一 K 的零分布校准 → 失败分类。
    视图：S-spec（特异性取前 50 基因，主视图）、S-raw（原始载荷取前 50）、S-native（方法自己输出的签名：GeneNMF 和 CanSig 的锚点方法）、
          H（方法自己的使用度；只有发现场景 = 打分场景时才有）。
    注意：H 的零分布用的也是随机基因集打分，对 H 不一定合适，H 视图的校准得分只作参考。
 
-用法：python -I s09_nmf_score.py <签名集> <发现场景>
+用法：python -I s09_nmf_score.py <签名集> <发现场景> [运行目录名，默认 runs]
 输出：reports/nmf_scores/<签名集>__<发现场景>/
         truth_screening.tsv  每个真值的标注和是否可评
         null.tsv             每种 mode × 真值集合 × K 的 μ0、sd0 和各真值的命中阈值
@@ -59,9 +60,10 @@ VIEW = {"specificity": "S-spec", "raw": "S-raw", "method_native": "S-native"}
 
 def main():
     set_name, scenario = sys.argv[1], sys.argv[2]
+    runs_dir = sys.argv[3] if len(sys.argv) > 3 else "runs"          # 探索性实验：runs_explore → 输出到 reports/nmf_scores_explore
     cfg = s05.SIGNATURE_SETS[set_name]
     k, scoring = cfg["k"], cfg["scoring"]
-    out = ROOT / "reports/nmf_scores" / f"{set_name}__{scenario}"
+    out = ROOT / ("reports/nmf_scores" + runs_dir[4:]) / f"{set_name}__{scenario}"
     out.mkdir(parents=True, exist_ok=True)
     corrs = s05.load_module("cansig_corrs", s05.CANSIG / "corrs.py")
     rng = np.random.default_rng(0)
@@ -153,7 +155,9 @@ def main():
     scr["note_patient_dominated"] = scr.eta2_patient > ns.ETA2_PATIENT          # 只标注
     scr["note_few_genes"] = scr.n_genes_available < ns.MIN_TRUTH_GENES          # 只标注
     scr["flag_redundant_pair"] = scr.max_corr_other_truth_noaxis >= ns.REDUNDANT_TRUTH
-    scr["evaluable"] = scr.coherence_noaxis > coh_thr
+    scr["reliability"] = ns.spearman_brown(coh_n)                               # 整个签名打分的患者内信度
+    scr["reliability_tier"] = pd.cut(scr.reliability, [-1, ns.MIN_RELIABILITY, 0.7, 2], labels=["低", "中", "高"], right=False).astype(str)
+    scr["evaluable"] = (scr.coherence_noaxis > coh_thr) & (scr.reliability >= ns.MIN_RELIABILITY)
     scr.to_csv(out / "truth_screening.tsv", sep="\t")
     ev = scr.evaluable.to_numpy()
     truth_sets = {"all": np.ones(m, bool)}
@@ -206,11 +210,11 @@ def main():
                                               best_truth=gt_names[int(Rm[:, j].argmax())], best_R=float(Rm[:, j].max())))
 
     n_runs = 0
-    for source, method, K, seed, how, sigs in s05.iter_signatures(scenario, KS):
+    for source, method, K, seed, how, sigs in s05.iter_signatures(scenario, KS, runs_dir):
         meta = dict(source=source, method=method, scenario=scenario, K=K, delta_k=K - k, seed=seed)
         score_one(meta, VIEW[how], *activity(sigs)); n_runs += 1
     if scenario == scoring:                                    # H 视图：只有在自己的数据上才有
-        for d in sorted((ROOT / "runs" / scenario).glob("*/K*_s*")):
+        for d in sorted((ROOT / runs_dir / scenario).glob("*/K*_s*")):
             K, seed = int(d.name.split("_s")[0][1:]), int(d.name.split("_s")[1])
             if K in KS and (d / "check.json").exists() and (d / "H.tsv.gz").exists():
                 H = pd.read_csv(d / "H.tsv.gz", sep="\t", index_col=0).T.loc[cells]

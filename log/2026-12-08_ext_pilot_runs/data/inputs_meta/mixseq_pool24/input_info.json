@@ -1,0 +1,18 @@
+{
+  "scenario": "mixseq_pool24",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/mixseq_pool24.h5ad",
+  "n_genes": 4000,
+  "n_cells": 9951,
+  "n_samples": 24,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "15d04377fe354aa137ece77dd2095e2f08ac7faeded4d911077218dbd74d1442",
+    "cells.txt": "ef3b40c0f2d9b42410603de2f1ac9cc5be46a01a3a412da23477900ccc7f4442",
+    "counts_genes_x_cells.mtx": "88706fd3dc60ff126d766e5499d0c26ba9b9e6b4fd216658b624152132321de7",
+    "genes.txt": "627543fd1bc2c8e138b7e622af88e3b6d228d8578270fb0ae1634f2a00afc6df"
+  }
+}

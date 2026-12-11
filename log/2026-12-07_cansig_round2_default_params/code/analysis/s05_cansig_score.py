@@ -81,9 +81,9 @@ def formula_score(corr, gts, sigs):
     return total / len(gts)
 
 
-def iter_signatures(scenario, Ks):
-    """逐个产生 (来源, 方法, K, 种子, 提取方式, 签名 DataFrame)。"""
-    root = ROOT / "runs" / scenario
+def iter_signatures(scenario, Ks, runs_dir="runs"):
+    """逐个产生 (来源, 方法, K, 种子, 提取方式, 签名 DataFrame)。runs_dir：运行所在的目录名（探索性实验用 runs_explore）。"""
+    root = ROOT / runs_dir / scenario
     for d in sorted(root.glob("*/K*_s*")):
         K, seed = int(d.name.split("_s")[0][1:]), int(d.name.split("_s")[1])
         if K not in Ks or not (d / "check.json").exists():
@@ -95,7 +95,7 @@ def iter_signatures(scenario, Ks):
             W2 = pd.read_csv(d / "W_density0.1.tsv.gz", sep="\t", index_col=0)
             for how in ("specificity", "raw"):
                 yield "ours", d.parent.name + "_density0.1", K, seed, how, nmf_signatures(W2, how)
-    for f in sorted(root.glob("GeneNMF*/seed*/n*/metasigs.csv")):       # GeneNMF 与 GeneNMF_default
+    for f in sorted(list(root.glob("GeneNMF*/seed*/n*/metasigs.csv")) + list(root.glob("*_mp/seed*/n*/metasigs.csv"))):   # GeneNMF；探索实验的元程序
         K, seed = int(f.parent.name[1:]), int(f.parent.parent.name[4:])
         if K in Ks:
             yield "ours", f.parent.parent.parent.name, K, seed, "method_native", pd.read_csv(f).dropna(axis=1, how="all")

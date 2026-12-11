@@ -1,0 +1,18 @@
+{
+  "scenario": "sciplex2_a549",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/sciplex2_a549.h5ad",
+  "n_genes": 4000,
+  "n_cells": 9990,
+  "n_samples": 1,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "34c82822d6da10ec83a0f13454c29387b2f20b6e7823d27e06e5325c42ffb98d",
+    "cells.txt": "be2bc98fb1a308ada6f1cf537a57db7169a0f3c7e411095b2f83e8a6b0bbe183",
+    "counts_genes_x_cells.mtx": "e1e0f62a7f51ef3054dc1a7b1300d05f621ae83151b49a64aa0478fe18a3a7ac",
+    "genes.txt": "e0568c362f8d2570457b5cfd698c08b500326f54c149bd1c96130aaa2f4436ba"
+  }
+}

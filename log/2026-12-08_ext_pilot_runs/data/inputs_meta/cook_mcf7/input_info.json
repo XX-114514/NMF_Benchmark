@@ -1,0 +1,18 @@
+{
+  "scenario": "cook_mcf7",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/cook_mcf7.h5ad",
+  "n_genes": 4000,
+  "n_cells": 7457,
+  "n_samples": 1,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "all cells passing QC (perturbation scenario)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "f5f9a40618ecb91488790f02cd56394d3aa989ecc0ac101063fec692cc6f2e44",
+    "cells.txt": "89b3120d6118c145a29bd84f3eb9d433575045864e9bc5143ae7928d5470606c",
+    "counts_genes_x_cells.mtx": "ef8dd6ef89267cb4b584860c0147a97a945ae385dda7e60dc5f847f4b5b48c5c",
+    "genes.txt": "35a0dd61ecd2d4856ecf1ce2607619f2f9f940ec593a65b265dfacd3b50bcb4f"
+  }
+}

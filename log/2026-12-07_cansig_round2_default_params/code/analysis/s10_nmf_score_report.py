@@ -66,17 +66,17 @@ def main():
                      for f in sorted(IN.glob("*__*/truth_screening.tsv"))], ignore_index=True)
     scr["sigset"] = scr.combo_dir.str.split("__").str[0]
     sc = label(read("scores_long")); pt = label(read("per_truth")); pp = label(read("per_program"))
-    lines = ["# 适配 NMF 的评分（v1.2）汇总", "",
+    lines = ["# 适配 NMF 的评分（v1.3）汇总", "",
              "> 本文件由 `analysis/s10_nmf_score_report.py` 自动生成。评分设定最初都是 Claude 的建议值；",
-             "> 用户 2026-12-08 决定：同时报告两种基线，筛查和冗余按 Claude 推荐的做。详见 `docs/NMF适配评分计划.md` 第 10、12 节。", ""]
+             "> 用户 2026-12-08 决定：同时报告两种基线，筛查和冗余按 Claude 推荐的做；同日同意补做筛查（v1.3 加信度下限 0.5，数值为 Claude 选定）。详见 `docs/NMF适配评分计划.md` 第 10、12 节。", ""]
 
     # ---- T1 真值筛查（同一个签名集在各发现场景下是同一份打分数据，结果相同，取第一份）
     t1 = scr.drop_duplicates(["sigset", "truth"]).set_index(["sigset", "truth"])[
-        ["n_genes_available", "eta2_patient", "corr_with_axis_within", "coherence_noaxis", "coherence_threshold",
+        ["n_genes_available", "eta2_patient", "corr_with_axis_within", "coherence_noaxis", "coherence_threshold", "reliability", "reliability_tier",
          "max_corr_other_truth_noaxis", "most_similar_truth", "note_patient_dominated", "note_few_genes", "flag_redundant_pair", "evaluable"]]
     t1.to_csv(OUT / "T1_truth_screening.tsv", sep="\t")
     lines += ["## T1 真值筛查", "",
-              "`evaluable` = 患者内一致性（coherence_noaxis）超过随机基因集的 95% 分位数（coherence_threshold）。η² 和基因数只是标注。", "",
+              "`evaluable` = 患者内一致性（coherence_noaxis）超过随机基因集的 95% 分位数（coherence_threshold），并且信度（reliability = 2r/(1+r)）≥ 0.5。η² 和基因数只是标注。", "",
               md(t1.reset_index().set_index("sigset"), 2), ""]
 
     # ---- T2 方法 × 组合：S_adj（两种基线 + 合并对照）
@@ -93,8 +93,19 @@ def main():
     over = pd.DataFrame({f"S_adj {m}": wide[m]["平均"] for m in MODES})
     over["原始 S within"] = agg[(agg["mode"] == "within") & (agg.truth_set == "all")].groupby("label").S.mean()
     over["原始 S pooled"] = agg[(agg["mode"] == "pooled") & (agg.truth_set == "all")].groupby("label").S.mean()
-    ev = agg[(agg["mode"] == "within_noaxis") & (agg.truth_set == "evaluable")].groupby("label").S_adj.mean()
-    over["S_adj within_noaxis（仅可评真值，只含有不可评真值的组合）"] = ev
+    # 仅可评真值：全部可评的签名集用"全部真值"的结果，部分可评的用"可评"子集的结果，一个都不可评的签名集不参加
+    n_ev = t1.reset_index().groupby("sigset").evaluable.agg(["sum", "size"])
+    use = {s: ("all" if r["sum"] == r["size"] else "evaluable") for s, r in n_ev.iterrows() if r["sum"] > 0}
+    agg["sigset"] = agg.combo.str.split("|").str[0]
+    agg_ev = agg[agg.sigset.map(use) == agg.truth_set]
+    agg_ev.to_csv(OUT / "T2_scores_evaluable_long.tsv", sep="\t", index=False)
+    wide_ev = {}
+    for mode in MODES:
+        w = agg_ev[agg_ev["mode"] == mode].pivot(index="label", columns="combo", values="S_adj").reindex(order)
+        w["平均"] = w.mean(axis=1); w.to_csv(OUT / f"T2_Sadj_{mode}_evaluable.tsv", sep="\t"); wide_ev[mode] = w
+    for mode in MODES:
+        over[f"仅可评真值 S_adj {mode}"] = wide_ev[mode]["平均"]
+    over["仅可评真值的组合数"] = wide_ev["within"].drop(columns="平均").notna().sum(axis=1)
     over["组合数"] = wide["within"].drop(columns="平均").notna().sum(axis=1)
     over = over.sort_values("S_adj within_noaxis", ascending=False)
     over.to_csv(OUT / "T2_overall.tsv", sep="\t")
@@ -102,7 +113,10 @@ def main():
               "注意：不同方法覆盖的组合数可能不同（见最后一列），平均值只在组合数相同的方法之间可比。", "", md(over), "",
               "### T2a 各组合的 S_adj，基线 = 匹配表达量并去掉通用轴（within_noaxis）", "", md(wide["within_noaxis"]), "",
               "### T2b 各组合的 S_adj，基线 = 匹配表达量（within）", "", md(wide["within"]), "",
-              "### T2c 各组合的 S_adj，合并相关（pooled，CanSig 式，对照）", "", md(wide["pooled"]), ""]
+              "### T2c 各组合的 S_adj，合并相关（pooled，CanSig 式，对照）", "", md(wide["pooled"]), "",
+              "### T2d 仅可评真值：各组合的 S_adj（within_noaxis）", "",
+              "签名集的处理：" + "；".join(f"{s} 用{'全部真值' if u == 'all' else '可评子集'}" for s, u in use.items())
+              + "；" + "、".join(s for s in n_ev.index if s not in use) + " 没有可评真值，不参加。", "", md(wide_ev["within_noaxis"]), ""]
 
     fig, axes = plt.subplots(1, 2, figsize=(15, 0.28 * len(order) + 2), sharey=True)
     for ax, mode in zip(axes, ["within_noaxis", "within"]):
@@ -155,12 +169,16 @@ def main():
     c = cs.groupby(["label", "combo", "delta_k"]).sc_code.median().groupby(["label", "combo"]).mean().rename("CanSig 得分")
     t6 = pd.concat([c] + [agg[(agg["mode"] == m) & (agg.truth_set == "all")].set_index(["label", "combo"]).S_adj.rename(f"S_adj {m}") for m in MODES],
                    axis=1).dropna()
+    t6e = pd.concat([c, agg_ev[agg_ev["mode"] == "within_noaxis"].set_index(["label", "combo"]).S_adj.rename("仅可评真值 S_adj within_noaxis")],
+                    axis=1).dropna()
+    rank_ev = t6e.groupby("label").mean().corr(method="spearman")
+    rank_ev.to_csv(OUT / "T6_rank_correlation_evaluable.tsv", sep="\t")
     by_m = t6.groupby("label").mean()
     rank_all = by_m.corr(method="spearman")
     rank_combo = t6.groupby("combo").apply(lambda x: x.corr(method="spearman")["CanSig 得分"]).drop(columns="CanSig 得分")
     rank_all.to_csv(OUT / "T6_rank_correlation_overall.tsv", sep="\t"); rank_combo.to_csv(OUT / "T6_rank_correlation_by_combo.tsv", sep="\t")
     lines += ["## T6 方法排序与 CanSig 得分的一致性（Spearman 秩相关）", "", "### 全部组合平均后的方法排序", "", md(rank_all), "",
-              "### 各组合内", "", md(rank_combo), ""]
+              "### 各组合内", "", md(rank_combo), "", "### 仅可评真值（CanSig 得分也只在这些组合上平均）", "", md(rank_ev), ""]
 
     # ---- T7 跨种子共识、cNMF density 0.1、种子间波动
     e = primary(sc); e = e[(e["mode"] == "within_noaxis") & (e.truth_set == "all") & e.delta_k.isin([0, 1, 2]) & (e.source == "ours")]

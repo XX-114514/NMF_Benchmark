@@ -1,0 +1,18 @@
+{
+  "scenario": "tirosh_oligodendroglioma",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/tirosh_oligodendroglioma.h5ad",
+  "n_genes": 4000,
+  "n_cells": 2475,
+  "n_samples": 6,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "038ea43263bf5293d8212c11d59c59cc990cb20c321d95c2940fe9dff55238c2",
+    "cells.txt": "20d5c52f2da5afc0285619ab7ecf3c651b1d81ddc626aa57349ce59fe7fb2dc8",
+    "counts_genes_x_cells.mtx": "95b56eea22ecb2a18e2907019c3238419960175b13394c8a39d64ac236939991",
+    "genes.txt": "2c9bcc703f0ba41901c43c2ea4e14165278cfda7e347fa9a51f5f79190f9c5ef"
+  }
+}

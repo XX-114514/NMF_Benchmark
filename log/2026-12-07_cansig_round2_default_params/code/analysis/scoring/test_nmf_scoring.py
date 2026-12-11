@@ -101,4 +101,7 @@ Rm = ns.spearman_within(ns_T[:, :2], ns_T[:, [0]], sample)[0]
 tc10 = ns.classify(Rm, np.array([0.1, 0.1]), np.eye(1), tt[:2, :2])[0]
 assert "被合并" not in tc10, tc10
 
+# 例 11（v1.3）：Spearman–Brown 信度
+assert np.allclose(ns.spearman_brown([1/3, 0.5, 0.8, -0.2]), [0.5, 2/3, 0.8/0.9, 0.0])
+
 print("全部通过")
