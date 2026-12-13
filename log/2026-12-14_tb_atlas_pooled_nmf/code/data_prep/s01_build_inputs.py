@@ -89,10 +89,44 @@ def sha256(path):
     return h.hexdigest()
 
 
+CANSIG_MIN_CELLS_SAMPLE = 50   # Claude 定：对应 CanSig 删掉 G1 细胞 ≤ 50 的样本；小样本的细胞仍留在输入里，只是不参与 HVG 计算
+CANSIG_RULE = ("CanSig rule (user decision 2026-12-14): X = log2(1 + counts/library*1e5) as in CanSig preprocessing; candidate genes "
+               "detected in >= 0.1% of cells (CanSig min-cells filter) and not excluded (mt/ribo/sex/VDJ, same as main); "
+               f"scanpy highly_variable_genes(flavor='seurat' default, n_top_genes={N_HVG}, batch_key='sample'); "
+               f"samples with < {CANSIG_MIN_CELLS_SAMPLE} cells left out of the HVG computation only")
+
+
+def cansig_hvg(X, lib, sample, eligible, det_all):
+    """CanSig 的 HVG 规则（../cansig_pilot/data_prep/s01_preprocess_cansig.py 第 8、10 步和 subsample.py）。返回 (hvg 列号, 每个基因的 scanpy 输出)。"""
+    import anndata as ad
+    import scanpy as sc
+    cand = eligible & (det_all >= 0.001 * X.shape[0])
+    gi = np.flatnonzero(cand)
+    vc = pd.Series(sample).value_counts()
+    keep_cells = np.flatnonzero(np.isin(sample, vc[vc >= CANSIG_MIN_CELLS_SAMPLE].index))
+    Y = (sp.diags(1e5 / lib[keep_cells]) @ X[keep_cells][:, gi]).tocsr().astype(np.float32)
+    Y.data = np.log2(1 + Y.data)
+    A = ad.AnnData(Y, obs=pd.DataFrame({"sample": sample[keep_cells]}, index=[str(i) for i in keep_cells]))
+    A.var_names = [str(i) for i in gi]
+    h = sc.pp.highly_variable_genes(A, n_top_genes=N_HVG, batch_key="sample", inplace=False)
+    print(f"[HVG] CanSig 规则：候选 {len(gi)} 个基因（检出 ≥ 0.1% 且未排除），{len(keep_cells)} 个细胞、"
+          f"{int((vc >= CANSIG_MIN_CELLS_SAMPLE).sum())} 个样本参与；选中 {int(h['highly_variable'].sum())} 个", flush=True)
+    hv = gi[h["highly_variable"].to_numpy()]
+    assert len(hv) == N_HVG, len(hv)
+    extra = pd.DataFrame(index=np.arange(X.shape[1]), columns=["cansig_candidate", "means", "dispersions_norm",
+                                                               "highly_variable_nbatches", "highly_variable_intersection"])
+    extra["cansig_candidate"] = cand
+    for c in ["means", "dispersions_norm", "highly_variable_nbatches", "highly_variable_intersection"]:
+        if c in h.columns:
+            extra.loc[gi, c] = h[c].to_numpy()
+    return np.sort(hv), extra
+
+
 def main():
     comp = sys.argv[1]
     variant = sys.argv[2] if len(sys.argv) > 2 else ""
-    assert variant in ("", "g30", "dev"), variant
+    assert variant in ("", "g30", "dev", "g30s"), variant
+    g30_cells = variant in ("g30", "g30s")   # g30s：细胞和候选基因与 g30 完全相同，只换 HVG 规则
     if variant:
         SCENARIOS[comp] = [(n + "_" + variant, d) for n, d in SCENARIOS[comp]]
     t0 = time.time()
@@ -110,7 +144,7 @@ def main():
     major[core] = strs(CORE, "legacy_major_celltype_v7")[row[core]]
     elig[core] = np.array([str(x).lower() == "true" for x in strs(CORE, "legacy_strict_major_eligible_v7")[row[core]]])
     sel = np.flatnonzero(core & elig & np.isin(major, list(COMP[comp])))
-    if variant == "g30":
+    if g30_cells:
         src_sel = strs(V1, "source")[sel]
         n_before = len(sel)
         sel = sel[~np.isin(src_sel, EXCLUDE_G30)]
@@ -145,7 +179,7 @@ def main():
     # ---- 2) 读表达矩阵（只保留 53 个来源共有的基因）----
     z = zarr.open_group(V1, mode="r", zarr_format=2)
     vidx = np.array([str(x) for x in z["var"]["_index"][:]])
-    if variant == "g30":
+    if g30_cells:
         source_order = json.loads(str(z["uns"]["source_order"][...]))
         used = sorted(set(meta["source"]))
         meas = z["varm"]["measured_in_source"][:][:, [source_order.index(s) for s in used]]
@@ -207,7 +241,10 @@ def main():
         reason = np.array([exclusion_reason(g, drop_ig_const) for g in genes], dtype=object)
         eligible = reason == ""
         ntop = np.zeros(len(genes), int); ranks = []
-        for s in hvg_sources:
+        if variant == "g30s":
+            hvg_idx, hvg_extra = cansig_hvg(X, lib, meta["sample"].to_numpy(), eligible, det_all)
+            ntop[:] = -1; ranks = [np.full(len(genes), np.nan)]
+        for s in (hvg_sources if variant != "g30s" else []):
             v = var_by_src[s].copy()
             v[~eligible | (det_by_src[s] < 3)] = -np.inf
             order = np.argsort(-v, kind="stable")
@@ -215,12 +252,18 @@ def main():
             rk[~np.isfinite(v)] = len(genes) + 1          # 该来源内不参与排名的基因：名次记为最后
             ranks.append(rk); ntop += (rk <= N_HVG)
         med_rank = np.median(np.vstack(ranks), axis=0)
-        key = np.lexsort((genes, med_rank, -ntop))        # 先 ntop 降序，再名次中位数升序，最后按基因名
-        key = key[eligible[key] & (det_all[key] > 0)]
-        hvg_idx = np.sort(key[:N_HVG])                    # 保持原来的基因顺序
+        if variant != "g30s":
+            key = np.lexsort((genes, med_rank, -ntop))        # 先 ntop 降序，再名次中位数升序，最后按基因名
+            key = key[eligible[key] & (det_all[key] > 0)]
+            hvg_idx = np.sort(key[:N_HVG])                    # 保持原来的基因顺序
         is_hvg = np.zeros(len(genes), bool); is_hvg[hvg_idx] = True
-        pd.DataFrame({"gene": genes, "is_hvg": is_hvg, "n_sources_in_top4000": ntop, "median_rank_across_sources": med_rank,
-                      "n_cells_detected": det_all, "excluded_reason": reason}).to_csv(out / "hvg_table.tsv", sep="\t", index=False)
+        ht = pd.DataFrame({"gene": genes, "is_hvg": is_hvg, "n_sources_in_top4000": ntop, "median_rank_across_sources": med_rank,
+                           "n_cells_detected": det_all, "excluded_reason": reason})
+        if variant == "g30s":   # 换成 scanpy 输出的排名依据（n_sources/median_rank 两列记为 -1 / NaN，不适用）
+            ht = ht.drop(columns=["n_sources_in_top4000", "median_rank_across_sources"])
+            for c in hvg_extra.columns:
+                ht[c] = hvg_extra[c].to_numpy()
+        ht.to_csv(out / "hvg_table.tsv", sep="\t", index=False)
         pd.DataFrame({"gene": genes[~eligible], "reason": reason[~eligible], "n_cells_detected": det_all[~eligible]}
                      ).to_csv(out / "excluded_genes.tsv", sep="\t", index=False)
 
@@ -259,11 +302,13 @@ def main():
             count_type="int32 counts as stored in analysis-ready v1 X", counts_are_integer=True,
             cells_rule="all strict-eligible cells, no per-sample minimum, no downsampling, held-out sources included (user decision 2026-12-08)"
                        + (f"; variant g30 drops sources {EXCLUDE_G30} (user decision 2026-12-13)" if variant == "g30" else "")
-                       + ("; variant dev keeps only fold_tb_v1 == dev sources, HVG chosen on dev cells only (user decision 2026-12-14)" if variant == "dev" else ""),
+                       + ("; variant dev keeps only fold_tb_v1 == dev sources, HVG chosen on dev cells only (user decision 2026-12-14)" if variant == "dev" else "")
+                       + (f"; variant g30s = g30 cells and candidate genes (drops {EXCLUDE_G30}) with the CanSig HVG rule (user decision 2026-12-14)" if variant == "g30s" else ""),
             candidate_genes=cand_rule,
-            genes_rule=f"batch-aware HVG by source: top {N_HVG} by (n sources in top {N_HVG} desc, median rank asc); "
-                       f"sources with >= {MIN_CELLS_SOURCE} cells; variance of log1p(CP10k); gene needs >= 3 detected cells in a source",
-            n_sources_in_hvg_ranking=len(hvg_sources),
+            genes_rule=(f"batch-aware HVG by source: top {N_HVG} by (n sources in top {N_HVG} desc, median rank asc); "
+                        f"sources with >= {MIN_CELLS_SOURCE} cells; variance of log1p(CP10k); gene needs >= 3 detected cells in a source")
+                       if variant != "g30s" else CANSIG_RULE,
+            n_sources_in_hvg_ranking=len(hvg_sources) if variant != "g30s" else None,
             excluded_from_hvg=dict(collections.Counter(reason[~eligible])),
             ig_constant_removed=bool(drop_ig_const),
             library_size_rule="sum of counts over the %d candidate genes (column library_size_allgenes)" % len(genes),

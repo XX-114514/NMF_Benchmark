@@ -25,7 +25,8 @@ ROOT = pathlib.Path("<NMFBENCH_ROOT>/tb_atlas")
 OUT = ROOT / "reports/run_status"
 TABLES = sys.argv[1:] or (["quick_tnk", "slow_tnk", "cnmf_tnk", "quick_b", "slow_b", "cnmf_b", "long_b", "long_tnk"]
           + [f"{t}_{c}_g30" for c in ("tnk", "b") for t in ("quick", "slow", "ft", "schpf", "cnmf", "long")]
-          + [f"{t}_{c}_dev" for c in ("tnk", "b") for t in ("quick", "slow", "ft", "schpf", "cnmf", "long")])
+          + [f"{t}_{c}_dev" for c in ("tnk", "b") for t in ("quick", "slow", "ft", "schpf", "cnmf", "long")]
+          + [f"{t}_{c}_g30s" for c in ("tnk", "b") for t in ("quick", "slow", "ft", "schpf", "cnmf", "long")])
 
 
 def slurm_states():

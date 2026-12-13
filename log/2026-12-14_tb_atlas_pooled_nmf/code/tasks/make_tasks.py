@@ -4,6 +4,7 @@ make_tasks.py —— 生成任务表（每行 = 一次运行：场景 × 方法 
 用法：python3 tasks/make_tasks.py        （在 tb_atlas/ 目录下运行；输出 tasks/*.tsv）
       python3 tasks/make_tasks.py g30    只生成 g30 场景的任务表（不改动主场景的表，那些表在运行中的作业里还在用）
       python3 tasks/make_tasks.py dev    只生成 dev 场景（只用开发来源）的任务表
+      python3 tasks/make_tasks.py g30s   只生成 g30s 场景（g30 + CanSig HVG 规则）的任务表
 
 场景（2 个）：tnk_atlas（全量 T+NK）、bplasma_atlas（全量 B+浆细胞）。
   原计划的 bplasma_atlas_noIG（HVG 里去掉 IG 基因）取消：12,498 个共有基因里本来就没有任何 IG 基因，两个场景的输入完全相同。
@@ -38,7 +39,7 @@ def write(name, rows):
     print(f"{name}: {len(rows)} 个任务")
 
 
-if sys.argv[1:] in (["g30"], ["dev"]):
+if sys.argv[1:] in (["g30"], ["dev"], ["g30s"]):
     V = sys.argv[1]  # dev（用户 12-14 "另跑一轮"）：只用 24 个开发来源，与 g30 同样拆表
     # g30 场景（用户 12-13：去掉 7 个缺 IG/TCR 恒定区的来源，候选基因 = 30 个来源共有的 13,779 个）。
     # 方法、K、种子与主场景完全相同（各 161 个任务）。按主场景实测的资源需求拆表：
