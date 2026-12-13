@@ -1,0 +1,8 @@
+task	scenario	method	K	seed
+1	bplasma_atlas	log1pNMF_long	4	1
+2	bplasma_atlas	log1pNMF_long	6	1
+3	bplasma_atlas	log1pNMF_long	8	1
+4	bplasma_atlas	log1pNMF_long	10	1
+5	bplasma_atlas	log1pNMF_long	12	1
+6	bplasma_atlas	log1pNMF_long	15	1
+7	bplasma_atlas	log1pNMF_long	20	1

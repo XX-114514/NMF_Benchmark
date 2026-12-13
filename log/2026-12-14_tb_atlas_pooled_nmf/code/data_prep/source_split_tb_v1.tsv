@@ -1,0 +1,38 @@
+source	dominant_cancer	n_sources_same_cancer	fold
+GSE127465	NSCLC	8	dev
+GSE131907	NSCLC	8	heldout
+GSE132465	Colorectal cancer	5	heldout
+GSE138665	Uveal melanoma	2	heldout
+GSE138709	Intrahepatic cholangiocarcinoma	1	dev
+GSE139829	Uveal melanoma	2	dev
+GSE141526	Basal cell carcinoma	1	dev
+GSE148071	NSCLC	8	heldout
+GSE152048	Osteosarcoma	1	dev
+GSE155698	Pancreatic ductal adenocarcinoma	1	heldout
+GSE159115	Renal cell carcinoma	2	dev
+GSE161529	Breast cancer	1	dev
+GSE162025	Nasopharyngeal carcinoma	1	heldout
+GSE166555	Colorectal cancer	5	dev
+GSE176031	Prostate cancer	2	heldout
+GSE178341	Colorectal cancer	5	heldout
+GSE178481	Renal cell carcinoma	2	heldout
+GSE179994	NSCLC	8	dev
+GSE182109	Diffuse glioma	1	heldout
+GSE183904	Gastric cancer	2	heldout
+GSE184362	Papillary thyroid carcinoma	1	dev
+GSE184880	Ovarian cancer	1	dev
+GSE188711	Colorectal cancer	5	dev
+GSE189357	NSCLC	8	dev
+GSE189889	Acral melanoma	1	dev
+GSE197461	Cervical cancer	2	dev
+GSE200997	Colorectal cancer	5	dev
+GSE201347	Gastric cancer	2	dev
+GSE222315	Bladder cancer	1	dev
+GSE253013	NSCLC	8	dev
+GSE256136	Pancreatic neuroendocrine tumor	1	heldout
+GSE273127	Esophageal cancer	1	dev
+GSE274229	Prostate cancer	2	dev
+GSE274934	NSCLC	8	dev
+GSE288479	NSCLC	8	dev
+GSE297041	Cervical cancer	2	heldout
+GSE299340	Hepatocellular carcinoma	1	dev

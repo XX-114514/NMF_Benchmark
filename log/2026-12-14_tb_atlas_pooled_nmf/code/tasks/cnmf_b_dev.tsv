@@ -1,0 +1,8 @@
+task	scenario	method	K	seed
+1	bplasma_atlas_dev	cNMF	4	1
+2	bplasma_atlas_dev	cNMF	6	1
+3	bplasma_atlas_dev	cNMF	8	1
+4	bplasma_atlas_dev	cNMF	10	1
+5	bplasma_atlas_dev	cNMF	12	1
+6	bplasma_atlas_dev	cNMF	15	1
+7	bplasma_atlas_dev	cNMF	20	1

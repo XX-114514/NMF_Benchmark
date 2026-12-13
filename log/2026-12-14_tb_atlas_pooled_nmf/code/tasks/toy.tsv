@@ -1,0 +1,16 @@
+task	scenario	method	K	seed
+1	toy_tnk	sklearn_fro	4	1
+2	toy_tnk	sklearn_fro_varnorm	4	1
+3	toy_tnk	RcppML	4	1
+4	toy_tnk	LIGER_iNMF	4	1
+5	toy_tnk	sklearn_fro_default	4	1
+6	toy_tnk	sklearn_fro_varnorm_default	4	1
+7	toy_tnk	sklearn_kl	4	1
+8	toy_tnk	sklearn_kl_default	4	1
+9	toy_tnk	fastTopics	4	1
+10	toy_tnk	fastTopics_randinit	4	1
+11	toy_tnk	log1pNMF	4	1
+12	toy_tnk	log1pNMF_randinit	4	1
+13	toy_tnk	scHPF	4	1
+14	toy_tnk	cNMF	4	1
+15	toy_tnk	log1pNMF_long	4	1
