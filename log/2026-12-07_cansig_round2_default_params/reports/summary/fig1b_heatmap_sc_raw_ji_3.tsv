@@ -10,12 +10,14 @@ sklearn_fro_varnorm_default	0.719	0.729	0.829
 cNMF	0.474	0.553	0.707
 RcppML	0.472	0.47	0.642
 NMF_brunet	0.419	0.666	0.675
+NMF_nsNMF	0.262	0.267	0.258
 fastTopics	0.437	0.64	0.592
 fastTopics_randinit	0.437	0.476	0.678
 log1pNMF	0.496	0.471	0.739
 log1pNMF_randinit	0.502	0.632	0.604
 log1pNMF_long	0.486	0.45	0.732
 scHPF	0.437	0.63	0.677
+CoGAPS	0.489	0.533	0.608
 LIGER_iNMF	0.757	0.787	0.805
 Spectra	0.581	0.625	0.551
 GeneNMF	0.786	0.74	0.879

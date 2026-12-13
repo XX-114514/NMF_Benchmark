@@ -29,6 +29,12 @@
 
 K = 2–12；多种子方法 3 个种子。完成的运行 8,028 次（按 `run_info.json` 计，每个场景 298–400 次）。CoGAPS 在这些场景上没有提交。
 
+## Tirosh 输入重建（2026-12-13，用户选方案 A）
+
+Tirosh 少突胶质瘤原先有 77 个任务失败（NMF_brunet、NMF_nsNMF、log1pNMF 三个变体）：HVG 在全部周期的细胞上选，进入 NMF 的只有 G1 细胞；SPC24 只在 35 个 S/G2M 细胞里表达，在输入里整行为 0，R 的 NMF 包拒绝全零行。
+改法：`code/data_prep/e02_make_inputs.py` 加了可选参数 `drop_zero_genes`。Tirosh 新输入为 3999 个基因 × 2475 个细胞，与旧输入只差 SPC24 一行（`data/inputs_meta/tirosh_oligodendroglioma/input_info.json` 的 `dropped_zero_genes`）。
+GeneNMF 读的是另一份输入（全部细胞、全部基因），不受影响；其余 18 个变体共 396 个任务重跑（`tasks/tirosh_*.tsv`），12-13 提交，尚未全部完成。旧结果在服务器上保留，不参与评分。其他 5 个文献签名类场景没有全零基因。
+
 ## 没有上传的部分及如何重建
 
 | 内容 | 服务器上的大小 | 重建方法 |

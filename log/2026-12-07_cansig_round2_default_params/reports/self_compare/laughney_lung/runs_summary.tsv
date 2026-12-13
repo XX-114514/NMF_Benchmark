@@ -1,4 +1,7 @@
 method	K	seed	converged	n_iter	seconds
+CoGAPS	3	1		50000.0	48125.67
+CoGAPS	4	1		50000.0	18296.79
+CoGAPS	5	1		50000.0	19266.97
 LIGER_iNMF	3	1		30.0	2.29
 LIGER_iNMF	3	2		30.0	2.28
 LIGER_iNMF	3	3		30.0	2.25
