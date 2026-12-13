@@ -6,6 +6,8 @@
 >
 > **Current stage**: defining the research question and benchmark design. The benchmark has not been run yet, so nothing below is a performance result.
 >
+> **Latest (2026-12-14)**: [Stage report, 2026-11-22 to 12-14 (in Chinese)](STAGE_REPORT_zh.md): progress, results so far and open decisions.
+>
 > **New (2026-12-04)**: [Engineering pilot: 12 NMF methods on tumour-infiltrating T/NK cells](pilots/2026-12-04_TNK_engineering_pilot.md). All methods now run end to end on real data; this checks the pipeline and compute cost, not method performance.
 
 ---
