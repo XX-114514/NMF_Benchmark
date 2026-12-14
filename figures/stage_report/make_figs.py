@@ -117,14 +117,14 @@ fig.savefig(f"{OUT}/fig2_cansig_heatmap.png"); plt.close(fig)
 t3 = pd.read_csv(f"{R}/nmf_scores/summary/T3_by_delta_k.tsv", sep="\t")
 fig, ax = plt.subplots(figsize=(6.4, 3.4))
 for col, lab, c in [("S within_noaxis", "raw score S", C[0]), ("mu0 within_noaxis", "random-gene-set null μ0", NEUTRAL),
-                    ("S_adj within_noaxis", "S_adj = S − μ0", C[1])]:
+                    ("S_adj within_noaxis", "S_adj = (S − μ0)/(1 − μ0)", C[1])]:
     ax.plot(t3.delta_k, t3[col], color=c, lw=2, marker="o", ms=4)
     ax.text(t3.delta_k.iloc[-1] + 0.2, t3[col].iloc[-1], lab, va="center", fontsize=8, color=TXT)
 ax.axvspan(-0.3, 2.3, color="#eef4fc", zorder=0)
 ax.text(1, ax.get_ylim()[1] * 0.97 if False else 0.02, "reported window\nΔk 0–2", ha="center", fontsize=7.5, color=TXT2)
 ax.set_xlabel("Δk = K − number of published states"); ax.set_ylabel("score (all methods, mean)")
-ax.set_xlim(t3.delta_k.min() - 0.5, t3.delta_k.max() + 4.5); ax.set_ylim(0, None)
-ax.set_title("Scores keep rising with K, even after subtracting the null", fontsize=9, loc="left")
+ax.set_xlim(t3.delta_k.min() - 0.5, t3.delta_k.max() + 5.5); ax.set_xticks(range(int(t3.delta_k.min()), int(t3.delta_k.max()) + 1)); ax.set_ylim(0, None)
+ax.set_title("Scores keep rising with K, even after calibrating against the null", fontsize=9, loc="left")
 fig.savefig(f"{OUT}/fig3_cansig_delta_k.png"); plt.close(fig)
 
 # Fig 4: gene-extraction view (raw loading vs specificity), CanSig-formula score

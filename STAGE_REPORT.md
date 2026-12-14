@@ -2,6 +2,8 @@
 
 **English** | [中文（简版）](STAGE_REPORT_zh.md) · [Home](README.md) · [Project log](log/README.md)
 
+> **How to read each figure** (what every number means, how it is computed, how to interpret it): [figure guide, in Chinese](STAGE_REPORT_FIGURES_zh.md).
+
 > Stage report · Status as of 2026-12-14 · Xin Xiong
 >
 > **Stage**: exploratory runs on real data. 21 NMF method variants (12 packages) were run with each package's **own default parameters** on the 10 CanSig malignant-cell datasets (3,638 runs) and on 22 external datasets (8,415 runs: 6 literature-signature + 16 perturbation scenarios). Three scoring schemes were designed and applied. The simulation layer of plan v2 (generator C, principle ablations) **has not started**, so all conclusions below come from real data with partial truth. None of this is a final benchmark result.
@@ -274,7 +276,7 @@ All panels use Δk = K − (number of published states) ∈ {0, 1, 2}, the seed 
 
 ![Fig. 3](figures/stage_report/fig3_cansig_delta_k.png)
 
-*Fig. 3. Mean score over all methods against Δk. The random-gene-set null μ₀ rises with K, which is why raw scores at different K cannot be compared. S_adj also keeps rising up to Δk ≈ 7, so "more programs → better match" is not only a null effect. The reported window is Δk 0–2.*
+*Fig. 3. Mean score over all methods against Δk. The random-gene-set null μ₀ rises with K, which is why raw scores at different K cannot be compared. S_adj also keeps rising up to Δk ≈ 7, so "more programs → better match" is not only a null effect. The two ends mix different truth sets (Δk = −4 only 6-state sets, Δk = 9 only 3-state sets); only the middle uses all 16 combinations. The reported window is Δk 0–2.*
 
 ![Fig. 4](figures/stage_report/fig4_cansig_gene_extraction.png)
 

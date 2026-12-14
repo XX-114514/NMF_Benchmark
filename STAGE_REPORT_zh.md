@@ -1,6 +1,6 @@
 # NMF Benchmark 阶段性报告：2026-11-22 至 2026-12-14
 
-[English（完整版，含图）](STAGE_REPORT.md) · [← 主页](README_zh.md) · [项目日志](log/README_zh.md)
+[English（完整版，含图）](STAGE_REPORT.md) · [图表说明](STAGE_REPORT_FIGURES_zh.md) · [← 主页](README_zh.md) · [项目日志](log/README_zh.md)
 
 > 阶段性报告 · 截至 2026-12-14 · Xin Xiong
 >
