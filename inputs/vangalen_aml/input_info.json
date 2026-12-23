@@ -1,0 +1,18 @@
+{
+  "scenario": "vangalen_aml",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/vangalen_aml.h5ad",
+  "n_genes": 4000,
+  "n_cells": 6345,
+  "n_samples": 17,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "72347ba1fd945683d1b264ceff5541665b6c8e0bd4d0e00195e3a8ff36e5d77b",
+    "cells.txt": "6d63b6d2a7a66a46d6b199059d19b3362bde44d81aee16e0b798ffcddf9b7311",
+    "counts_genes_x_cells.mtx": "62e12fe7f328e9c31c2f0dd03354bcdf08232ddf479de0e66f06c19625505de0",
+    "genes.txt": "b3fbc695ac7d56887ffbbbd5340ee80ee821178b999b26ac228ce0baf7ad83e0"
+  }
+}

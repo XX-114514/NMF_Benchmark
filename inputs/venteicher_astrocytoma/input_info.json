@@ -1,0 +1,18 @@
+{
+  "scenario": "venteicher_astrocytoma",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/venteicher_astrocytoma.h5ad",
+  "n_genes": 4000,
+  "n_cells": 4535,
+  "n_samples": 10,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "fc3e6ad99b56d516defaa11fe713b9007b87384b097ffb2e5950092e1a259533",
+    "cells.txt": "0fb2b8dd45a1f003d3fbe3298ea99acfde3f3e62804a008f196326999b2d60c8",
+    "counts_genes_x_cells.mtx": "d41255beaf648b57d513ccef561955548f12e40554ac3378c58b666d5935d50a",
+    "genes.txt": "b10f7867073b51ce250baf915f683eac7b0cbd6d5d3d668124952a3b09f009e3"
+  }
+}

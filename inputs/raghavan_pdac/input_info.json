@@ -1,0 +1,18 @@
+{
+  "scenario": "raghavan_pdac",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/raghavan_pdac.h5ad",
+  "n_genes": 4000,
+  "n_cells": 4342,
+  "n_samples": 21,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "2d6f61be8dfa255b073d99f768d9b90a28e88d24bc4469861a932520f2b639b9",
+    "cells.txt": "44133e1fb5e76e2c22feb900fe41a5bd6f4bfcea225e24d64ac456c66cfe6b7a",
+    "counts_genes_x_cells.mtx": "4fc8420932101b83cf24fa554a54805613ce71a159debe847ffb34079fc5647c",
+    "genes.txt": "c9e5d1fad007e7d95a5eb379b8fb2a694462b628ad1746bf2d2f74b285a970f8"
+  }
+}

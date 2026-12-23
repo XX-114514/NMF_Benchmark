@@ -1,0 +1,18 @@
+{
+  "scenario": "filbin_h3k27m",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/filbin_h3k27m.h5ad",
+  "n_genes": 4000,
+  "n_cells": 2028,
+  "n_samples": 6,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True",
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "e776267fe96a464368fbcc97460f3b0edce6a86ad40bb4d878efddb90eaa65bd",
+    "cells.txt": "e27fada749376c9a4bbf3747e740d024baeffb91571abc0514b74e0774db4125",
+    "counts_genes_x_cells.mtx": "5bcf50ba4bb4a003924502e8ed74702a84ecefed46438855db4098b6c7c44b7f",
+    "genes.txt": "2337caf4b742f9b3c4336b201416f796c3c456d71a178df33ed3769aae3a9886"
+  }
+}

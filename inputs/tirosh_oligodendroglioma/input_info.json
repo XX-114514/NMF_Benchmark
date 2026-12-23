@@ -1,0 +1,21 @@
+{
+  "scenario": "tirosh_oligodendroglioma",
+  "source_h5ad": "<NMFBENCH_ROOT>/ext_pilot/data/preprocessed/tirosh_oligodendroglioma.h5ad",
+  "n_genes": 3999,
+  "n_cells": 2475,
+  "n_samples": 6,
+  "count_type": "unknown (removed by CanSig preprocessing)",
+  "counts_are_integer": true,
+  "cells_rule": "phase == G1 (CanSig read_adata remove_cycling=True)",
+  "genes_rule": "highly_variable_4000_True，再去掉所选细胞里计数全为 0 的基因",
+  "dropped_zero_genes": [
+    "SPC24"
+  ],
+  "library_size_rule": "sum of counts over ALL genes before HVG selection",
+  "sha256": {
+    "cell_meta.tsv": "038ea43263bf5293d8212c11d59c59cc990cb20c321d95c2940fe9dff55238c2",
+    "cells.txt": "20d5c52f2da5afc0285619ab7ecf3c651b1d81ddc626aa57349ce59fe7fb2dc8",
+    "counts_genes_x_cells.mtx": "ef5e6ce7eae28838e2f135bc325cfccef7b9a1bf3a6d24a4fddb46d51840fb23",
+    "genes.txt": "f6d1697bcdfdab9ed3a5875a52195d8034e66368a98586e6ca0caafe9c171ab5"
+  }
+}
