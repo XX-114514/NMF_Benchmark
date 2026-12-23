@@ -36,5 +36,6 @@
 | 2026-12-09 | Claude | 扰动数据评分补充：[直接检测（g02）和 CanSig 排序的预测力（g03）](2026-12-09_perturbation_scoring/03_扰动数据直接检测结果.md)，代码和输出补入同一目录。 |
 | 2026-12-09 → 12-10 | Claude | [已知程序评价](2026-12-09_known_program_eval/README_zh.md)：按用户提出的思路，评价各方法找到受扰动细胞中已知程序（如 IFN）的概率；已知程序按数据库（Hallmark）、实验自己的差异基因、Jiang 2025 作者基因表三种来源并列。11 个场景、66 个已知程序、4,091 次运行：三种来源的方法排序基本一致；单样本场景小 K 时不加权 Frobenius 最差；多样本场景 GeneNMF 领先；只在少数细胞里关掉的程序（Jiang IFN）几乎找不到。同时整理了全项目的[数学逻辑](2026-12-09_known_program_eval/02_数学逻辑.md)。阈值为 Claude 定，未经逐项确认。 |
 | 2026-12-11 | Claude | [直接检测结果更正](2026-12-09_perturbation_scoring/03_扰动数据直接检测结果.md)：补做敏感性检查，撤回 12-09 的“CanSig 排序在基因层面有意义”（只由 log1pNMF 和 Spectra 造成）；细胞层面“CanSig 排序不能预测扰动检测”的结论不变。做法为 Claude 定，未经逐项确认。 |
+| 2026-12-23 | Claude | [正式结果：CanSig 数据、文献签名和扰动数据](2026-12-23_formal_results/README_zh.md)。新给 6 个文献签名数据集打分，并与 CanSig、扰动数据汇总：GeneNMF（CanSig 参数）、nsNMF、LIGER 在两批数据上都靠前，log1pNMF 和 Spectra 靠后，中间的方法分不开；两批排名相关 0.67，去掉 log1pNMF 和 Spectra 后为 0.37；文献签名上的名次不能预测扰动数据上的表现。阈值、真值选取和区间算法为 Claude 定，未经逐项确认。 |
 
 日志末尾附有任务表（状态截至 2026-12-01）。
