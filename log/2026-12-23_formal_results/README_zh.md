@@ -1,11 +1,11 @@
 # NMF benchmark 正式结果：任务 1（CanSig 数据）和任务 2（文献签名 + 扰动数据）
 
 > 2026-12-23。任务 1 和扰动部分的运行与评分沿用 12-13 的定稿，本次重新汇总并加上区间；**6 个文献签名数据集是本次新打的分**。
-> 评分的阈值、真值签名的选取、合并方式和区间算法都是 Claude 定的，**未经用户逐项确认**。
+> 评分的阈值、真值签名的选取、合并方式和区间算法都是 Claude 定的，**未经用户逐项确认**。逐条说明见 [评分规则说明](评分规则说明.md)。
 
 ## 1 结论
 
-1. **两批共 16 个数据集上，偏高的是 GeneNMF（CanSig 的参数）、nsNMF、LIGER，其次是方差缩放的 Frobenius；偏低的是 log1pNMF 和 Spectra。** 中间十来个方法分不开。
+1. **两批共 16 个数据集上，偏高的是 GeneNMF（CanSig 的参数）、nsNMF、LIGER，其次是方差缩放的 Frobenius；偏低的是 log1pNMF 和 Spectra。** 中间十来个方法分不开。**这个名次只在"按特异性取基因"时成立**：改用原始载荷，两批数据的前 3 名都变成 LIGER 和方差缩放的 Frobenius（两个变体），nsNMF 落到后段，GeneNMF 在两批数据上分别排第 5 和第 11。两种取法下都靠前的只有 LIGER 和方差缩放的 Frobenius。
 2. **GeneNMF 的默认参数没有在新数据上重现。** 它在 CanSig 数据上排第 2，在新数据上排第 16；最差的是 Gojo（0.11 和 0.06）。GeneNMF 的优势依赖参数设置。
 3. **两批数据的方法排名相关 0.67，但主要由两端的方法带来**：去掉 log1pNMF 和 Spectra 后是 0.37。因此只能说"两端大体稳定"，不能说"完整排名可重复"。
 4. **log1pNMF 的低分很大程度来自取基因的方式。** 新数据上按特异性取基因时 0.12–0.14，按原始载荷取时 0.27–0.32，用它自己的使用度时 0.28–0.29。不能据此说它找不到程序。
@@ -170,7 +170,7 @@ CoGAPS 没有在这批数据上运行，所以是 20 个变体。各数据集的
 - 区间是对数据集整组重抽 2,000 次得到的，没有做多重比较校正。新数据只有 6 个数据集，区间偏窄、不够可靠。
 - CanSig 的 5 个胶质瘤数据集都在同一份 Neftel 数据上打分，3 个肺癌数据集都在 Kim 上打分，彼此不独立。
 - "与平均的差"受 3 个 log1pNMF 变体拉低平均值的影响，所以很多中游方法显示为正。看相对先后，不要只看是否大于 0。
-- 主表按特异性取基因。这对 log1pNMF、LIGER、方差缩放的 Frobenius、CoGAPS 不利；换成原始载荷，名次会变（CanSig 得分一列给出了两种）。
+- 主表按特异性取基因。这对 log1pNMF、LIGER、方差缩放的 Frobenius、CoGAPS 不利。换成原始载荷，方法名次与正式口径的相关只有 0.35（CanSig 数据）和 0.62（文献数据），是所有评分规则里影响最大的一项，见 [评分规则说明](评分规则说明.md) 第 6 节。
 - 得分随 K 升高；GeneNMF 用全部基因、逐样本选高变基因，与其他方法的输入不完全相同。
 - r_cv 的数值与 12-13 文档略有不同（例如 RcppML K 3–5：0.19 对 0.21）。旧汇总只看可检测真值时，场景权重仍按全部真值数计算；本次改为严格的场景等权。结论不变。
 
@@ -181,10 +181,13 @@ CoGAPS 没有在这批数据上运行，所以是 20 个变体。各数据集的
 | 本报告的表 F1–F7 | [tables/](tables/) |
 | 文献数据的完整评分汇总 | [literature_scores_summary/SUMMARY.md](literature_scores_summary/SUMMARY.md) |
 | 真值签名的基因覆盖、Gojo 样本归属 | [truth/](truth/) |
+| 评分规则逐条说明 | [评分规则说明.md](评分规则说明.md) |
 | 代码 | [code/](code/) |
 
 - 代码中的 `<NMFBENCH_ROOT>`、`<PANCANCER_ROOT>` 是服务器目录的占位符，运行前要替换。`run_scoring.py` 调用 CanSig 数据的评分脚本 s05、s09、s10，不能单独运行。
-- 没有上传：逐次运行的评分明细（约 28 MB）、签名基因表（来自 scalop 和各篇原文，可用 `t01`、`t02` 重建）、表达矩阵和 W、H。
+- 逐次运行的评分明细在 [scoring_details/](scoring_details/)，签名基因表在 [truth/annotations/](truth/annotations/)。签名来自 scalop 和各篇原文，使用时请引用原文。
+- 6 个文献数据集的输入表达矩阵和分解结果体积大，放在单独的分支 [data/formal-results-20261223](https://github.com/XX-114514/nmf_benchmark/tree/data/formal-results-20261223)，**不要合并到 main**。
+- 仍未上传：全基因的 h5ad（单个文件超过 GitHub 的 100 MB 上限）、cNMF 的中间文件、CanSig 和扰动数据的分解结果。
 - 任务 1 和扰动部分的输入是 12-13 的定稿，在分支 [claude/stage-summary-20261213](https://github.com/XX-114514/nmf_benchmark/tree/claude/stage-summary-20261213)，尚未合并到 main。
 
 ![各方法与平均的差](fig1_methods_vs_mean.png)
