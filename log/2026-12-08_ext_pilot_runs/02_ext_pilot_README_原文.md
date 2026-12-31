@@ -87,3 +87,12 @@ K = 2–12、种子数、资源与其他单样本场景相同；CoGAPS 同样没
 
 **已知程序用到的基因表：** `data/priors/jiang2025_author_genelists.tsv`，由 Jiang 2025 的三个 rds 导出（172 个表）。
 表名里的 `_down` 指"敲除通路调控因子后下降"，即配体诱导的基因；评价用 `<通路>_program1_down`。
+
+## Tirosh 输入重建（2026-12-13，用户选方案 A）
+
+- 原因：HVG 在全部周期的细胞上选，进入 NMF 的只有 G1 细胞；SPC24 只在 35 个 S/G2M 细胞里表达，在输入里整行为 0。R 的 NMF 包拒绝全零行，NMF_brunet、NMF_nsNMF、log1pNMF 三个变体共 77 个任务失败。
+- 改法：`data_prep/e02_make_inputs.py` 加了可选参数 `drop_zero_genes`，去掉所选细胞里计数全为 0 的 HVG。Tirosh 新输入为 3999 个基因 × 2475 个细胞，与旧输入只差 SPC24 一行（细胞、cell_meta、非零元素数都相同）；去掉的基因记在 `input_info.json` 的 `dropped_zero_genes`。
+- 旧输入移到 `data/inputs_superseded/tirosh_oligodendroglioma_4000genes_20261208/`，旧结果（GeneNMF 以外的 18 个变体）移到 `runs_superseded/tirosh_oligodendroglioma_4000genes_20261208/`。
+- GeneNMF 读的是 `data/inputs_genenmf/`（全部细胞、全部基因、每个样本自选 HVG），不受影响，4 个运行保留在原处。
+- 重跑：`tasks/tirosh_fast.tsv`（363）、`tirosh_nmfpkg.tsv`（22）、`tirosh_spectra.tsv`（11），共 396 个任务，作业 31672652 / 31672653 / 31672654，资源与原任务相同。
+- 其他 5 个文献签名场景检查过，没有全零基因，不改。

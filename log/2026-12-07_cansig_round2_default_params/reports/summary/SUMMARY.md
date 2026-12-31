@@ -111,10 +111,11 @@
 
 | method                            |   比例 |
 |:----------------------------------|-------:|
+| CoGAPS                            |   0.18 |
 | LIGER_iNMF                        |   0.17 |
 | LIGER_iNMF_seedconsensus          |   0.19 |
-| NMF_brunet                        |   0.38 |
-| NMF_nsNMF                         |   0.92 |
+| NMF_brunet                        |   0.39 |
+| NMF_nsNMF                         |   0.95 |
 | RcppML                            |   0.71 |
 | RcppML_seedconsensus              |   0.77 |
 | Spectra                           |   0.57 |
@@ -197,9 +198,10 @@
 
 | method                      |   runs |   median_s |   not_converged |
 |:----------------------------|-------:|-----------:|----------------:|
+| CoGAPS                      |     70 |   148707   |               0 |
 | LIGER_iNMF                  |    322 |        9.7 |               0 |
-| NMF_brunet                  |     65 |     2862.2 |               0 |
-| NMF_nsNMF                   |     31 |     4367.5 |               0 |
+| NMF_brunet                  |     70 |     2987.5 |               0 |
+| NMF_nsNMF                   |     70 |    15324.2 |              18 |
 | RcppML                      |    322 |        1.8 |               0 |
 | Spectra                     |     70 |     5542.5 |               0 |
 | cNMF                        |    322 |      269.9 |               0 |
