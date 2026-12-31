@@ -1,0 +1,1126 @@
+scenario_pair	method	K	seed	tnk_program	b_program	cosine	tnk_label	b_label
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P1	P8	0.583		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P2	P9	0.93		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P3	P6	0.537	High_abundance	Plasma_ASC
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P3	P7	0.641	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P5	P8	0.588	High_abundance	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P6	P5	0.55	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P7	P2	0.831	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P8	P3	0.564	T_naive_CM	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	1	P9	P1	0.943	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P2	P1	0.593	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P3	P3	0.517	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P4	P6	0.607	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P5	P1	0.618		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P5	P5	0.501		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P5	P6	0.584		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P6	P10	0.946		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P8	P8	0.731		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	2	P10	P7	0.961	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	3	P1	P2	0.928		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	3	P2	P4	0.963	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	3	P3	P1	0.722		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	3	P7	P8	0.868	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	10	3	P9	P7	0.823	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P1	P12	0.785	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P2	P10	0.87		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P5	P8	0.755		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P7	P11	0.702	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P8	P7	0.882	High_abundance	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P9	P12	0.549	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	1	P12	P10	0.556		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P2	P6	0.791	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P4	P10	0.577		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P5	P9	0.818	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P6	P12	0.929		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P8	P11	0.71	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P10	P8	0.583		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	2	P12	P11	0.655	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P1	P4	0.96	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P2	P2	0.847	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P3	P7	0.503	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P4	P6	0.509	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P6	P8	0.74		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P7	P11	0.761		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P10	P10	0.926		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	12	3	P11	P8	0.605	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P1	P8	0.583		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P2	P10	0.785		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P3	P1	0.718		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P5	P15	0.724	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P7	P11	0.671	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P9	P6	0.956	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P13	P9	0.615		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	1	P15	P10	0.527		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P2	P9	0.823	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P4	P5	0.697		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P7	P8	0.592		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P8	P7	0.93	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P9	P6	0.926	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P11	P12	0.878		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P12	P11	0.97	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	2	P13	P14	0.823	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P1	P2	0.905		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P2	P13	0.708	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P4	P7	0.678	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P5	P14	0.662		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P7	P13	0.665	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P10	P6	0.571	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P11	P1	0.703		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P12	P12	0.608	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P13	P8	0.642		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	15	3	P14	P9	0.788		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P2	P8	0.612		B_activated
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P6	P18	0.571	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P7	P2	0.865	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P8	P1	0.739		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P9	P9	0.603		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P11	P19	0.873		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P12	P20	0.806	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P13	P6	0.537		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P16	P15	0.505	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P17	P15	0.813	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P18	P5	0.942	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	1	P19	P10	0.869		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P2	P9	0.869	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P5	P14	0.928	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P6	P11	0.879		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P10	P18	0.838	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P11	P8	0.568		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P11	P19	0.808		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P14	P13	0.553	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P16	P1	0.724		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P17	P17	0.61		B_activated
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	2	P18	P16	0.59		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P2	P18	0.943	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P3	P13	0.697		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P4	P5	0.975	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P5	P7	0.942	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P6	P19	0.606	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P7	P9	0.538		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P9	P9	0.54		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P10	P14	0.606		Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P12	P10	0.745		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P12	P20	0.692		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P14	P2	0.811		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P17	P6	0.517	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P17	P17	0.528	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	20	3	P18	P8	0.878		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	1	P1	P2	0.537	High_abundance	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	1	P2	P3	0.714		B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	1	P3	P2	0.864	High_abundance	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	1	P4	P3	0.523	CD8_effector_cyto	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	2	P1	P2	0.92	Heat_shock_TSTR	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	2	P2	P3	0.697	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	2	P4	P1	0.539	High_abundance	Plasma_ASC
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	2	P4	P3	0.579	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	2	P4	P4	0.56	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P1	P4	0.858		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P2	P4	0.504	Heat_shock_TSTR	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P3	P1	0.758	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P4	P1	0.628	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P4	P2	0.539	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	4	3	P4	P3	0.508	High_abundance	Plasma_ASC
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	1	P1	P1	0.623	Treg	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	1	P1	P2	0.7	Treg	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	1	P2	P5	0.909		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	1	P3	P1	0.58	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	1	P3	P3	0.609	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P2	P3	0.542	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P2	P5	0.631	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P2	P6	0.506	High_abundance	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P3	P2	0.905		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P5	P5	0.566	Treg	Epithelial_contam
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P5	P6	0.667	Treg	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	2	P6	P3	0.605		B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P1	P1	0.602	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P2	P4	0.936	Heat_shock_TSTR	IEG_dissociation
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P3	P2	0.927		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P4	P6	0.697	Treg	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P6	P1	0.563	MHC_II	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	6	3	P6	P6	0.583	MHC_II	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P1	P2	0.862	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P5	P8	0.916	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P6	P7	0.749	MHC_II	High_abundance
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P7	P5	0.949		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P8	P3	0.535	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	1	P8	P7	0.544	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	2	P2	P3	0.626	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	2	P4	P7	0.9	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	2	P5	P6	0.832	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	2	P6	P8	0.949		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P1	P1	0.521	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P1	P8	0.667	T_naive_CM	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P2	P7	0.888	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P4	P6	0.831	Proliferation	
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P5	P4	0.941		
+tnk_atlas|bplasma_atlas	LIGER_iNMF	8	3	P6	P1	0.502	MHC_II	B_lineage
+tnk_atlas|bplasma_atlas	RcppML	10	1	P1	P2	0.989		IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	10	1	P3	P1	0.983	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	10	1	P5	P4	0.971	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	1	P6	P7	0.988	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	1	P7	P6	0.874	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	10	1	P10	P9	0.993		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	2	P3	P1	0.98	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	10	2	P4	P4	0.95		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	2	P5	P3	0.98	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	RcppML	10	2	P6	P7	0.99	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	10	2	P7	P6	0.868	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	10	2	P10	P9	0.993		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	3	P1	P2	0.989		IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	10	3	P3	P1	0.983	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	10	3	P5	P3	0.969	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	3	P6	P7	0.989	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	10	3	P7	P6	0.876	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	10	3	P10	P9	0.993		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	1	P1	P2	0.988	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	12	1	P3	P2	0.65	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	12	1	P4	P1	0.988		
+tnk_atlas|bplasma_atlas	RcppML	12	1	P5	P3	0.965	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	1	P6	P4	0.989	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	RcppML	12	1	P7	P8	0.989	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	12	1	P8	P7	0.865	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	12	1	P11	P10	0.993		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	2	P1	P2	0.992	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	12	2	P3	P1	0.976	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	12	2	P4	P3	0.965	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	2	P5	P4	0.99	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	RcppML	12	2	P7	P8	0.991	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	12	2	P8	P7	0.856	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	12	2	P11	P10	0.993		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	2	P12	P11	0.999		
+tnk_atlas|bplasma_atlas	RcppML	12	3	P1	P3	0.986	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	12	3	P3	P4	0.936		High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	3	P4	P1	0.973	T_naive_CM	
+tnk_atlas|bplasma_atlas	RcppML	12	3	P6	P7	0.998	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	12	3	P8	P9	0.991	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	12	3	P9	P8	0.877	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	12	3	P12	P11	0.993		
+tnk_atlas|bplasma_atlas	RcppML	15	1	P1	P2	0.993	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	15	1	P2	P1	0.997		
+tnk_atlas|bplasma_atlas	RcppML	15	1	P3	P4	0.968	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	1	P6	P7	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	1	P8	P8	0.937	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	15	1	P9	P9	0.994	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	15	1	P10	P10	0.914	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	15	1	P13	P13	0.993		
+tnk_atlas|bplasma_atlas	RcppML	15	1	P14	P14	0.999		
+tnk_atlas|bplasma_atlas	RcppML	15	2	P1	P3	0.984	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	15	2	P2	P15	0.566		
+tnk_atlas|bplasma_atlas	RcppML	15	2	P3	P1	0.995		
+tnk_atlas|bplasma_atlas	RcppML	15	2	P4	P4	0.968	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	2	P6	P7	0.998	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	2	P9	P9	0.994	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	15	2	P10	P8	0.953	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	15	2	P11	P10	0.893	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	15	2	P14	P13	0.993		
+tnk_atlas|bplasma_atlas	RcppML	15	2	P15	P14	1.0		
+tnk_atlas|bplasma_atlas	RcppML	15	2	P15	P15	0.519		
+tnk_atlas|bplasma_atlas	RcppML	15	3	P1	P2	0.993	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	15	3	P2	P1	0.997		
+tnk_atlas|bplasma_atlas	RcppML	15	3	P3	P4	0.97	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	3	P6	P7	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	15	3	P8	P8	0.937	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	15	3	P9	P9	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	15	3	P10	P11	0.915	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	15	3	P13	P13	0.993		
+tnk_atlas|bplasma_atlas	RcppML	15	3	P14	P14	0.999		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P1	P3	0.982		IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	20	1	P2	P3	0.505		IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	20	1	P2	P20	0.618		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P3	P2	0.998		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P4	P8	0.989		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P6	P1	0.549		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P7	P7	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	20	1	P8	P4	0.819		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P9	P9	0.998	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	1	P11	P13	0.998	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	20	1	P12	P12	0.998	MHC_II	Myeloid_contam
+tnk_atlas|bplasma_atlas	RcppML	20	1	P13	P11	0.958	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	20	1	P16	P14	0.63	CD8_effector_cyto	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	20	1	P17	P15	0.925	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	1	P18	P16	0.993		
+tnk_atlas|bplasma_atlas	RcppML	20	1	P20	P17	1.0		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P1	P4	0.984		IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	20	2	P3	P3	0.997	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	20	2	P4	P9	0.992		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P6	P7	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	20	2	P7	P2	0.608	IEG_dissociation	
+tnk_atlas|bplasma_atlas	RcppML	20	2	P8	P1	0.54		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P10	P10	0.998	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	2	P11	P11	0.949	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	20	2	P12	P14	0.997		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P13	P12	0.842	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	20	2	P13	P13	0.516	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	20	2	P14	P16	0.994	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	2	P17	P2	0.526	Tex_tumor_reactive	
+tnk_atlas|bplasma_atlas	RcppML	20	2	P18	P17	0.993		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P20	P18	1.0		
+tnk_atlas|bplasma_atlas	RcppML	20	2	P20	P20	0.753		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P1	P2	0.981	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	RcppML	20	3	P2	P20	0.55		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P3	P3	0.999	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	20	3	P4	P9	0.99		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P5	P4	0.991		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P6	P1	0.704		B_lineage
+tnk_atlas|bplasma_atlas	RcppML	20	3	P7	P8	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	20	3	P8	P5	0.794	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	20	3	P9	P10	0.998	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	3	P11	P14	0.998	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	20	3	P12	P13	0.998	MHC_II	Myeloid_contam
+tnk_atlas|bplasma_atlas	RcppML	20	3	P13	P12	0.958	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	20	3	P17	P15	0.923	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	20	3	P18	P16	0.993		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P20	P17	1.0		
+tnk_atlas|bplasma_atlas	RcppML	20	3	P20	P20	0.593		
+tnk_atlas|bplasma_atlas	RcppML	4	1	P3	P3	0.927	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	4	2	P2	P1	0.935	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	4	3	P1	P2	0.52	High_abundance	Plasma_ASC
+tnk_atlas|bplasma_atlas	RcppML	4	3	P2	P3	0.914	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	6	1	P2	P1	0.83	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	6	1	P3	P2	0.979	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	6	1	P4	P5	0.926	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	6	2	P2	P1	0.829	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	6	2	P2	P5	0.501	High_abundance	IEG_dissociation
+tnk_atlas|bplasma_atlas	RcppML	6	2	P3	P3	0.978	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	6	3	P2	P1	0.832	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	6	3	P3	P2	0.977	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	6	3	P4	P5	0.924	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	8	1	P2	P1	0.808	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	1	P4	P2	0.982	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	1	P5	P5	0.929	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	8	1	P8	P7	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	2	P1	P3	0.533		Plasma_ASC
+tnk_atlas|bplasma_atlas	RcppML	8	2	P2	P1	0.767	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	8	2	P2	P6	0.573	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	2	P4	P2	0.981	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	2	P5	P5	0.928	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	RcppML	8	2	P8	P8	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	3	P1	P2	0.595		Plasma_ASC
+tnk_atlas|bplasma_atlas	RcppML	8	3	P2	P1	0.781	High_abundance	
+tnk_atlas|bplasma_atlas	RcppML	8	3	P2	P6	0.566	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	3	P4	P3	0.982	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	RcppML	8	3	P5	P5	0.932	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	cNMF	10	1	P1	P1	0.551	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	10	1	P1	P4	0.587	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	10	1	P3	P9	0.803	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	cNMF	10	1	P4	P2	0.843		
+tnk_atlas|bplasma_atlas	cNMF	10	1	P5	P6	0.548	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	10	1	P7	P6	0.654	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	10	1	P7	P8	0.74	High_abundance	
+tnk_atlas|bplasma_atlas	cNMF	10	1	P8	P10	0.533	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	12	1	P1	P1	0.601	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	12	1	P1	P5	0.589	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	12	1	P4	P2	0.824		
+tnk_atlas|bplasma_atlas	cNMF	12	1	P7	P4	0.885	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	cNMF	12	1	P8	P6	0.762	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	12	1	P9	P9	0.551	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	12	1	P10	P10	0.716		
+tnk_atlas|bplasma_atlas	cNMF	12	1	P11	P6	0.511	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	12	1	P11	P8	0.798	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P1	P6	0.726	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P1	P11	0.548	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P4	P2	0.747		
+tnk_atlas|bplasma_atlas	cNMF	15	1	P5	P6	0.613	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P8	P7	0.68	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P9	P5	0.794	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	cNMF	15	1	P10	P12	0.67	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	15	1	P11	P13	0.738		
+tnk_atlas|bplasma_atlas	cNMF	15	1	P13	P8	0.782	Proliferation	B_lineage
+tnk_atlas|bplasma_atlas	cNMF	15	1	P14	P10	0.615	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P1	P3	0.744	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P1	P5	0.509	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P2	P4	0.522	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P3	P3	0.665	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P4	P2	0.8		
+tnk_atlas|bplasma_atlas	cNMF	20	1	P5	P9	0.54	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	cNMF	20	1	P12	P16	0.588		
+tnk_atlas|bplasma_atlas	cNMF	20	1	P13	P7	0.679	High_abundance	
+tnk_atlas|bplasma_atlas	cNMF	20	1	P14	P10	0.84	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	cNMF	20	1	P15	P15	0.537	High_abundance	
+tnk_atlas|bplasma_atlas	cNMF	20	1	P15	P17	0.58	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	cNMF	20	1	P16	P11	0.862	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	cNMF	20	1	P17	P7	0.638	High_abundance	
+tnk_atlas|bplasma_atlas	cNMF	20	1	P17	P9	0.63	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	cNMF	20	1	P19	P14	0.842		High_abundance
+tnk_atlas|bplasma_atlas	cNMF	20	1	P20	P9	0.717	Proliferation	B_lineage
+tnk_atlas|bplasma_atlas	cNMF	4	1	P1	P1	0.515	Heat_shock_TSTR	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	4	1	P2	P1	0.583	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	4	1	P2	P4	0.616	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	4	1	P3	P4	0.61	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	6	1	P1	P1	0.506	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	6	1	P4	P4	0.795	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	6	1	P5	P2	0.839		IEG_dissociation
+tnk_atlas|bplasma_atlas	cNMF	6	1	P6	P6	0.774	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	8	1	P1	P1	0.609	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	cNMF	8	1	P1	P3	0.643	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	8	1	P4	P2	0.737	High_abundance	IEG_dissociation
+tnk_atlas|bplasma_atlas	cNMF	8	1	P6	P6	0.883	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	8	1	P6	P8	0.786	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	8	1	P7	P3	0.556	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	cNMF	8	1	P7	P7	0.695	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P1	P10	0.974	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P5	P5	0.949	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P6	P3	0.923		
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P8	P9	0.636	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P9	P2	0.593	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P9	P9	0.556	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	10	1	P10	P7	0.774	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	4	1	P1	P4	0.665	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics	4	1	P4	P2	0.546	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	6	1	P2	P2	0.942	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics	6	1	P3	P3	0.744	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	6	1	P5	P1	0.6	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics	8	1	P1	P5	0.803	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics	8	1	P4	P1	0.951	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics	8	1	P6	P3	0.65	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics	8	1	P7	P7	0.925		
+tnk_atlas|bplasma_atlas	fastTopics	8	1	P8	P2	0.858	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P1	P9	0.905	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P4	P10	0.893		
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P7	P2	0.674	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P8	P7	0.782	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P9	P5	0.623	IEG_dissociation	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P10	P1	0.886	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	10	1	P10	P8	0.772	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P1	P2	0.698	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P4	P10	0.88		
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P5	P8	0.742	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P8	P12	0.783	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P9	P12	0.504	High_abundance	IEG_dissociation
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P10	P1	0.97	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P11	P7	0.807	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	fastTopics_randinit	12	1	P12	P9	0.987	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P5	P8	0.966	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P7	P1	0.873	Proliferation	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P8	P13	0.844		
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P9	P5	0.985	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P10	P15	0.984	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P11	P7	0.773	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P12	P9	0.99	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	15	1	P14	P12	0.908	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P5	P20	0.508	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P7	P1	0.68	Proliferation	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P8	P13	0.504		
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P9	P5	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P10	P15	0.993	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P11	P18	0.807	High_abundance	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P12	P9	0.992	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P14	P12	0.92	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P15	P7	0.642	TCR_activation	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P16	P11	0.574		B_activated
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P17	P13	0.754	High_abundance	
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P18	P20	0.996	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P19	P2	0.709	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	20	1	P19	P8	0.513	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	4	1	P2	P3	0.664	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics_randinit	6	1	P1	P1	0.942	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	6	1	P3	P2	0.744	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	6	1	P5	P3	0.601	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics_randinit	8	1	P1	P6	0.946	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	fastTopics_randinit	8	1	P4	P3	0.923		
+tnk_atlas|bplasma_atlas	fastTopics_randinit	8	1	P5	P8	0.655	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	fastTopics_randinit	8	1	P7	P2	0.818	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	fastTopics_randinit	8	1	P8	P5	0.835	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P2	P8	0.889		
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P3	P2	0.828	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P4	P3	0.645	IEG_dissociation	
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P4	P10	0.503	IEG_dissociation	Myeloid_contam
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P6	P5	0.682	T_naive_CM	
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P6	P9	0.574	T_naive_CM	
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P7	P7	0.784	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	10	1	P8	P6	0.942	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P2	P2	0.868		
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P3	P11	0.898	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P4	P3	0.556		
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P6	P8	0.725		IFN_ISG
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P7	P5	0.507	High_abundance	IEG_dissociation
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P7	P10	0.584	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P8	P6	0.69	IFN_ISG	Epithelial_contam
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P10	P1	0.583	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	12	1	P11	P7	0.875	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P1	P8	0.615		
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P2	P2	0.842		
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P3	P11	0.874	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P4	P5	0.571		
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P5	P1	0.552	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P6	P9	0.844	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P7	P10	0.601	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P7	P12	0.583	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P8	P6	0.773	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P13	P7	0.974	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	15	1	P15	P14	0.513	IEG_dissociation	Myeloid_contam
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P2	P10	0.561		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P3	P2	0.588	Proliferation	B_lineage
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P3	P3	0.695	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P4	P20	0.583	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P7	P1	0.688	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P8	P17	0.771		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P12	P15	0.644		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P13	P5	0.587		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P13	P6	0.547		Epithelial_contam
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P14	P10	0.723		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P14	P13	0.542		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P16	P8	0.712		
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P17	P9	0.598	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P19	P7	0.977	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	20	1	P20	P19	0.889	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	log1pNMF	4	1	P1	P1	0.593	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	4	1	P3	P2	0.813	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P1	P5	0.759	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P2	P2	0.876		
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P3	P1	0.554	Treg	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P3	P3	0.773	Treg	
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P5	P1	0.695	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	6	1	P6	P5	0.559	High_abundance	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P1	P6	0.838	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P2	P8	0.889		
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P4	P2	0.872	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P4	P3	0.511	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P5	P1	0.707	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF	8	1	P6	P5	0.704		
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P2	P8	0.887		
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P3	P2	0.883	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P6	P1	0.507	T_naive_CM	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P6	P9	0.649	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P7	P7	0.726	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P8	P6	0.863	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_long	10	1	P10	P10	0.543	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	4	1	P1	P1	0.589	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	4	1	P3	P1	0.505	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	4	1	P3	P2	0.814	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P1	P5	0.761	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P2	P2	0.864		
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P3	P1	0.584	Treg	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P3	P3	0.747	Treg	
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P5	P1	0.634	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P5	P3	0.567	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF_long	6	1	P6	P5	0.578	High_abundance	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P1	P6	0.84	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P2	P8	0.891		
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P4	P2	0.862	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P4	P3	0.516	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P5	P1	0.641	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_long	8	1	P5	P5	0.521	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P1	P3	0.568		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P2	P2	0.736	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P3	P1	0.516	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P5	P5	0.891		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P6	P8	0.819	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P8	P9	0.949	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	10	1	P9	P10	0.554	IFN_ISG	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P1	P12	0.633	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P3	P12	0.562		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P5	P5	0.782		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P6	P3	0.803	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P7	P9	0.864	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P8	P10	0.671		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	12	1	P9	P2	0.569	T_naive_CM	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P1	P13	0.709	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P2	P12	0.812	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P3	P2	0.608		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P4	P3	0.879	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P5	P7	0.959	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P7	P6	0.915	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P8	P15	0.727	TCR_activation	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P11	P11	0.515		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P12	P4	0.619		Epithelial_contam
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P13	P14	0.825	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	15	1	P14	P2	0.826		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P1	P2	0.524		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P3	P2	0.842		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P4	P1	0.732	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P6	P13	0.557	T_naive_CM	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P7	P16	0.924	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P8	P9	0.685		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P9	P12	0.696		High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P11	P19	0.678	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P12	P10	0.813		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P13	P8	0.664	High_abundance	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P17	P7	0.977	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P19	P4	0.541		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	20	1	P20	P15	0.65	TCR_activation	IFN_ISG
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P1	P1	0.697	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P1	P2	0.651	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P2	P1	0.565	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P2	P4	0.502	High_abundance	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P3	P4	0.586	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	4	1	P4	P4	0.651	CD8_effector_cyto	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	6	1	P1	P2	0.741	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	6	1	P2	P3	0.742	Treg	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	6	1	P3	P2	0.543		Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	6	1	P4	P4	0.553		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	6	1	P6	P1	0.594	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P2	P2	0.848	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P3	P4	0.629		MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P4	P4	0.547	Treg	MHC_II
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P5	P1	0.872		
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P6	P6	0.516	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P6	P8	0.852	Proliferation	
+tnk_atlas|bplasma_atlas	log1pNMF_randinit	8	1	P7	P5	0.701	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	scHPF	10	1	P2	P2	0.747	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	10	1	P3	P3	0.932	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	10	1	P4	P9	0.894		
+tnk_atlas|bplasma_atlas	scHPF	10	1	P5	P7	0.509		
+tnk_atlas|bplasma_atlas	scHPF	10	1	P6	P5	0.895	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	10	1	P8	P8	0.852	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	10	1	P10	P1	0.573	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	10	1	P10	P2	0.531	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	12	1	P1	P3	0.798		
+tnk_atlas|bplasma_atlas	scHPF	12	1	P4	P1	0.683	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	12	1	P5	P6	0.778	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	12	1	P7	P1	0.549	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	12	1	P8	P10	0.985	High_abundance	
+tnk_atlas|bplasma_atlas	scHPF	12	1	P10	P6	0.664	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	12	1	P12	P4	0.955	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	15	1	P1	P15	0.702	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	scHPF	15	1	P3	P15	0.731	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	scHPF	15	1	P4	P4	0.99	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	15	1	P5	P3	0.705	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	scHPF	15	1	P5	P5	0.513	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P6	P11	0.506	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P8	P11	0.871	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P9	P9	0.547		
+tnk_atlas|bplasma_atlas	scHPF	15	1	P10	P6	0.994	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P11	P8	0.53	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P11	P13	0.822	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	15	1	P13	P1	0.85	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	scHPF	15	1	P15	P9	0.539		
+tnk_atlas|bplasma_atlas	scHPF	20	1	P1	P20	0.993	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	20	1	P2	P7	0.701	IFN_ISG	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	20	1	P2	P14	0.512	IFN_ISG	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	20	1	P3	P2	0.556	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P4	P10	0.641	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	scHPF	20	1	P4	P12	0.588	High_abundance	Epithelial_contam
+tnk_atlas|bplasma_atlas	scHPF	20	1	P6	P3	0.987	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P7	P4	0.593		
+tnk_atlas|bplasma_atlas	scHPF	20	1	P9	P2	0.527	Proliferation	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P9	P5	0.671	Proliferation	
+tnk_atlas|bplasma_atlas	scHPF	20	1	P10	P3	0.525		High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P16	P1	0.981	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P17	P15	0.991	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	20	1	P18	P18	0.842	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	scHPF	4	1	P1	P2	0.62	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	4	1	P3	P1	0.558	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	6	1	P1	P3	0.617	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	6	1	P2	P5	0.71	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	6	1	P5	P2	0.925	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	6	1	P6	P6	0.567	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	scHPF	8	1	P3	P4	0.843	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	8	1	P5	P3	0.573	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	8	1	P5	P5	0.628	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	scHPF	8	1	P6	P1	0.95	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	scHPF	8	1	P7	P2	0.929		
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P1	P1	0.99		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P3	P10	0.993	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P5	P5	0.989	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P6	P9	0.957	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P7	P8	0.972	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P8	P3	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	1	P9	P7	0.897	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P1	P8	0.991		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P3	P6	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P4	P3	0.982	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P5	P4	0.98	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P7	P9	0.899	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	10	2	P10	P5	0.988	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P1	P6	0.991		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P3	P3	0.902	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P4	P4	0.984	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P5	P7	0.959	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P7	P10	0.989	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	10	3	P8	P5	0.972	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P3	P9	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P5	P5	0.99	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P6	P11	0.947	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P7	P8	0.967	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P8	P3	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P9	P7	0.879	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	12	1	P12	P1	0.987		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P1	P8	0.987		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P3	P6	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P4	P3	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P5	P7	0.99	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P7	P9	0.879	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P9	P5	0.947	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	2	P11	P2	0.967	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P1	P6	0.987		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P3	P3	0.879	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P4	P4	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P5	P7	0.947	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P8	P1	0.967	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P11	P10	0.99	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	12	3	P12	P9	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P2	P7	0.504	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P5	P5	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P6	P15	0.977		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P7	P13	0.934	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P8	P3	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P9	P7	0.869	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P10	P10	0.545		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P12	P14	0.978		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P13	P8	0.998	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	1	P14	P1	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P1	P8	0.991		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P2	P9	0.503	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P3	P6	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P4	P14	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P5	P12	0.998	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P7	P9	0.876	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P9	P3	0.972		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P10	P13	0.528		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P11	P10	0.999		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P13	P7	0.992		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	2	P14	P2	0.932	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P1	P6	0.977	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P3	P15	0.927	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P4	P4	0.999		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P5	P7	0.972		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P7	P3	0.503	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P8	P1	0.998	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P11	P10	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P12	P11	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P13	P8	1.0		
+tnk_atlas|bplasma_atlas	sklearn_fro	15	3	P14	P3	0.875	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P1	P12	0.556	MHC_II	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P3	P3	0.999		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P6	P1	0.968		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P7	P16	1.0		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P8	P17	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P9	P20	0.925	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P10	P5	0.997	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P11	P19	0.787		B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P12	P14	0.982		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P13	P8	0.998	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P14	P10	0.907	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P16	P6	0.999		Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P17	P13	0.947	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P18	P15	0.994		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P19	P7	0.998	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	1	P20	P18	0.988		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P1	P2	0.921	MHC_II	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P2	P1	0.998	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P3	P4	0.769		B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P4	P14	0.999		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P5	P13	0.987		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P7	P19	0.993	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P9	P17	0.729		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P10	P8	0.999		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P11	P10	0.726		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P11	P16	1.0		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P13	P7	0.997	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P14	P9	0.969	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P15	P11	0.999		Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P16	P12	0.996	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P17	P6	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	2	P19	P3	0.99		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P1	P1	0.895	MHC_II	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P2	P19	0.967		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P5	P9	0.9	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P8	P16	0.998	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P9	P20	0.934	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P11	P10	0.997	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P12	P17	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P13	P8	1.0		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P13	P18	0.641		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P14	P3	0.795	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P15	P5	0.508		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P16	P11	0.999		Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P17	P15	0.994		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P19	P4	0.999		
+tnk_atlas|bplasma_atlas	sklearn_fro	20	3	P20	P6	0.999		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	4	1	P3	P3	0.912	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	4	2	P4	P2	0.849	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	4	3	P4	P4	0.914	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	6	1	P2	P1	0.924	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	6	1	P3	P3	0.904	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	6	1	P5	P5	0.505	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	6	2	P2	P1	0.929	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	6	2	P4	P3	0.983	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	6	2	P5	P2	0.829	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	6	3	P1	P6	0.515		Plasma_ASC
+tnk_atlas|bplasma_atlas	sklearn_fro	6	3	P2	P5	0.734	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	6	3	P3	P3	0.932	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	6	3	P4	P4	0.983	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	1	P1	P1	0.991		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro	8	1	P2	P7	0.936	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	8	1	P3	P3	0.983	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	1	P5	P5	0.98	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	1	P7	P8	0.972	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	8	2	P3	P3	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	2	P4	P8	0.985	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	2	P5	P1	0.583	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	2	P5	P2	0.761	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	8	2	P7	P7	0.929	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	8	3	P3	P3	0.936	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro	8	3	P4	P4	0.986	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro	8	3	P7	P5	0.769	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro	8	3	P7	P7	0.583	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P1	P10	0.991		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P2	P5	0.897	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P3	P6	0.971	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P4	P8	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P6	P9	0.993	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P7	P1	0.957	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	10	1	P8	P7	0.989	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P2	P5	0.879	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P3	P6	0.967	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P4	P8	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P6	P10	0.999	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P7	P12	0.948	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P8	P7	0.99	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	12	1	P10	P2	0.985	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P1	P2	0.981	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P2	P5	0.501	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P3	P6	0.998	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P4	P8	0.993	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P6	P10	0.999		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P7	P12	0.968	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P8	P7	0.995	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P10	P5	0.866	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P11	P13	0.955	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P13	P15	0.521		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	15	1	P14	P14	0.526	MHC_II	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P1	P17	0.965		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P2	P5	0.874	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P3	P6	0.995	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P4	P8	0.993		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P7	P12	0.994		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P8	P7	0.997	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P10	P10	0.999		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P11	P13	0.957	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P12	P1	0.999		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P13	P20	0.916	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P14	P9	1.0		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P14	P14	0.777		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P17	P4	0.912	MHC_II	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P18	P15	0.69		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P19	P3	0.999		Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_fro_default	20	1	P20	P11	0.981		
+tnk_atlas|bplasma_atlas	sklearn_fro_default	4	1	P4	P1	0.912	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	6	1	P2	P5	0.929	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	6	1	P3	P6	0.828	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	6	1	P6	P1	0.984	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	8	1	P2	P5	0.927	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_default	8	1	P3	P6	0.969	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_default	8	1	P4	P8	0.993	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	8	1	P6	P1	0.985	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_default	8	1	P8	P7	0.979	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P1	P3	0.594	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P3	P7	0.687	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P4	P3	0.607		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P7	P9	0.696		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P8	P5	0.885		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P9	P1	0.938	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P10	P4	0.718	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	1	P10	P6	0.625	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P1	P6	0.727	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P3	P1	0.694		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P4	P4	0.523	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P4	P7	0.685	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P5	P9	0.939	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P7	P4	0.597	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P9	P10	0.785	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	2	P10	P2	0.89		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P1	P1	0.785	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P3	P9	0.599	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P4	P7	0.687	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P4	P9	0.519	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P5	P2	0.89		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P6	P8	0.939	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P9	P5	0.694		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	10	3	P10	P3	0.729	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P1	P3	0.686		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P2	P9	0.659		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P2	P12	0.62		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P3	P4	0.76		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P4	P5	0.54		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P7	P7	0.792	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P8	P5	0.518	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P9	P11	0.938	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P10	P1	0.813	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	1	P11	P12	0.636		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P3	P2	0.756		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P3	P10	0.665		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P4	P4	0.661	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P4	P7	0.568	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P5	P9	0.705	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P7	P4	0.731	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P9	P1	0.721		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P10	P9	0.646	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P11	P12	0.769	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	2	P12	P6	0.541	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P2	P2	0.501		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P3	P11	0.542		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P4	P7	0.671		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P5	P2	0.718		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P5	P5	0.628		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P6	P3	0.686		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P9	P1	0.802	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P11	P8	0.938	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	12	3	P12	P12	0.806	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P1	P5	0.585		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P2	P6	0.652		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P2	P9	0.579		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P3	P10	0.647		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P4	P1	0.638		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P7	P5	0.668	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P9	P7	0.721	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P10	P15	0.84	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P11	P6	0.533		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	1	P15	P7	0.627	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P1	P13	0.526	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P3	P4	0.621	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P4	P7	0.506		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P5	P9	0.726	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P8	P2	0.659		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P9	P6	0.69		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P10	P9	0.624	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P11	P12	0.717	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P12	P3	0.655	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P14	P2	0.599		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P14	P10	0.653		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	2	P15	P14	0.579		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P1	P3	0.705		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P2	P5	0.568		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P2	P8	0.696		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P3	P11	0.583		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P4	P6	0.642		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P5	P15	0.906	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P6	P13	0.607	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P9	P1	0.682	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P11	P13	0.739	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P12	P12	0.84	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P14	P1	0.569		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	15	3	P15	P8	0.556		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P3	P17	0.514		Epithelial_contam
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P4	P15	0.601		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P6	P18	0.919	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P7	P1	0.683	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P9	P20	0.762	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P11	P19	0.534		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P12	P12	0.521	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P14	P2	0.6		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P15	P20	0.572	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P18	P16	0.814	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P19	P19	0.665		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	1	P20	P9	0.641		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P3	P6	0.575	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P5	P6	0.759	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P6	P5	0.523	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P7	P3	0.606		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P8	P2	0.532		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P10	P18	0.587		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P11	P12	0.815	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P12	P2	0.72		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P16	P1	0.684	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P17	P10	0.696		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	2	P18	P20	0.919	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P2	P2	0.72		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P3	P11	0.628		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P5	P15	0.919	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P6	P6	0.57	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P9	P16	0.677	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P10	P10	0.554	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P11	P6	0.769	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P13	P5	0.75		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P15	P2	0.51		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P16	P1	0.611		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P18	P12	0.814	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P19	P8	0.587		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	20	3	P20	P16	0.559		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	1	P1	P1	0.725	MHC_II	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	1	P2	P4	0.843		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	1	P3	P1	0.553	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	1	P3	P3	0.611	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	2	P2	P2	0.843		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	2	P3	P1	0.548	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	2	P3	P4	0.612	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	2	P4	P1	0.727	MHC_II	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	3	P2	P2	0.845		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	3	P3	P1	0.552	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	3	P3	P3	0.612	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	4	3	P4	P1	0.723	MHC_II	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	1	P1	P1	0.624	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	1	P2	P3	0.916		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	1	P3	P6	0.739		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	1	P4	P5	0.895	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	2	P1	P3	0.615	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	2	P2	P2	0.916		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	2	P3	P6	0.901	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	2	P4	P1	0.7	Treg	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	3	P1	P6	0.7	Treg	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	3	P2	P2	0.916		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	3	P3	P1	0.615	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	6	3	P6	P3	0.901	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	1	P1	P7	0.817		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	1	P3	P1	0.836	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	1	P4	P5	0.845	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	1	P7	P3	0.731	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	1	P8	P6	0.925		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P1	P6	0.832		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P2	P2	0.875		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P4	P1	0.746	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P4	P7	0.504	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P5	P4	0.84	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	2	P7	P3	0.718	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	3	P2	P2	0.924		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	3	P3	P8	0.731	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	3	P4	P1	0.836	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	3	P5	P3	0.819		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm	8	3	P6	P5	0.845	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P1	P4	0.698		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P2	P6	0.882		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P3	P5	0.575	MHC_II	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P4	P8	0.633	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P7	P9	0.939	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P8	P5	0.627		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P9	P1	0.585	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	10	1	P9	P7	0.746	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P1	P6	0.687		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P2	P8	0.875		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P3	P7	0.837	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P4	P10	0.58		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P7	P9	0.938	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P8	P10	0.585	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P10	P12	0.833		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P11	P5	0.58	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	12	1	P12	P3	0.661		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P1	P5	0.734	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P2	P6	0.755		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P2	P12	0.59		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P3	P14	0.708		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P4	P7	0.833	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P7	P9	0.733	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P8	P10	0.626		B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P10	P12	0.603		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P11	P8	0.918	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P14	P13	0.584	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	15	1	P15	P9	0.612	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P2	P19	0.621		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P3	P5	0.558	IEG_dissociation	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P4	P1	0.657	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P6	P13	0.595		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P7	P5	0.772	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P10	P6	0.548		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P11	P18	0.922	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P13	P17	0.55		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P16	P14	0.589		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P17	P10	0.667	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P18	P6	0.63		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P19	P15	0.597		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	20	1	P20	P7	0.737		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	4	1	P2	P4	0.841		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	4	1	P3	P1	0.732	MHC_II	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	4	1	P4	P1	0.545	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	4	1	P4	P3	0.612	High_abundance	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	6	1	P1	P5	0.602	T_naive_CM	B_lineage
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	6	1	P2	P4	0.926		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	6	1	P4	P1	0.713		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	6	1	P4	P6	0.586		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	8	1	P2	P4	0.931		
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	8	1	P3	P7	0.782	Proliferation	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	8	1	P4	P1	0.726	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	8	1	P7	P5	0.818	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_fro_varnorm_default	8	1	P8	P8	0.535		MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P1	P1	0.545	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P3	P4	0.619	High_abundance	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P3	P8	0.542	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P3	P10	0.539	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P5	P7	0.873	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P6	P5	0.712		
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P9	P3	0.517	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	10	1	P10	P10	0.776	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P1	P1	0.722		
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P2	P6	0.91	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P3	P7	0.898	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P6	P5	0.741		
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P7	P8	0.596	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P10	P10	0.895	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	12	1	P12	P10	0.577	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P1	P12	0.745		
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P2	P6	0.891	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P3	P7	0.989	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P6	P5	0.548		
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P7	P8	0.756	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P8	P11	0.68	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P11	P13	0.727	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P12	P13	0.819	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P13	P1	0.516	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	15	1	P14	P10	0.85	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P1	P12	0.728		MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P2	P6	0.917	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P6	P3	0.556		
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P6	P5	0.691		
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P8	P11	0.997	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P10	P16	0.648	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P11	P19	0.76		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P12	P19	0.72	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P14	P14	0.591		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P17	P1	0.539	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P17	P18	0.945	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P18	P8	0.718	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P18	P15	0.78	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P19	P20	0.923	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	20	1	P20	P14	0.996	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	4	1	P1	P3	0.551	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	4	1	P1	P4	0.501	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	4	1	P2	P1	0.528	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	4	1	P3	P3	0.542	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl	4	1	P3	P4	0.592	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	6	1	P2	P5	0.649		
+tnk_atlas|bplasma_atlas	sklearn_kl	6	1	P3	P1	0.611	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	6	1	P5	P4	0.862	Heat_shock_TSTR	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl	8	1	P1	P5	0.655		
+tnk_atlas|bplasma_atlas	sklearn_kl	8	1	P3	P4	0.631	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl	8	1	P5	P7	0.864	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl	8	1	P6	P3	0.571	High_abundance	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl	8	1	P7	P8	0.515	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P1	P4	0.961	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P2	P5	0.934	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P5	P8	0.641	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P6	P10	0.763	Treg	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P8	P6	0.868	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	10	1	P10	P7	0.657		
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P1	P4	0.966	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P2	P5	0.931	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P5	P8	0.635		
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P6	P11	0.545	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P7	P3	0.52	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P8	P6	0.841	T_naive_CM	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P10	P7	0.715		
+tnk_atlas|bplasma_atlas	sklearn_kl_default	12	1	P11	P10	0.669	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P1	P4	0.977	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P2	P5	0.911	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P3	P6	0.967		
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P4	P12	0.586		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P5	P8	0.662		IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P6	P11	0.596	Treg	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P7	P13	0.902	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P13	P3	0.604	High_abundance	Myeloid_contam
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P14	P10	0.554	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	15	1	P14	P12	0.707	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P1	P4	0.987	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P2	P5	0.986	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P3	P6	0.988	T_naive_CM	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P4	P11	0.51		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P4	P12	0.583		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P5	P8	0.653		High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P7	P12	0.935	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P10	P13	0.953		IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P12	P1	0.501	MHC_II	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P14	P3	0.597	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P14	P10	0.678	High_abundance	
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P16	P11	0.603		IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P18	P18	0.84	IEG_dissociation	IEG_dissociation
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P19	P11	0.558	IFN_ISG	IFN_ISG
+tnk_atlas|bplasma_atlas	sklearn_kl_default	20	1	P20	P7	0.549		MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl_default	4	1	P1	P1	0.597	High_abundance	MHC_II
+tnk_atlas|bplasma_atlas	sklearn_kl_default	4	1	P2	P3	0.838	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	6	1	P1	P1	0.658	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	6	1	P1	P4	0.553	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	6	1	P2	P5	0.873	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	6	1	P4	P3	0.894		
+tnk_atlas|bplasma_atlas	sklearn_kl_default	8	1	P2	P5	0.917	Heat_shock_TSTR	Heat_shock_TSTR
+tnk_atlas|bplasma_atlas	sklearn_kl_default	8	1	P5	P8	0.6	High_abundance	High_abundance
+tnk_atlas|bplasma_atlas	sklearn_kl_default	8	1	P6	P4	0.689	High_abundance	High_abundance
