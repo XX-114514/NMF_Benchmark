@@ -1,0 +1,34 @@
+sigset	scoring	truth	n_listed	n_used	n_in_data	n_in_hvg	missing
+venteicher_3	venteicher_astrocytoma	AC	50	50	50	32	
+venteicher_3	venteicher_astrocytoma	OC	50	50	50	9	
+venteicher_3	venteicher_astrocytoma	Stemness	90	50	50	13	
+tirosh_3	tirosh_oligodendroglioma	AC	137	50	50	37	
+tirosh_3	tirosh_oligodendroglioma	OC	128	50	50	7	
+tirosh_3	tirosh_oligodendroglioma	Stemness	63	50	50	3	
+filbin_3	filbin_h3k27m	AC	50	50	50	42	
+filbin_3	filbin_h3k27m	OC	50	50	50	23	
+filbin_3	filbin_h3k27m	OPC	19	19	19	13	
+raghavan_3	raghavan_pdac	scBasal	30	30	30	24	
+raghavan_3	raghavan_pdac	scClassical	30	30	30	26	
+raghavan_3	raghavan_pdac	IC	30	30	30	24	
+vangalen_6	vangalen_aml	HSC-like	50	50	46	29	SLC6A13,FAM74A4,CFAP61,ZPBP
+vangalen_6	vangalen_aml	Progenitor-like	50	50	50	11	
+vangalen_6	vangalen_aml	GMP-like	50	50	49	20	DEFA4
+vangalen_6	vangalen_aml	Promono-like	50	50	50	25	
+vangalen_6	vangalen_aml	Monocyte-like	50	50	50	47	
+vangalen_6	vangalen_aml	cDC-like	50	50	50	33	
+gojo_pf7	gojo_pf	PF-NSC-like	30	30	30	21	
+gojo_pf7	gojo_pf	PF-Glial-Progenitor-like	30	30	30	24	
+gojo_pf7	gojo_pf	PF-Neuronal-Precursor-like	30	30	30	17	
+gojo_pf7	gojo_pf	PF-Ependymal-like	30	30	30	21	
+gojo_pf7	gojo_pf	PF-Astroependymal-like	30	30	30	20	
+gojo_pf7	gojo_pf	PF-Metabolic	30	30	30	18	
+gojo_pf7	gojo_pf	PF-Immune-Reactive	30	30	29	22	C4B_2
+gojo_st8	gojo_st	ST-YAP1	30	30	30	18	
+gojo_st8	gojo_st	ST-Ependymal-like	30	30	30	17	
+gojo_st8	gojo_st	ST-Midline	30	30	30	24	
+gojo_st8	gojo_st	ST-Neuronal-Precursor-like	30	30	30	11	
+gojo_st8	gojo_st	ST-Interferon-Response	30	30	30	25	
+gojo_st8	gojo_st	ST-Radial-Glia-like	30	30	30	16	
+gojo_st8	gojo_st	ST-Metabolic	30	30	30	20	
+gojo_st8	gojo_st	ST-RELA-Variable	30	30	30	13	
