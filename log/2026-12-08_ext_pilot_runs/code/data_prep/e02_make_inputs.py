@@ -18,7 +18,10 @@ s02_make_inputs.py —— 为所有 NMF 方法准备同一份输入矩阵
   cell_meta.tsv              每个细胞：sample、phase、library_size_allgenes
   input_info.json            形状、计数类型、是否为整数、各文件的 sha256
 
-用法：python -I e02_make_inputs.py <场景名> <g1|all>
+用法：python -I e02_make_inputs.py <场景名> <g1|all> [drop_zero_genes]
+  drop_zero_genes（2026-12-13 加，用户选方案 A）：去掉在所选细胞里计数全为 0 的 HVG，去掉的基因写进 input_info.json。
+    起因：tirosh_oligodendroglioma 的 HVG 是在全部周期的细胞上选的，SPC24 只在 35 个 S/G2M 细胞里表达，
+    只取 G1 细胞后整行为 0，R 的 NMF 包（brunet、nsNMF、log1pNMF）拒绝全零行，77 个任务失败。
   g1  = 只用 G1 期细胞（文献签名类，与 cansig_pilot 相同）
   all = 用全部细胞（扰动类：真值是处理条件，不是在 G1 细胞上打分的签名）
 本文件由 cansig_pilot/data_prep/s02_make_inputs.py 复制，改动：路径、细胞规则参数、cell_meta 里多带出条件列。
@@ -48,6 +51,8 @@ def sha256(path):
 def main():
     scenario, cells_rule = sys.argv[1], sys.argv[2]
     assert cells_rule in ("g1", "all")
+    drop_zero = len(sys.argv) > 3 and sys.argv[3] == "drop_zero_genes"
+    assert len(sys.argv) <= 3 or drop_zero, "第三个参数只能是 drop_zero_genes"
     in_path = ROOT / "data/preprocessed" / f"{scenario}.h5ad"
     out_dir = ROOT / "data/inputs" / scenario
     if out_dir.exists():
@@ -68,6 +73,14 @@ def main():
     # 3) 只保留 4000 个 HVG
     is_hvg = adata.var[HVG_COLUMN].to_numpy()
     print(f"[基因] HVG {is_hvg.sum()} / 全部 {adata.n_vars}")
+
+    dropped = []
+    if drop_zero:
+        g1_sum = np.asarray(adata[is_g1, :].layers["counts"].sum(axis=0)).ravel()
+        zero_in_cells = is_hvg & (g1_sum == 0)
+        dropped = list(adata.var_names[zero_in_cells])
+        is_hvg = is_hvg & ~zero_in_cells
+        print(f"[基因] 去掉所选细胞里全为 0 的 HVG {len(dropped)} 个：{dropped}")
 
     sub = adata[is_g1, is_hvg]
     counts = sp.csr_matrix(sub.layers["counts"])          # 细胞 × 基因
@@ -96,7 +109,8 @@ def main():
         count_type=str(adata.uns.get("count_type", "unknown (removed by CanSig preprocessing)")),
         counts_are_integer=is_integer,
         cells_rule="phase == G1 (CanSig read_adata remove_cycling=True)" if cells_rule == "g1" else "all cells passing QC (perturbation scenario)",
-        genes_rule=HVG_COLUMN,
+        genes_rule=HVG_COLUMN + ("，再去掉所选细胞里计数全为 0 的基因" if drop_zero else ""),
+        dropped_zero_genes=dropped,
         library_size_rule="sum of counts over ALL genes before HVG selection",
         sha256={p.name: sha256(p) for p in sorted(out_dir.iterdir()) if p.is_file()},
     )
