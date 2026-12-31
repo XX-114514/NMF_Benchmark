@@ -1,4 +1,7 @@
 method	K	seed	converged	n_iter	seconds
+CoGAPS	3	1		50000.0	225198.07
+CoGAPS	4	1		50000.0	94745.94
+CoGAPS	5	1		50000.0	98662.61
 LIGER_iNMF	3	1		30.0	9.85
 LIGER_iNMF	3	2		30.0	9.74
 LIGER_iNMF	3	3		30.0	11.54
@@ -13,6 +16,7 @@ NMF_brunet	4	1	True	1180.0	1778.95
 NMF_brunet	5	1	True	2320.0	3994.78
 NMF_nsNMF	3	1	True	1100.0	1736.37
 NMF_nsNMF	4	1	True	1520.0	2651.35
+NMF_nsNMF	5	1	True	5710.0	21451.22
 RcppML	3	1	True	39.0	2.55
 RcppML	3	2	True	26.0	1.84
 RcppML	3	3	True	37.0	2.47
