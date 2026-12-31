@@ -8,7 +8,7 @@
 >
 > **关于数字的来历**：所有评分的阈值和数量（每个程序取 50 个基因、零分布 95% 分位数、信度下限 0.5、sep ≥ 0.30、超几何 p < 0.01 等）都是 Claude 定的，**未经逐项确认**。用户确定过的决定在第 7 节逐条列出。
 >
-> **本报告引用了两个尚未合并的分支**：`claude/stage-summary-20261213`（CoGAPS 补齐后的全量重算）和 `claude/tb-atlas-truth-gene-space`（T/B 图谱）。对应链接直接指向分支；合并后目录名不变。
+> 本报告引用的 12-13 阶段总结（CoGAPS 补齐后的全量重算）和 T/B 图谱报告已于 2026-12-31 合并到 `main`（PR #7、#8）。
 
 ---
 
@@ -131,7 +131,7 @@ flowchart LR
 | Spectra（半监督） | 0.22 | 0.18 | 0.43 | 0.42 |
 | log1pNMF（三个变体） | 0.16–0.17 | 0.06–0.07 | 0.39–0.41 | 0.48–0.50 |
 
-完整表（含 GeneNMF_default、各 sklearn 默认变体、只用可评真值的列）见 [12-13 阶段总结第 2 节](https://github.com/XX-114514/nmf_benchmark/blob/claude/stage-summary-20261213/log/2026-12-13_stage_summary/README_zh.md)。
+完整表（含 GeneNMF_default、各 sklearn 默认变体、只用可评真值的列）见 [12-13 阶段总结第 2 节](log/2026-12-13_stage_summary/README_zh.md)。
 
 - 新评分与 CanSig 得分的方法排序秩相关 0.93（去通用轴）、0.87（只匹配表达量），只用可评真值时 0.96。
 - 数据集之间差别很大：Ji、Neftel 0.22–0.44；Kim 0.15–0.23；Wu 0.07–0.14（与 CanSig 原文"没有方法能找回 Wu 的状态"一致）。
@@ -154,7 +154,7 @@ flowchart LR
 
 ### 4.3 泛癌 T/NK、B/浆细胞图谱（不打分，只看运行行为和基因空间）
 
-把 CanSig 第二轮的 15 个快速变体搬到全量图谱上合并分解（K = 4–20）。详见 [T/B 图谱报告](https://github.com/XX-114514/nmf_benchmark/blob/claude/tb-atlas-truth-gene-space/log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md)。
+把 CanSig 第二轮的 15 个快速变体搬到全量图谱上合并分解（K = 4–20）。详见 [T/B 图谱报告](log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md)。
 
 - **计算成本**：T/NK 上 scHPF 峰值内存随 K 线性增长（约 22 GB / K，K = 20 约 460 GB）；fastTopics 只能单线程（多线程段错误），单次 23–37 小时；log1pNMF_long 单次约 47–58 小时。线性代数类方法（sklearn_fro、RcppML、LIGER）在 T/NK 上中位约半小时，最长 2.4 小时。
 - **基因空间诊断（12-14）**：当前 HVG 规则（每个来源内 log1p CP10k 的原始方差）对稀疏计数实际等于检出率过滤——检出率 > 10% 的候选基因几乎全进，< 3% 的一个不进。MKI67、TOP2A、NK、Type 17、生发中心标记的检出率都在 1–6%，所以被漏掉。CanSig 线没有这个问题（scanpy seurat 规则按样本分批；恶性细胞增殖比例高）。换成 CanSig 规则后，增殖标记 4→11/12、NK 4→10/10，但上皮、基质、髓系污染基因也大量进入，与原输入只重合约 1/3。
@@ -222,7 +222,7 @@ flowchart LR
 1. 新评分的信度下限 0.5 是否保留。
 2. 扰动的稀释实验（把受处理细胞按 50 / 20 / 5 / 1% 混入对照，画检出概率曲线），需要新的 NMF 运行。
 3. T/B 图谱外部真值数据的范围和顺序，以及获取方式待核实的数据是否申请。
-4. 未合并的分支（`claude/stage-summary-20261213`、`claude/tb-atlas-truth-gene-space`、本报告所在分支）的 PR。
+4. ~~未合并分支的 PR~~（已完成：本报告所在分支经 PR #6、12-13 阶段总结经 PR #7、T/B 图谱经 PR #8 合并到 `main`）。
 
 **希望与老师讨论的问题**
 
@@ -246,8 +246,8 @@ flowchart LR
 | 外部数据集上的运行 | [log/2026-12-08_ext_pilot_runs/](log/2026-12-08_ext_pilot_runs/README_zh.md) |
 | 扰动数据评分（g01–g03） | [log/2026-12-09_perturbation_scoring/](log/2026-12-09_perturbation_scoring/README_zh.md) |
 | 已知程序评价（g04–g05）与数学逻辑 | [log/2026-12-09_known_program_eval/](log/2026-12-09_known_program_eval/README_zh.md) |
-| 12-13 阶段总结（CoGAPS 补齐、全量重算） | [分支 claude/stage-summary-20261213](https://github.com/XX-114514/nmf_benchmark/blob/claude/stage-summary-20261213/log/2026-12-13_stage_summary/README_zh.md) |
-| T/B 图谱合并分解、真值与基因空间 | [分支 claude/tb-atlas-truth-gene-space](https://github.com/XX-114514/nmf_benchmark/blob/claude/tb-atlas-truth-gene-space/log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md) |
+| 12-13 阶段总结（CoGAPS 补齐、全量重算） | [log/2026-12-13_stage_summary/](log/2026-12-13_stage_summary/README_zh.md) |
+| T/B 图谱合并分解、真值与基因空间 | [log/2026-12-14_tb_atlas_pooled_nmf/](log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md) |
 | 完整工作日志 | [log/work_log_zh.md](log/work_log_zh.md) |
 
 ## 参考文献

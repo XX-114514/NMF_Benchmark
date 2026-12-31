@@ -188,7 +188,7 @@ CoGAPS 没有在这批数据上运行，所以是 20 个变体。各数据集的
 - 逐次运行的评分明细在 [scoring_details/](scoring_details/)，签名基因表在 [truth/annotations/](truth/annotations/)。签名来自 scalop 和各篇原文，使用时请引用原文。
 - 6 个文献数据集的输入表达矩阵和分解结果体积大，放在单独的分支 [data/formal-results-20261223](https://github.com/XX-114514/nmf_benchmark/tree/data/formal-results-20261223)，**不要合并到 main**。
 - 仍未上传：全基因的 h5ad（单个文件超过 GitHub 的 100 MB 上限）、cNMF 的中间文件、CanSig 和扰动数据的分解结果。
-- 任务 1 和扰动部分的输入是 12-13 的定稿，在分支 [claude/stage-summary-20261213](https://github.com/XX-114514/nmf_benchmark/tree/claude/stage-summary-20261213)，尚未合并到 main。
+- 任务 1 和扰动部分的输入是 12-13 的定稿，见 [12-13 阶段总结](../2026-12-13_stage_summary/README_zh.md)（2026-12-31 经 PR #7 合并到 main）。
 
 ![各方法与平均的差](fig1_methods_vs_mean.png)
 

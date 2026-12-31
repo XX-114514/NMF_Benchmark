@@ -12,7 +12,7 @@
 >
 > **Where the numbers come from**: every scoring threshold and count (50 genes per program, 95th percentile of the null, reliability floor 0.5, sep ≥ 0.30, hypergeometric p < 0.01, …) was chosen by Claude and **has not been confirmed item by item**. The decisions that were made by the user are listed in Section 11.
 >
-> Detailed write-ups (in Chinese) are linked throughout. Two of them sit on **branches that are not yet merged**: `claude/stage-summary-20261213` (full rescoring after CoGAPS finished) and `claude/tb-atlas-truth-gene-space` (T/B atlas). Those links point to the branches directly.
+> Detailed write-ups (in Chinese) are linked throughout. The 12-13 stage summary (full rescoring after CoGAPS finished) and the T/B atlas report were merged into `main` on 2026-12-31 (PRs #7 and #8).
 
 ---
 
@@ -335,7 +335,7 @@ The two consistent messages are **"don't use unweighted Frobenius at small K"** 
 
 ## 9. Plan: the pan-cancer T/NK and B/plasma atlas
 
-Details: [T/B atlas report (branch)](https://github.com/XX-114514/nmf_benchmark/blob/claude/tb-atlas-truth-gene-space/log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md).
+Details: [T/B atlas report](log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md).
 
 ### 9.1 Goal and design
 
@@ -421,7 +421,7 @@ flowchart LR
 2. Run the dilution experiment, mixing treated cells into controls at 50 / 20 / 5 / 1% to draw detection-probability curves? It needs new NMF runs.
 3. Score the 6 extra literature scenarios (Gojo, Venteicher, Tirosh, Filbin, Raghavan, van Galen)? They are already run.
 4. Add CSI-GEP, which plan v2 lists as high priority but has not been run, and run CoGAPS on the external data (1–4 days per run)?
-5. Merge the open branches.
+5. ~~Merge the open branches.~~ (Done: merged into `main` via PRs #6, #7 and #8.)
 
 **Questions for discussion**
 
@@ -443,8 +443,8 @@ flowchart LR
 | ext_pilot runs | [log/2026-12-08_ext_pilot_runs/](log/2026-12-08_ext_pilot_runs/README_zh.md) |
 | Perturbation scores g01–g03 | [log/2026-12-09_perturbation_scoring/](log/2026-12-09_perturbation_scoring/README_zh.md) |
 | Known-program evaluation g04–g05; math of all methods and scores | [log/2026-12-09_known_program_eval/](log/2026-12-09_known_program_eval/README_zh.md) |
-| Stage summary 12-13 (CoGAPS complete) | [branch claude/stage-summary-20261213](https://github.com/XX-114514/nmf_benchmark/blob/claude/stage-summary-20261213/log/2026-12-13_stage_summary/README_zh.md) |
-| T/B atlas | [branch claude/tb-atlas-truth-gene-space](https://github.com/XX-114514/nmf_benchmark/blob/claude/tb-atlas-truth-gene-space/log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md) |
+| Stage summary 12-13 (CoGAPS complete) | [log/2026-12-13_stage_summary/](log/2026-12-13_stage_summary/README_zh.md) |
+| T/B atlas | [log/2026-12-14_tb_atlas_pooled_nmf/](log/2026-12-14_tb_atlas_pooled_nmf/README_zh.md) |
 | Figures of this report, their source tables (`_fig_*.tsv`) and the plotting script | [figures/stage_report/](figures/stage_report/) |
 
 ## References
